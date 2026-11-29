@@ -1,17 +1,89 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T02:54:33.257661",
+  "generated_at": "2026-11-29T21:34:39.949510",
   "categories": {
     "tech": {
       "articles": [
         {
-          "id": "f4a2eedc85d8",
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "id": "a1b9392b0a7b",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 21:29:31 +0000"
+        },
+        {
+          "id": "32d316bb7add",
+          "title": "Is the newsletter business slowing down?",
+          "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 20:20:12 +0000"
+        },
+        {
+          "id": "6be3db70a024",
+          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+          "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
           "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
           "source": "TechCrunch",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 22:28:01 +0000"
+          "pub_date": "Sun, 29 Nov 2026 19:46:59 +0000"
+        },
+        {
+          "id": "845db054ab97",
+          "title": "Trump-backed crypto token takes another dive",
+          "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+          "description": "The WLFI token has fallen more than 90% from its all-time high.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 18:38:49 +0000"
+        },
+        {
+          "id": "5caeca594420",
+          "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+          "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+          "description": "At over $300, the QuietOn are a pricey purchase.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 18:00:00 +0000"
+        },
+        {
+          "id": "aa991708e5be",
+          "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+          "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+          "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 17:35:00 +0000"
+        },
+        {
+          "id": "61d53a5e4e5e",
+          "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+          "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+          "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 17:06:00 +0000"
+        },
+        {
+          "id": "7af08e6dfe5e",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 15:36:00 +0000"
+        },
+        {
+          "id": "1867b9bb71a5",
+          "title": "The best gadgets to gift the readers in your life this holiday season",
+          "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+          "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 15:04:15 +0000"
         },
         {
           "id": "30f81aebf40e",
@@ -50,49 +122,13 @@
           "pub_date": "Sat, 28 Nov 2026 14:00:00 +0000"
         },
         {
-          "id": "24a117b03ac3",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-          "source": "TechCrunch",
+          "id": "180e2d273c97",
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+          "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 20:03:54 +0000"
-        },
-        {
-          "id": "1a4007da7c32",
-          "title": "Is Alice Huang a spy or not?",
-          "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-          "description": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 20:00:00 +0000"
-        },
-        {
-          "id": "7ac8641bbee2",
-          "title": "X finally gets parental controls after 20 years",
-          "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-          "description": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 19:31:50 +0000"
-        },
-        {
-          "id": "6d091262bf95",
-          "title": "A month with the iPhone Duo has changed how I use my phone",
-          "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-          "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 17:00:00 +0000"
-        },
-        {
-          "id": "7d838fd5da66",
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 16:00:00 +0000"
+          "pub_date": "Sun, 29 Nov 2026 18:23:27 +0000"
         },
         {
           "id": "2b9d4e611e78",
@@ -140,232 +176,196 @@
           "pub_date": "Fri, 27 Nov 2026 08:00:53 +0000"
         },
         {
-          "id": "7933c7b0140f",
-          "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-          "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-          "description": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 18:00:29 +0000"
-        },
-        {
-          "id": "f98d851883b6",
-          "title": "Draining peatlands is responsible for a few percent of our global warming",
-          "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-          "description": "Detailed estimate going back to 1800 shows how much carbon is being liberated.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 12:15:42 +0000"
-        },
-        {
-          "id": "c55919319941",
-          "title": "From minimalist to maximalist: Ars staffers show off their home offices",
-          "link": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
-          "description": "Our home offices range from tasteful to \"please explain yourself.\"",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 26 Nov 2026 12:00:14 +0000"
-        },
-        {
-          "id": "cd130c92fcf9",
-          "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-          "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-          "description": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 36 # Comments: 12",
+          "id": "9d08bd41b325",
+          "title": "How the US Economy Works – an interactive map",
+          "link": "https://economy.fogpier.com/",
+          "description": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 32 # Comments: 13",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 00:57:07 +0000"
+          "pub_date": "Sun, 29 Nov 2026 20:16:21 +0000"
         },
         {
-          "id": "68d1eb18487f",
-          "title": "Lua as a Query Language",
-          "link": "https://remy.wang/blog/lua-ql.html",
-          "description": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 30 # Comments: 7",
+          "id": "9987e33d7f36",
+          "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+          "link": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+          "description": "Article URL: https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/ Comments URL: https://news.ycombinator.com/item?id=50691630 Points: 53 # Comments: 15",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 00:09:06 +0000"
+          "pub_date": "Sun, 29 Nov 2026 20:11:53 +0000"
         },
         {
-          "id": "e5173d2e69f0",
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "link": "https://github.com/Zabaca/peat",
-          "description": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 43 # Comments: 8",
+          "id": "575875e4fae9",
+          "title": "A curated selection of Arc-inspired browsers",
+          "link": "https://arclikes.com",
+          "description": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 27 # Comments: 16",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 22:39:20 +0000"
+          "pub_date": "Sun, 29 Nov 2026 18:35:45 +0000"
         },
         {
-          "id": "00e66790f545",
-          "title": "PocketBase has moved off GitHub",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "description": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 203 # Comments: 88",
+          "id": "a77532f2ee32",
+          "title": "Why I can't sell you a €1 email inbox",
+          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 412 # Comments: 189",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 22:12:15 +0000"
+          "pub_date": "Sun, 29 Nov 2026 18:35:02 +0000"
         },
         {
-          "id": "c1c3d24122c2",
-          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-          "link": "https://trost.co/venndetta/",
-          "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and af",
+          "id": "330dfb0da460",
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "description": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 98 # Comments: 32",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 21:47:13 +0000"
+          "pub_date": "Sun, 29 Nov 2026 18:28:11 +0000"
         },
         {
-          "id": "74546e0f9d45",
-          "title": "The importance of understanding what the fuck is going on",
-          "link": "https://blog.jsbarretto.com/post/understanding",
-          "description": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 121 # Comments: 66",
+          "id": "f20814d5c058",
+          "title": "Underrated reasons to be thankful VI",
+          "link": "https://dynomight.net/thanks-6/",
+          "description": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 66 # Comments: 23",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 21:41:36 +0000"
+          "pub_date": "Sun, 29 Nov 2026 18:03:47 +0000"
         },
         {
-          "id": "99dd7e7a7c26",
-          "title": "Show HN: Archive95, an independent archive of the early web",
-          "link": "https://archive95.net/",
-          "description": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a fu",
+          "id": "bf39ef782b82",
+          "title": "Microplastics in household dust",
+          "link": "https://idw-online.de/en/news881452",
+          "description": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 72 # Comments: 97",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 21:17:51 +0000"
+          "pub_date": "Sun, 29 Nov 2026 17:48:42 +0000"
         },
         {
-          "id": "fd87a675d4e8",
-          "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-          "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-          "description": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 46 # Comments: 22",
+          "id": "4cd6224c84d8",
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "description": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 132 # Comments: 57",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 20:47:38 +0000"
+          "pub_date": "Sun, 29 Nov 2026 17:26:09 +0000"
         },
         {
-          "id": "fc71aa80aa2c",
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "link": "https://tinysfo.com/",
-          "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 319 # Comments: 107",
+          "id": "fc4ec6f60577",
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "link": "https://arxiv.org/abs/2611.27425",
+          "description": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 163 # Comments: 62",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 20:19:37 +0000"
+          "pub_date": "Sun, 29 Nov 2026 17:12:02 +0000"
         },
         {
-          "id": "3d9e05e6329f",
-          "title": "Gmail \"Send as\" ends January 2027",
-          "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-          "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 295 # Comments: 189",
+          "id": "cb4f4428d31b",
+          "title": "If you want failover to work well, use it often",
+          "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "description": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 188 # Comments: 45",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 20:07:37 +0000"
+          "pub_date": "Sun, 29 Nov 2026 17:02:54 +0000"
         },
         {
-          "id": "330467952b70",
-          "title": "Show HN: Pippin – Message your agents from any device",
-          "link": "https://pippin.chat",
-          "description": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks, Chris Comments URL: https://news.ycombinator.com/item?id=50680411 Points: 23 # Comments: 15",
+          "id": "a87c15823548",
+          "title": "Spectral imaging through time – Elad Orbach",
+          "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+          "description": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 19 # Comments: 2",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 18:17:58 +0000"
+          "pub_date": "Sun, 29 Nov 2026 16:37:15 +0000"
         },
         {
-          "id": "e77595d44f4e",
-          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-          "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 159 # Comments: 96",
+          "id": "5f122ebab58e",
+          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+          "link": "https://bbenchoff.com/pages/Salesforce.html",
+          "description": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 57 # Comments: 22",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 17:53:53 +0000"
+          "pub_date": "Sun, 29 Nov 2026 16:32:52 +0000"
         },
         {
-          "id": "6704890638c4",
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-          "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 670 # Comments: 278",
+          "id": "1bb914a7aca5",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "description": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 228 # Comments: 61",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 15:55:54 +0000"
+          "pub_date": "Sun, 29 Nov 2026 16:24:27 +0000"
         },
         {
-          "id": "bd2513330d96",
-          "title": "Physics Breakthrough Simulator",
-          "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-          "description": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 163 # Comments: 60",
+          "id": "9077e82fbb59",
+          "title": "A portable SCTP userland stack",
+          "link": "https://github.com/sctplab/usrsctp",
+          "description": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 30 # Comments: 19",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 14:52:45 +0000"
+          "pub_date": "Sun, 29 Nov 2026 15:51:41 +0000"
         },
         {
-          "id": "c07d404699c8",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "link": "https://github.com/RiccardoSottini/AffrescoUI",
-          "description": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 109 # Comments: 84",
+          "id": "38c3273c31a8",
+          "title": "I Like Working on Hard Problems",
+          "link": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+          "description": "Article URL: https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems Comments URL: https://news.ycombinator.com/item?id=50688360 Points: 59 # Comments: 36",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 14:09:39 +0000"
+          "pub_date": "Sun, 29 Nov 2026 14:43:03 +0000"
         },
         {
-          "id": "0f2061265f19",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "description": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 268 # Comments: 88",
+          "id": "77e5be51306e",
+          "title": "Your family should have a shared two-factor authentication code",
+          "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "description": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 288 # Comments: 100",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 11:57:04 +0000"
+          "pub_date": "Sun, 29 Nov 2026 13:02:00 +0000"
         },
         {
-          "id": "ca0abafcd741",
-          "title": "Audible removes download option for purchased audiobooks",
-          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1148 # Comments: 443",
+          "id": "78ea4039b03f",
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "link": "https://github.com/abedegno/borland-reborn",
+          "description": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 170 # Comments: 71",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 11:51:27 +0000"
+          "pub_date": "Sun, 29 Nov 2026 12:51:39 +0000"
         },
         {
-          "id": "d23c3ac9ad26",
-          "title": "Farewell",
-          "link": "https://github.com/p-e-w/heretic/issues/601",
-          "description": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 1039 # Comments: 415",
+          "id": "067005961525",
+          "title": "So you want to build a mainstream formally verifiable language",
+          "link": "https://danilafe.com/blog/verifiable_language/",
+          "description": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 76 # Comments: 54",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Sat, 28 Nov 2026 11:42:26 +0000"
+          "pub_date": "Sun, 29 Nov 2026 11:37:24 +0000"
         },
         {
-          "id": "8cbc622cea58",
-          "title": "5 charging mistakes that could ruin your phone's battery life",
-          "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-          "description": "Avoid these habits to get the most out of your phone&#39;s battery.",
+          "id": "58e2c3e2065f",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 547 # Comments: 278",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 10:46:31 +0000"
+        },
+        {
+          "id": "04a129cc2dd9",
+          "title": "Get a Cable Modem Go to Jail (1999)",
+          "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+          "description": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 174 # Comments: 79",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Sun, 29 Nov 2026 08:37:49 +0000"
+        },
+        {
+          "id": "70e7bdc71942",
+          "title": "Don't ditch your old home audio system — modernize it instead",
+          "link": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
+          "description": "Bringing older speakers online is a great way to extend their life.",
           "source": "Engadget",
           "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 01:30:00 +0000"
-        },
-        {
-          "id": "b28eadb148f3",
-          "title": "The pros and cons of using mechanical vs. membrane keyboards",
-          "link": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
-          "description": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-          "source": "Engadget",
-          "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 01:00:00 +0000"
-        },
-        {
-          "id": "62c3773ba42d",
-          "title": "How long is a new smart TV actually supposed to last?",
-          "link": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-          "description": "If you&#39;re spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-          "source": "Engadget",
-          "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 00:45:00 +0000"
-        },
-        {
-          "id": "7379f7f5aa55",
-          "title": "Are Intel Arc GPUs still worth buying in 2026?",
-          "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-          "description": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-          "source": "Engadget",
-          "category": "tech",
-          "pub_date": "Sun, 29 Nov 2026 00:30:00 +0000"
+          "pub_date": "Sun, 29 Nov 2026 21:15:00 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 伊朗据报在针对美国的军事行动中使用星链（Starlink），引发对卫星互联网服务被用于军事目的的担忧。\n2. Anthropic否认Claude“被训练用于破坏工作”的指控；与此同时，OpenAI新反诉指控苹果“非法施压供应商”，AI行业法律与伦理争议持续升温。\n3. 英伟达暂停向东南亚发货芯片，凸显地缘政治对半导体供应链的影响；英特尔则面临“给特朗普10%或承担后果”的选择，科技企业政治压力加大。\n4. X（原Twitter）上线家长控制功能，结束20年无此功能的历史；2026款Kindle Paperwhite恢复翻页按钮但价格上涨。\n5. 女性体育专属新应用推出；Sakana AI CEO称其自研模型不仅关乎日本国家安全；iPhone Duo使用一个月改变用户手机使用习惯。\n\n今日最值得关注的是AI行业法律与伦理争议（Anthropic与OpenAI/苹果）以及地缘政治对芯片供应链的冲击（英伟达暂停东南亚发货、英特尔面临政治压力）同时发酵，显示科技巨头正面临监管与政治双重挑战。",
+      "summary": "今日科技动态摘要\n\n1. AI使用边界引发关注：TechCrunch提醒勿用AI秘密记录约会，Anthropic否认Claude“被训练破坏工作”，OpenAI反诉苹果“非法施压供应商”，AI伦理与法律争议持续升温。\n2. 航天与出行领域动态：SpaceX否认星链被伊朗军方用于对抗美国；Uber与Nuro进入Waymo地盘，自动驾驶竞争加剧；印度火箭公司Rocket宣布关闭。\n3. 硬件与产品评测：Kindle Paperwhite 2026款回归翻页按钮但价格上涨；QuietOn 4降噪耳机在印度嘈杂环境中表现良好但有明显短板；凯迪拉克Vistiq被视为豪华超值之选但优惠可能不持久。\n4. 商业与市场趋势：新闻通讯业务是否放缓引发讨论；特朗普支持的加密货币代币再度下跌；面向女性体育的新应用上线。\n5. 内容与文化：VisionQuest获评令人满意的WandaVision三部曲终章；Sakana AI CEO称本土模型意义不止于日本国家安全。\n\n今日最值得关注的是AI伦理与法律争议的多线发酵——从Anthropic否认模型被训练破坏工作，到OpenAI反诉苹果，AI治理与责任边界正成为行业核心议题。",
       "count": 40
     },
     "ai": {
@@ -533,6 +533,78 @@
           "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT"
         },
         {
+          "id": "05b4267114f7",
+          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+          "link": "https://www.qbitai.com/2026/11/513767.html",
+          "description": "辍学并加入AI实验室",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 14:27:27 +0000"
+        },
+        {
+          "id": "6e6d1492f3f1",
+          "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+          "link": "https://www.qbitai.com/2026/11/513753.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 14:27:14 +0000"
+        },
+        {
+          "id": "2fff38fc87dc",
+          "title": "腾讯AI赛马：WorkBuddy已立",
+          "link": "https://www.qbitai.com/2026/11/513721.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 06:48:54 +0000"
+        },
+        {
+          "id": "83c238d67e63",
+          "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "link": "https://www.qbitai.com/2026/11/513695.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 06:37:47 +0000"
+        },
+        {
+          "id": "7f0fd32e55d5",
+          "title": "机器人也有“三折叠”了！明年量产进家庭",
+          "link": "https://www.qbitai.com/2026/11/513654.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 04:53:48 +0000"
+        },
+        {
+          "id": "ed0221cbe1f6",
+          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+          "link": "https://www.qbitai.com/2026/11/513642.html",
+          "description": "让安全训练持续获得新的挑战与反馈",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 04:23:23 +0000"
+        },
+        {
+          "id": "81b9831679d2",
+          "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+          "link": "https://www.qbitai.com/2026/11/513627.html",
+          "description": "怕是要被Claude给搅黄了",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 04:20:03 +0000"
+        },
+        {
+          "id": "39f9fe5b07ee",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "link": "https://www.qbitai.com/2026/11/513611.html",
+          "description": "马斯克：亟需反内鬼机制",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Sun, 29 Nov 2026 03:30:12 +0000"
+        },
+        {
           "id": "41b1dcdabd1f",
           "title": "200亿美元…史上最贵AI自媒体",
           "link": "https://www.qbitai.com/2026/11/513577.html",
@@ -549,340 +621,15 @@
           "source": "量子位",
           "category": "ai",
           "pub_date": "Sat, 28 Nov 2026 14:29:15 +0000"
-        },
-        {
-          "id": "cbdb3e20d245",
-          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-          "link": "https://www.qbitai.com/2026/11/513535.html",
-          "description": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Sat, 28 Nov 2026 14:12:50 +0000"
-        },
-        {
-          "id": "e59beccc0789",
-          "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-          "link": "https://www.qbitai.com/2026/11/513507.html",
-          "description": "这还只是热身",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Sat, 28 Nov 2026 12:53:02 +0000"
-        },
-        {
-          "id": "247fcf8e3e14",
-          "title": "最新：黎曼猜想证明通过独立验证！",
-          "link": "https://www.qbitai.com/2026/11/513484.html",
-          "description": "六种检查全通过",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Sat, 28 Nov 2026 12:42:37 +0000"
-        },
-        {
-          "id": "c1b503e17600",
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "link": "https://www.qbitai.com/2026/11/513463.html",
-          "description": "为了证明黎曼猜想，他已经准备了十几年",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Sat, 28 Nov 2026 12:25:48 +0000"
-        },
-        {
-          "id": "8edc919f520f",
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "link": "https://www.qbitai.com/2026/11/513428.html",
-          "description": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Sat, 28 Nov 2026 05:54:46 +0000"
-        },
-        {
-          "id": "778b3d3fbfaa",
-          "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-          "link": "https://www.qbitai.com/2026/11/513352.html",
-          "description": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Fri, 27 Nov 2026 14:07:33 +0000"
-        },
-        {
-          "id": "5538cdde8c7e",
-          "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-          "link": "https://www.qbitai.com/2026/11/513346.html",
-          "description": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Fri, 27 Nov 2026 11:18:24 +0000"
-        },
-        {
-          "id": "85669fc957cf",
-          "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-          "link": "https://www.qbitai.com/2026/11/513320.html",
-          "description": "淡泊名利，实至名归🎉",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Fri, 27 Nov 2026 07:39:18 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **视频生成与模型能力突破**：Hugging Face展示用Trainium3芯片运行LTX-2.5生成视频；OpenAI的GPT-6展现出内在的蛋白质设计能力，并推出用Astra搜寻遥远行星的应用。\n2. **智能体（Agent）系统成为焦点**：Hugging Face发布多智能体系统的构建、训练与评估指南，以及智能体评估的搭建与维护方法，并探讨科学家对AI智能体的界限；OpenAI的iFood案例展示在1.5万个代码仓库中扩展编码智能体。\n3. **推理性能与基准测试工具完善**：Hugging Face推出面向AMD Ryzen和Radeon的llama.cpp基准测试面板，并分享在单块RTX PRO 6000上对Inkling 2 Mini进行爬山式推理优化的实践。\n4. **搜索与语音应用持续落地**：Google推出更个性化、专属化的搜索体验；Hugging Face展示基于CUGA的印度语语音智能体；OpenAI分享Clay利用Codex和ChatGPT助力销售团队的案例。\n\n今日最值得关注的是智能体系统从构建、评估到大规模生产部署（如iFood覆盖1.5万仓库）的全面成熟化趋势。",
+      "summary": "今日AI动态摘要\n\n1. **视频生成与推理优化**：Hugging Face展示用Trainium3芯片运行LTX-2.5生成视频，并推出面向AMD Ryzen/Radeon的llama.cpp基准测试面板，体现硬件适配与推理效率的持续优化。\n2. **多智能体系统与评估方法**：Hugging Face发布多智能体系统（群体/集群）的构建、训练与评估指南，以及智能体评估体系的搭建与维护方法，同时探讨科学家对AI智能体的边界界定。\n3. **模型能力与行业应用拓展**：OpenAI称GPT-6展现内在蛋白质设计能力，Astra用于搜寻遥远行星；Google展示Gemini助力Golden State组织与球迷、个性化搜索升级；企业侧iFood在1.5万个代码库规模化部署编码智能体，Clay用Codex与ChatGPT助力销售团队。\n\n今日最值得关注的是GPT-6展现的内在蛋白质设计能力，标志着大模型正从通用对话加速迈向科学发现等专业领域。",
       "count": 28
     },
     "cctv": {
-      "articles": [
-        {
-          "id": "0a07a628c830",
-          "title": "\"Self driving\" Lidar domes now a status symbol in China, fakes for sale",
-          "link": "https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/",
-          "description": "Article URL: https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/ Comments URL: https://news.ycombinator.com/item?id=50683460 Points: 7 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 23:55:48 +0000"
-        },
-        {
-          "id": "2b7e684b1d44",
-          "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-          "link": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
-          "description": "Article URL: https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2 Comments URL: https://news.ycombinator.com/item?id=50680578 Points: 7 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 18:35:21 +0000"
-        },
-        {
-          "id": "6fbc5cbc551a",
-          "title": "Nvidia Blackwell chips turn up at China site tied to Alice Huang",
-          "link": "https://economictimes.indiatimes.com/news/international/business/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang/articleshow/136221540.cms?from=mdr",
-          "description": "Article URL: https://economictimes.indiatimes.com/news/international/business/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang/articleshow/136221540.cms?from=mdr Comments URL: https://news.ycombinator.com/item?id=50678050 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 14:25:46 +0000"
-        },
-        {
-          "id": "1252863c93e4",
-          "title": "Empress Wu Zetian Ruled China Through Blood and Reform",
-          "link": "https://www.thecollector.com/empress-wu-zetian-transformed-china-blood-reform/",
-          "description": "Article URL: https://www.thecollector.com/empress-wu-zetian-transformed-china-blood-reform/ Comments URL: https://news.ycombinator.com/item?id=50677357 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 13:22:56 +0000"
-        },
-        {
-          "id": "cf9733e9a9a5",
-          "title": "AI micro dramas turn China's entertainment industry on its head",
-          "link": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-          "description": "Article URL: https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952 Comments URL: https://news.ycombinator.com/item?id=50674540 Points: 8 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 04:01:59 +0000"
-        },
-        {
-          "id": "8db6292989b1",
-          "title": "Game-Changing Move Just Gave America the Edge over China in AI",
-          "link": "https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c",
-          "description": "Article URL: https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c Comments URL: https://news.ycombinator.com/item?id=50673192 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 28 Nov 2026 00:38:56 +0000"
-        },
-        {
-          "id": "cd67469cf158",
-          "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang Comments URL: https://news.ycombinator.com/item?id=50672869 Points: 7 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 23:56:57 +0000"
-        },
-        {
-          "id": "32c580d4d0db",
-          "title": "China could use robot dogs to guard its lunar bases, study suggests",
-          "link": "https://www.independent.co.uk/space/china-robot-dogs-moon-lunar-base-b3030293.html",
-          "description": "Article URL: https://www.independent.co.uk/space/china-robot-dogs-moon-lunar-base-b3030293.html Comments URL: https://news.ycombinator.com/item?id=50672164 Points: 1 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 22:09:37 +0000"
-        },
-        {
-          "id": "a062e4d2657f",
-          "title": "Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-          "link": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-          "description": "Article URL: https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433 Comments URL: https://news.ycombinator.com/item?id=50671959 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 21:42:15 +0000"
-        },
-        {
-          "id": "9bc5dbfe14f3",
-          "title": "Dutch foreign minister urges U.S. to drop proposed restrictions on ASML in China",
-          "link": "https://nltimes.nl/2026/11/25/dutch-foreign-minister-urges-us-drop-proposed-restrictions-asml-china",
-          "description": "Article URL: https://nltimes.nl/2026/11/25/dutch-foreign-minister-urges-us-drop-proposed-restrictions-asml-china Comments URL: https://news.ycombinator.com/item?id=50671707 Points: 6 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 21:14:40 +0000"
-        },
-        {
-          "id": "411470b70149",
-          "title": "Nvidia Blackwell chips surface at China site linked to Megaspeed",
-          "link": "https://cryptobriefing.com/nvidia-blackwell-chips-china-megaspeed/",
-          "description": "Article URL: https://cryptobriefing.com/nvidia-blackwell-chips-china-megaspeed/ Comments URL: https://news.ycombinator.com/item?id=50669498 Points: 7 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 17:39:05 +0000"
-        },
-        {
-          "id": "96d974a70558",
-          "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-          "link": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
-          "description": "Article URL: https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html Comments URL: https://news.ycombinator.com/item?id=50667294 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 14:21:57 +0000"
-        },
-        {
-          "id": "9bd74933e053",
-          "title": "Farmers' Markets for the Masses: The Key to China's Vibrant Local Food Culture",
-          "link": "https://www.sixthtone.com/news/1019324",
-          "description": "Article URL: https://www.sixthtone.com/news/1019324 Comments URL: https://news.ycombinator.com/item?id=50666743 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 13:32:59 +0000"
-        },
-        {
-          "id": "8a60e0492a7a",
-          "title": "Microsoft: China's Salt Typhoon hackers are using Artex",
-          "link": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-          "description": "Article URL: https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool Comments URL: https://news.ycombinator.com/item?id=50666374 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 12:54:07 +0000"
-        },
-        {
-          "id": "3bd15e825b9a",
-          "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang Comments URL: https://news.ycombinator.com/item?id=50665906 Points: 15 # Comments: 5",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 12:02:12 +0000"
-        },
-        {
-          "id": "bf081a90307b",
-          "title": "China launches Shenzhou spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-          "link": "https://apnews.com/article/china-space-shenzhou-24-543306bfe17419395d10fae107500564",
-          "description": "Article URL: https://apnews.com/article/china-space-shenzhou-24-543306bfe17419395d10fae107500564 Comments URL: https://news.ycombinator.com/item?id=50662596 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 27 Nov 2026 03:54:20 +0000"
-        },
-        {
-          "id": "38502fa1125a",
-          "title": "China car ban at the 'one yard line' in Congress",
-          "link": "https://www.politico.com/news/2026/11/26/congress-china-cars-autos-ban-lame-duck-01183667",
-          "description": "Article URL: https://www.politico.com/news/2026/11/26/congress-china-cars-autos-ban-lame-duck-01183667 Comments URL: https://news.ycombinator.com/item?id=50659626 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 26 Nov 2026 20:48:21 +0000"
-        },
-        {
-          "id": "6889ca075c2d",
-          "title": "The Other Nvidia Romance with an Executive at a Company Linked to China",
-          "link": "https://www.wsj.com/finance/stocks/nvidia-china-executive-affair-jay-puri-cenly-chen-a42d733b",
-          "description": "Article URL: https://www.wsj.com/finance/stocks/nvidia-china-executive-affair-jay-puri-cenly-chen-a42d733b Comments URL: https://news.ycombinator.com/item?id=50657023 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 26 Nov 2026 16:48:00 +0000"
-        },
-        {
-          "id": "253c98103205",
-          "title": "Trade minister hits out at US bill to curb ASML sales to China",
-          "link": "https://www.dutchnews.nl/2026/11/trade-minister-hits-out-at-us-bill-to-curb-asml-sales-to-china/",
-          "description": "Article URL: https://www.dutchnews.nl/2026/11/trade-minister-hits-out-at-us-bill-to-curb-asml-sales-to-china/ Comments URL: https://news.ycombinator.com/item?id=50655307 Points: 4 # Comments: 8",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 26 Nov 2026 13:51:33 +0000"
-        },
-        {
-          "id": "6a421017312b",
-          "title": "The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]",
-          "link": "https://www.youtube.com/watch?v=NpsUhS7Mi5w",
-          "description": "Article URL: https://www.youtube.com/watch?v=NpsUhS7Mi5w Comments URL: https://news.ycombinator.com/item?id=50654862 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 26 Nov 2026 13:01:31 +0000"
-        },
-        {
-          "id": "96b0944b806d",
-          "title": "Same-generation CPUs from 4 China clouds are within 8%, storage differs 6x",
-          "link": "https://chinaready.co/research/china-cloud-vm-benchmark-report/",
-          "description": "Article URL: https://chinaready.co/research/china-cloud-vm-benchmark-report/ Comments URL: https://news.ycombinator.com/item?id=50654726 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 26 Nov 2026 12:47:28 +0000"
-        },
-        {
-          "id": "148475defcbd",
-          "title": "The Match Act could hand China the keys to advanced lithography",
-          "link": "https://bits-chips.com/article/the-match-act-could-hand-china-the-keys-to-advanced-lithography/",
-          "description": "Article URL: https://bits-chips.com/article/the-match-act-could-hand-china-the-keys-to-advanced-lithography/ Comments URL: https://news.ycombinator.com/item?id=50644052 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 16:20:54 +0000"
-        },
-        {
-          "id": "42a7c57f500b",
-          "title": "US announces new tariff proposals on EU, China, and other trade partners",
-          "link": "https://www.bbc.com/news/live/cqglr4708r85t",
-          "description": "Article URL: https://www.bbc.com/news/live/cqglr4708r85t Comments URL: https://news.ycombinator.com/item?id=50642216 Points: 7 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 13:45:12 +0000"
-        },
-        {
-          "id": "6f8d20c5a503",
-          "title": "Alice Huang-linked firms helped fund China AI sector, probe shows",
-          "link": "https://www.reuters.com/video/watch/idRW107225112026RP1/",
-          "description": "Article URL: https://www.reuters.com/video/watch/idRW107225112026RP1/ Comments URL: https://news.ycombinator.com/item?id=50641822 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 13:07:30 +0000"
-        },
-        {
-          "id": "02693cf0ae45",
-          "title": "EU plans €50B tech fund to close gap with US and China",
-          "link": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0",
-          "description": "Article URL: https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0 Comments URL: https://news.ycombinator.com/item?id=50640708 Points: 3 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 10:25:53 +0000"
-        },
-        {
-          "id": "f06335a43796",
-          "title": "Is China behind a wave of AI fake videos targeting Taiwan?",
-          "link": "https://www.bbc.com/news/articles/cv702rw7dzx5o",
-          "description": "Article URL: https://www.bbc.com/news/articles/cv702rw7dzx5o Comments URL: https://news.ycombinator.com/item?id=50640408 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 09:43:22 +0000"
-        },
-        {
-          "id": "6fe1ab750999",
-          "title": "The US-China Open-Weight Feedback Loop",
-          "link": "https://sebastianraschka.com/blog/2026/us-china-open-weight-feedback-loop.html",
-          "description": "Article URL: https://sebastianraschka.com/blog/2026/us-china-open-weight-feedback-loop.html Comments URL: https://news.ycombinator.com/item?id=50639323 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 06:50:07 +0000"
-        },
-        {
-          "id": "b8cfa2149e69",
-          "title": "Investigation uncovers influencers paid to promote Nvidia to China",
-          "link": "https://www.techradar.com/pro/days-after-nvidia-ceo-resigned-journalists-unearth-covert-influence-operation-using-right-wing-outlets-to-promote-nvidia-ai-chip-export-to-china",
-          "description": "Article URL: https://www.techradar.com/pro/days-after-nvidia-ceo-resigned-journalists-unearth-covert-influence-operation-using-right-wing-outlets-to-promote-nvidia-ai-chip-export-to-china Comments URL: https://news.ycombinator.com/item?id=50638960 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 25 Nov 2026 05:43:32 +0000"
-        }
-      ],
-      "summary": "今日新闻联播动态摘要\n\n1. 英伟达Blackwell芯片现身中国相关站点，涉及Alice Huang与Megaspeed，引发出口管制关注。\n2. 中国在网络安全领域已比肩Anthropic，AI竞赛格局出现重置；同时有报道称中国及朝鲜黑客利用ARTEX AI工具入侵全球科技系统。\n3. 荷兰外长呼吁美国放弃对ASML在华业务的拟议限制；中国AI微短剧颠覆娱乐产业。\n4. 研究显示中国或使用机器狗守卫月球基地；中国自动驾驶激光雷达成为身份象征，市场出现仿制品。\n5. 武周则天以血腥与改革统治中国的历史话题受关注；中国农贸市场展现地方饮食文化活力。\n\n今日最值得关注的是英伟达Blackwell芯片流向中国相关站点的多起报道，这可能对中美AI竞争与出口管制政策产生重要影响。",
-      "count": 28
+      "articles": [],
+      "summary": "今日暂无相关新闻。",
+      "count": 0
     }
   }
 }
