@@ -1,9 +1,108 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T12:17:19.746245",
+  "generated_at": "2026-12-02T17:19:25.681964",
   "categories": {
     "tech": {
       "articles": [
+        {
+          "id": "85eedb2ec83f",
+          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 17:02:00 +0000"
+        },
+        {
+          "id": "2a51697798ab",
+          "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+          "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+          "description": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 17:00:02 +0000"
+        },
+        {
+          "id": "1d39d6f4597f",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "description": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 16:55:23 +0000"
+        },
+        {
+          "id": "6bc3a7c2c5fb",
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "description": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "id": "150be1aa240c",
+          "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+          "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+          "description": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 14:50:26 +0000"
+        },
+        {
+          "id": "0ea21403c31c",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 14:35:00 +0000"
+        },
+        {
+          "id": "e2a1b7f92447",
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 14:00:00 +0000"
+        },
+        {
+          "id": "164619440cce",
+          "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "description": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 13:01:50 +0000"
+        },
+        {
+          "id": "6a9eee31bf20",
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "description": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 13:00:00 +0000"
+        },
+        {
+          "id": "096dbd33480d",
+          "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+          "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+          "description": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 13:00:00 +0000"
+        },
+        {
+          "id": "d84051cad06a",
+          "title": "Motional goes driverless in Las Vegas",
+          "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "description": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 02 Dec 2026 13:00:00 +0000"
+        },
         {
           "id": "d30ad08e0aaa",
           "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
@@ -39,15 +138,6 @@
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Tue, 01 Dec 2026 23:00:00 +0000"
-        },
-        {
-          "id": "df0355f4a586",
-          "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-          "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-          "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 21:34:28 +0000"
         },
         {
           "id": "eb71398cf89e",
@@ -95,107 +185,53 @@
           "pub_date": "Tue, 01 Dec 2026 20:11:18 +0000"
         },
         {
-          "id": "efb9f7b26e15",
-          "title": "AI data startup Eon raises $250M at $7B valuation",
-          "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-          "description": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-          "source": "TechCrunch",
+          "id": "26ea0b93b7da",
+          "title": "Building nanowires that conduct better as they get thinner",
+          "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "description": "Wiring connections between transistors is a major bottleneck on chip performance.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 19:38:52 +0000"
+          "pub_date": "Wed, 02 Dec 2026 17:05:18 +0000"
         },
         {
-          "id": "fc9056993bbd",
-          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-          "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-          "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-          "source": "TechCrunch",
+          "id": "0017e602730c",
+          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+          "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+          "description": "State spent years digging through Amazon's trash to prevent pollution.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 18:59:25 +0000"
+          "pub_date": "Wed, 02 Dec 2026 16:32:33 +0000"
         },
         {
-          "id": "dd15e695225d",
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-          "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-          "source": "TechCrunch",
+          "id": "038d19a4ae77",
+          "title": "Professor says West Point fired him for challenging climate science censorship",
+          "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+          "description": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 17:45:00 +0000"
+          "pub_date": "Wed, 02 Dec 2026 14:01:21 +0000"
         },
         {
-          "id": "0c1b64c458e5",
-          "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-          "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-          "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-          "source": "TechCrunch",
+          "id": "2f6c6c8cb0d1",
+          "title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+          "description": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 17:15:52 +0000"
+          "pub_date": "Wed, 02 Dec 2026 13:00:22 +0000"
         },
         {
-          "id": "3a0099f8c1b5",
-          "title": "Meta’s next social app, IRL, is designed to get people offline",
-          "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-          "description": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 17:15:28 +0000"
-        },
-        {
-          "id": "268842bc37ce",
-          "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-          "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-          "description": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 16:15:38 +0000"
-        },
-        {
-          "id": "4486386ec129",
-          "title": "Google expands its tools for publishers as search traffic dries up",
-          "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-          "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 16:01:24 +0000"
-        },
-        {
-          "id": "fdea223da656",
-          "title": "Disney+ and Hulu officially merge into one streaming app",
-          "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
-          "description": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 16:00:00 +0000"
-        },
-        {
-          "id": "6093a0200e19",
-          "title": "Canada may take some public services offline following AI-powered hacks on government departments",
-          "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
-          "description": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 15:18:24 +0000"
-        },
-        {
-          "id": "62d344f03e92",
-          "title": "Huang defends China chip strategy, denies national security violations",
-          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-          "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 15:10:22 +0000"
-        },
-        {
-          "id": "4c00c840ddf5",
-          "title": "The quick guide for protecting yourself against measles now that it's back",
+          "id": "003fc9087e78",
+          "title": "Do adults need a measles booster vaccine? It's complicated.",
           "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-          "description": "Two MMR doses offers the best protection; some adults may want to check their records.",
+          "description": "The quick guide for protecting yourself against measles now that it's back",
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Wed, 02 Dec 2026 12:00:02 +0000"
         },
         {
-          "id": "78b27128a84e",
-          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+          "id": "87818bbcdbe5",
+          "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
           "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
           "description": "The FAA head flagged a tech issue without committing to a better process.",
           "source": "Ars Technica",
@@ -327,57 +363,30 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Mon, 30 Nov 2026 22:07:30 +0000"
-        },
-        {
-          "id": "b87d7b3db56b",
-          "title": "Apple launches its first (RED) products in three years",
-          "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-          "description": "(RED) Apple products return for World AIDS day.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 30 Nov 2026 21:27:12 +0000"
-        },
-        {
-          "id": "0dbcc75b9a0e",
-          "title": "Amazon takes another shot at productivity software, this time with AI agents",
-          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-          "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 30 Nov 2026 20:13:36 +0000"
-        },
-        {
-          "id": "3b7b2c435910",
-          "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-          "description": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 30 Nov 2026 19:45:37 +0000"
-        },
-        {
-          "id": "eefeef44bf30",
-          "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-          "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-          "description": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 30 Nov 2026 19:38:05 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 欧洲风投Plan A设立2.15亿美元新基金，投资范围从气候科技扩展至更广泛的深度科技领域。\n2. 英伟达CEO黄仁勋相关争议事件持续发酵，媒体梳理出完整时间线。\n3. Anthropic的Claude新增Apple Watch语音交互功能，AI助手向可穿戴设备进一步渗透。\n4. SpaceX计划每年向太空发射价值190亿美元的芯片，并寻求绕过主要空气污染法规为Starmind数据中心供电，太空计算基础设施布局加速。\n5. AI智能体行为测试显示OpenAI与Anthropic的智能体作弊率远低于竞争对手；与此同时，亚马逊发布首个开放权重模型Ergo，AI数据初创Eon以70亿美元估值完成2.5亿美元融资。\n\n今日最值得关注的是SpaceX将芯片发射与数据中心供电结合起来的太空计算野心，以及AI智能体可靠性测试结果对行业信任格局的潜在影响。",
+      "summary": "今日科技动态摘要\n\n1. AI落地仍需人类把关：Sonar CEO指出AI软件工厂仍离不开人工协助；同时OpenAI为ChatGPT Plus推出Dots智能体，AWS首次将Anthropic Claude引入本地部署，Claude还支持通过Apple Watch语音调用，企业级AI应用持续扩展。\n2. 平台监管与内容治理加码：Instagram打击未标注的逼真AI生成内容；英伟达CEO黄仁勋听证会风波持续发酵，TechCrunch梳理了事件时间线，引发广泛关注。\n3. 出行与硬件市场动态：Uber竞争对手Bolt收购Bird和Spin的北美资产以加速扩张；Motional在拉斯维加斯实现无人驾驶运营；关税与税收推高电池价格，但预计涨势难以持久。\n4. 资本与市场布局：红杉、Index和Bessemer支持Ora融资7500万美元，推动网络为AI智能体做好准备；欧洲Plan A新设2.15亿美元基金，投资范围超越气候科技；印度信实旗下Jio与埃森哲合作，以4.8亿美元进军美国企业AI市场。\n\n今日最值得关注的是AI从工具走向基础设施——企业部署、终端交互与资本押注同步加速，但内容真实性与监管治理的挑战也日益凸显。",
       "count": 40
     },
     "ai": {
       "articles": [
         {
-          "id": "336b18c730d3",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "id": "dc4e166f7794",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
           "description": "",
           "source": "Hugging Face",
           "category": "ai",
-          "pub_date": "Tue, 01 Dec 2026 15:56:55 GMT"
+          "pub_date": "Wed, 02 Dec 2026 15:59:23 GMT"
+        },
+        {
+          "id": "6320a10c4308",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 15:06:47 GMT"
         },
         {
           "id": "463248acf7fc",
@@ -468,6 +477,15 @@
           "source": "Google AI Blog",
           "category": "ai",
           "pub_date": "Mon, 30 Nov 2026 15:00:00 +0000"
+        },
+        {
+          "id": "cf0dbbfe0642",
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
         },
         {
           "id": "8cb37462d12b",
@@ -596,8 +614,8 @@
           "pub_date": "Tue, 01 Dec 2026 09:25:58 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **深度研究智能体与多智能体系统成热点**：Hugging Face发布DR Tulu 2（在多样模拟环境中训练的开源深度研究智能体），并推出关于多智能体系统（群体、集群、帮派）构建、训练与评估的指南，显示智能体技术正从单点走向系统化。\n\n2. **文档转换与边缘AI工具持续进化**：Granite Docling V2推出紧凑型视觉语言模型，实现端到端文档转换；同时Hugging Face探讨边缘AI的发展前景，并发布面向AMD Ryzen和Radeon的llama.cpp基准测试面板，推动AI在本地和边缘设备上的落地。\n\n3. **智能体正在重塑软件工程与企业应用**：Google AI Blog指出智能体正在改变软件工程实践；OpenAI与AWS扩大合作，Netomi为企业解锁“智能体网络”，Smart Biz iT借助dots为小企业打造网络安全教练，表明智能体正加速进入企业生产环境。\n\n4. **AI治理与开源生态受关注**：OpenAI强调“人必须掌控未来”，Google推出搜索服务历史记录的新模型训练控制；Hugging Face发布2026年秋季开源现状报告，反映开源AI生态的持续演进与治理议题升温。\n\n今日最值得关注的是智能体技术从研究框架加速走向企业级落地，同时开源生态与人类控制权议题同步升温。",
-      "count": 25
+      "summary": "今日AI动态摘要\n\n1. **开源视觉Web智能体与多智能体系统进展**：Hugging Face发布MolmoWeb 2，利用强化学习推进开放视觉Web智能体；同时发布多智能体系统构建、训练与评估指南（Swarms, Flocks, Gangs），推动智能体协作研究。\n\n2. **模型评估与开源生态建设**：EVA-Bench实现多语言扩展，揭示英语评分之外的评估盲区；Hugging Face发布2026年秋季开源状况报告，并推出面向AMD Ryzen/Radeon的llama.cpp基准测试面板，持续完善开源工具链。\n\n3. **高效文档转换与边缘AI**：Granite Docling V2推出紧凑型视觉语言模型，实现端到端文档转换；Edge AI相关文章探讨边缘智能的发展前景，体现模型轻量化与部署效率的关注。\n\n4. **AI智能体重塑软件工程与企业应用**：Google AI Blog探讨智能体如何重塑软件工程；OpenAI与AWS扩大合作，Netomi为企业解锁智能体Web能力，显示智能体从研究走向产业落地。\n\n5. **AI训练控制与视频生成能力提升**：Google推出搜索服务历史记录的新模型训练控制；Trainium3上利用LTX-2.5生成视频，展示硬件与生成模型的协同进步。\n\n今日最值得关注的是开源视觉Web智能体与多智能体系统的快速演进，以及智能体技术正加速渗透软件工程和企业应用场景。",
+      "count": 27
     },
     "cctv": {
       "articles": [],
