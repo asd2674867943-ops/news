@@ -1,9 +1,99 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T16:20:15.153999",
+  "generated_at": "2026-12-03T21:24:11.304476",
   "categories": {
     "tech": {
       "articles": [
+        {
+          "id": "8d9289d0ecf5",
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 19:59:55 +0000"
+        },
+        {
+          "id": "acb6cc195521",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 19:52:11 +0000"
+        },
+        {
+          "id": "2b343e0d9856",
+          "title": "YouTube TV’s base plan price is increasing by $7",
+          "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+          "description": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 19:10:41 +0000"
+        },
+        {
+          "id": "1b8afb88a995",
+          "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+          "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+          "description": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 19:02:41 +0000"
+        },
+        {
+          "id": "eda10ba6ef51",
+          "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+          "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "description": "Pillowfort will be available users aged 18 and above at launch",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "13e279d16d72",
+          "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+          "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+          "description": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 17:40:44 +0000"
+        },
+        {
+          "id": "329fd62ef987",
+          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 17:36:34 +0000"
+        },
+        {
+          "id": "5140a796e7a0",
+          "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+          "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+          "description": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 17:25:40 +0000"
+        },
+        {
+          "id": "ab8c9e63fb53",
+          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+          "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 16:40:08 +0000"
+        },
+        {
+          "id": "ca3e20307628",
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 03 Dec 2026 16:27:49 +0000"
+        },
         {
           "id": "01b7bcc50605",
           "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -17,7 +107,7 @@
           "id": "b0e64c6b8c25",
           "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
           "link": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-          "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
+          "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Thu, 03 Dec 2026 15:44:54 +0000"
@@ -59,8 +149,8 @@
           "pub_date": "Thu, 03 Dec 2026 14:00:00 +0000"
         },
         {
-          "id": "8ef56a5f7ac7",
-          "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+          "id": "c51ba8cdbf9c",
+          "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one",
           "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
           "description": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
           "source": "TechCrunch",
@@ -95,94 +185,67 @@
           "pub_date": "Thu, 03 Dec 2026 02:10:36 +0000"
         },
         {
-          "id": "e8707e3c2759",
-          "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-          "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-          "description": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-          "source": "TechCrunch",
+          "id": "b508108ccaf9",
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+          "description": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 01:44:59 +0000"
+          "pub_date": "Thu, 03 Dec 2026 20:35:00 +0000"
         },
         {
-          "id": "233a3efc8a9a",
-          "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-          "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-          "description": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
-          "source": "TechCrunch",
+          "id": "b07ab8921acc",
+          "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+          "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+          "description": "Happy Rocky Day!",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 22:44:41 +0000"
+          "pub_date": "Thu, 03 Dec 2026 20:22:32 +0000"
         },
         {
-          "id": "eaeba567b7c9",
-          "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-          "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-          "description": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-          "source": "TechCrunch",
+          "id": "2ddaddf097db",
+          "title": "Google gives Googlebook OS some much-needed attention in big December update",
+          "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "description": "Google is addressing several notable pain points in its new laptop OS.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 21:42:03 +0000"
+          "pub_date": "Thu, 03 Dec 2026 20:01:42 +0000"
         },
         {
-          "id": "a9ada9a22de6",
-          "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-          "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-          "description": "Teens can now hail Waymo robotaxis in eight cities total.",
-          "source": "TechCrunch",
+          "id": "aead48c20c62",
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+          "description": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 21:41:32 +0000"
+          "pub_date": "Thu, 03 Dec 2026 19:50:34 +0000"
         },
         {
-          "id": "12f313473372",
-          "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-          "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-          "description": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-          "source": "TechCrunch",
+          "id": "d79226884040",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 20:53:33 +0000"
+          "pub_date": "Thu, 03 Dec 2026 19:28:02 +0000"
         },
         {
-          "id": "edca0690a304",
-          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-          "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-          "source": "TechCrunch",
+          "id": "f5dc0180530e",
+          "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+          "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+          "description": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 20:46:53 +0000"
+          "pub_date": "Thu, 03 Dec 2026 19:17:46 +0000"
         },
         {
-          "id": "b6fed58e3990",
-          "title": "Flock to lay off 28% of its staff",
-          "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-          "description": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-          "source": "TechCrunch",
+          "id": "33f1ac0dc03c",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "description": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 19:39:10 +0000"
-        },
-        {
-          "id": "87b8a796e4ab",
-          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-          "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-          "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 19:29:16 +0000"
-        },
-        {
-          "id": "f52b5e8be842",
-          "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-          "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-          "description": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 19:10:51 +0000"
-        },
-        {
-          "id": "22374ff0cee9",
-          "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-          "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-          "description": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 19:08:06 +0000"
+          "pub_date": "Thu, 03 Dec 2026 18:39:06 +0000"
         },
         {
           "id": "b510b512b5b7",
@@ -194,8 +257,8 @@
           "pub_date": "Thu, 03 Dec 2026 15:00:02 +0000"
         },
         {
-          "id": "7aabe31abdef",
-          "title": "Flock's cameras are everywhere. Its customers are starting to disappear",
+          "id": "37f21ff01779",
+          "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
           "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
           "description": "Flock is realizing that mass surveillance has a PR problem.",
           "source": "Ars Technica",
@@ -300,72 +363,9 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Wed, 02 Dec 2026 14:01:21 +0000"
-        },
-        {
-          "id": "2f6c6c8cb0d1",
-          "title": "You can now hail a robotaxi through Uber in Las Vegas",
-          "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-          "description": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 13:00:22 +0000"
-        },
-        {
-          "id": "003fc9087e78",
-          "title": "Do adults need a measles booster vaccine? It's complicated.",
-          "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-          "description": "The quick guide for protecting yourself against measles now that it's back",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 12:00:02 +0000"
-        },
-        {
-          "id": "87818bbcdbe5",
-          "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
-          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-          "description": "The FAA head flagged a tech issue without committing to a better process.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 22:51:08 +0000"
-        },
-        {
-          "id": "e78a3ac9426e",
-          "title": "German company sets its sights on super heavy rocket after historic launch",
-          "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-          "description": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 21:21:33 +0000"
-        },
-        {
-          "id": "036e81c3abf6",
-          "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-          "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-          "description": "Xerox is making new QR code stickers for the affected devices in the UK.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 21:10:04 +0000"
-        },
-        {
-          "id": "bbc34a16405f",
-          "title": "Making cement in seconds just needs a really big microwave",
-          "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-          "description": "Approach can also recycle material from ground-up concrete.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 21:01:18 +0000"
-        },
-        {
-          "id": "bd8744503fce",
-          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-          "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-          "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 01 Dec 2026 19:17:08 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 英伟达CEO黄仁勋因对华芯片销售及与特朗普的关系遭到参议员沃伦的严厉质询，同时苹果iPhone年度应用授予了一款刻意回避AI的趣味相机应用。\n2. 福特从芯片层面重新设计免手驾驶技术，率先应用于Fathom电动卡车；Waymo将机器人出租车服务扩展至另外6个城市的青少年群体。\n3. AI法律初创公司Manifest收购精品律所，可能开启行业整合趋势；Jeff Dean的新公司Discovery Loop获得12亿美元巨额种子轮融资。\n4. 地热初创公司押注激光技术可将钻井成本降低95%；Inertia Enterprises单座聚变电厂需1亿个激光二极管，并公布了建造方案。\n\n今日最值得关注的是前谷歌高管Jeff Dean的新公司Discovery Loop以12亿美元种子轮融资刷新纪录，显示资本对顶级AI人才的追逐已进入空前阶段。",
+      "summary": "今日科技动态摘要\n\n1. 英伟达CEO黄仁勋回应芯片走私争议，将供应链“泄漏”归咎为原因，并解释公司为何在2025年6月禁用Megaspeed，同时否认董事会要求其离职，但参议员沃伦就其中国芯片销售及与特朗普的关系提出尖锐批评。\n2. 特斯拉正为Cybercab车型改造服务中心，现有车主可能面临服务体验下降；福特则从芯片层面重新设计免手驾驶技术，首搭于Fathom电动卡车。\n3. 欧洲网络安全公司Aikido估值翻四倍达40亿美元，成为欧洲最有价值网络安全初创企业；Automattic在重组期间收购一款WordPress AI设计工具。\n4. YouTube TV基础套餐涨价7美元；谷歌推出协作游戏构建应用Pillowfort；Dew发布带AI代理的Arc替代浏览器；Backbone扩展至PC游戏并推出PlayStation风格手柄。\n5. 苹果年度iPhone应用为一款刻意回避AI的趣味相机应用；Spotify Wrapped“音频双胞胎”功能被指匹配并不准确。\n\n今日最值得关注的是英伟达围绕芯片走私与对华销售的持续争议，黄仁勋的公开回应与沃伦的施压表明，AI芯片出口管制正成为科技与政治交锋的核心战场。",
       "count": 40
     },
     "ai": {
@@ -470,6 +470,24 @@
           "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT"
         },
         {
+          "id": "fbff60140df7",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "0f44128a55ca",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 14:00:00 +0000"
+        },
+        {
           "id": "28c9a41d2c17",
           "title": "How agents are reshaping software engineering",
           "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -488,6 +506,15 @@
           "pub_date": "Mon, 30 Nov 2026 15:00:00 +0000"
         },
         {
+          "id": "a4b9fdcd41aa",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 12:00:00 GMT"
+        },
+        {
           "id": "c87dcbc353e2",
           "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
           "link": "https://openai.com/business/customer-stories/intuit",
@@ -495,6 +522,15 @@
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Thu, 03 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "c8f035b8b770",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT"
         },
         {
           "id": "a0d467e53b3f",
@@ -542,19 +578,19 @@
           "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
         },
         {
-          "id": "cf0dbbfe0642",
-          "title": "Bringing dots to more people in ChatGPT",
-          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "id": "1dc9c78c6c01",
+          "title": "Momentic builds software tests that adapt as products change",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
         },
         {
-          "id": "1dc9c78c6c01",
-          "title": "Momentic builds software tests that adapt as products change",
-          "link": "https://openai.com/business/customer-stories/momentic",
-          "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "id": "cf0dbbfe0642",
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
@@ -603,45 +639,9 @@
           "source": "量子位",
           "category": "ai",
           "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000"
-        },
-        {
-          "id": "35e365dde97b",
-          "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-          "link": "https://www.qbitai.com/2026/12/514540.html",
-          "description": "魏牌迈向全动力布局",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Thu, 03 Dec 2026 06:05:26 +0000"
-        },
-        {
-          "id": "e12d38bb46dd",
-          "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-          "link": "https://www.qbitai.com/2026/12/514531.html",
-          "description": "跻身300B量级第一梯队",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Thu, 03 Dec 2026 04:59:37 +0000"
-        },
-        {
-          "id": "66826cfd5e71",
-          "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-          "link": "https://www.qbitai.com/2026/12/514527.html",
-          "description": "异构智能计算联合实验室在浙江杭州正式揭牌",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Thu, 03 Dec 2026 02:25:05 +0000"
-        },
-        {
-          "id": "d40cd8056aad",
-          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-          "link": "https://www.qbitai.com/2026/12/514522.html",
-          "description": "人类不在，AI先替老马小播（ber）一会儿～",
-          "source": "量子位",
-          "category": "ai",
-          "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **开源视觉语言模型能力持续升级**：Molmo 3为开源视觉语言模型引入3D理解与定位能力；Granite Docling V2推出紧凑型视觉语言模型，实现端到端文档转换；VisionPsy2推动亚10亿参数端侧视觉语言模型的发展。\n\n2. **AI评估与基准测试走向多语言化与开放化**：EVA-Bench新增多语言版本，揭示英语评分之外的差异；Voice Code Bench加入Open ASR排行榜；智能体评估全面迁移至Hub平台。\n\n3. **AI智能体正深刻改变软件工程与安全流程**：Google探讨智能体如何重塑软件工程；Intuit与OpenAI合作构建NightFalcon，保障复杂工作流安全；VAKRA通过配置化工程为CUGA提供经验借鉴。\n\n4. **AI基础设施与训练控制持续演进**：Trainium3上利用LTX-2.5生成视频；Google推出搜索服务历史记录的新模型训练控制；AutoFA探索定向AI改进方法。\n\n今日最值得关注的是开源视觉语言模型在3D理解、端侧部署和文档转换等方向上的快速进步，以及AI智能体对软件工程范式的实质性重塑。",
+      "summary": "今日AI动态摘要\n\n1. **开源视觉语言模型能力升级**：Molmo 3为开源视觉语言模型引入3D理解与定位能力；Granite Docling V2推出紧凑型视觉语言模型，实现端到端文档转换；VisionPsy2将端侧视觉语言模型推进至10亿参数以下规模。\n\n2. **评测体系扩展与多语言化**：EVA-Bench实现多语言评测，揭示英语分数无法反映的问题；Voice Code Bench加入Open ASR排行榜；Agent评测可在Hub上完整完成。\n\n3. **AI代理重塑软件工程**：Google探讨代理如何重塑软件工程；CUGA通过VAKRA的配置化工程实践获得经验；AutoFA推动定向AI改进。\n\n4. **Gemini API与搜索服务更新**：Gemini API引入对话中途指令功能；Google发布节日趋势提示词；搜索服务历史记录推出新的模型训练控制。\n\n5. **开源生态与边缘AI**：Hugging Face发布2026年秋季开源现状报告；探讨边缘AI发展；Trainium3上利用LTX-2.5生成视频。\n\n今日最值得关注的是开源视觉语言模型在3D理解、端侧部署和文档转换等方向上的集中突破，以及AI代理对软件工程流程的持续重塑。",
       "count": 30
     },
     "cctv": {
