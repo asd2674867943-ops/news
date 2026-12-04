@@ -1,14 +1,68 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:58:17.754167",
+  "generated_at": "2026-12-04T21:50:44.522096",
   "categories": {
     "tech": {
       "articles": [
         {
+          "id": "03c3f1466a04",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 21:02:42 +0000"
+        },
+        {
+          "id": "43b7d76d1b9b",
+          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+          "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 20:51:06 +0000"
+        },
+        {
+          "id": "4016bf5dd5dc",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 18:52:15 +0000"
+        },
+        {
+          "id": "6317a625dc6d",
+          "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+          "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+          "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 14:29:53 +0000"
+        },
+        {
+          "id": "ec3633be2d81",
+          "title": "Data centers and startups face big changes with new permitting bill",
+          "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+          "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 14:14:01 +0000"
+        },
+        {
+          "id": "4ef04fe3b3c6",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 13:00:00 +0000"
+        },
+        {
           "id": "78b07937a542",
           "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
           "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-          "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+          "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Fri, 04 Dec 2026 08:50:43 +0000"
@@ -44,7 +98,7 @@
           "id": "c904b993ab57",
           "title": "Inference startup Baseten raises $3B at $30B valuation",
           "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-          "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+          "description": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Thu, 03 Dec 2026 23:49:46 +0000"
@@ -131,58 +185,103 @@
           "pub_date": "Thu, 03 Dec 2026 19:02:41 +0000"
         },
         {
-          "id": "eda10ba6ef51",
-          "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-          "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-          "description": "Pillowfort will be available to users aged 18 and above at launch.",
-          "source": "TechCrunch",
+          "id": "149bed53562c",
+          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+          "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 18:00:00 +0000"
+          "pub_date": "Fri, 04 Dec 2026 21:12:07 +0000"
         },
         {
-          "id": "13e279d16d72",
-          "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-          "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-          "description": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
-          "source": "TechCrunch",
+          "id": "57ce0ea9ec41",
+          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 17:40:44 +0000"
+          "pub_date": "Fri, 04 Dec 2026 20:37:49 +0000"
         },
         {
-          "id": "329fd62ef987",
-          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-          "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-          "source": "TechCrunch",
+          "id": "d0968a877754",
+          "title": "Chrome will stop trusting popular HTTPS certificates in March",
+          "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "description": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 17:36:34 +0000"
+          "pub_date": "Fri, 04 Dec 2026 20:09:20 +0000"
         },
         {
-          "id": "5140a796e7a0",
-          "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-          "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-          "description": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-          "source": "TechCrunch",
+          "id": "296d0959fbed",
+          "title": "Ars Live: How to make sure AI benefits society",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 17:25:40 +0000"
+          "pub_date": "Fri, 04 Dec 2026 19:48:39 +0000"
         },
         {
-          "id": "ab8c9e63fb53",
-          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-          "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-          "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-          "source": "TechCrunch",
+          "id": "a14f8c7748fc",
+          "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+          "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+          "description": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 16:40:08 +0000"
+          "pub_date": "Fri, 04 Dec 2026 19:39:23 +0000"
         },
         {
-          "id": "ca3e20307628",
-          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-          "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-          "source": "TechCrunch",
+          "id": "3d5925e59985",
+          "title": "The European Space Agency is seeking its own human spaceflight program",
+          "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+          "description": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 16:27:49 +0000"
+          "pub_date": "Fri, 04 Dec 2026 18:27:06 +0000"
+        },
+        {
+          "id": "d4178c12ad42",
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "description": "How a university team mixed people and tech to decide who needs treatment fast.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 17:37:42 +0000"
+        },
+        {
+          "id": "6ff3bc4ca1c3",
+          "title": "Research roundup: 6 cool science stories we almost missed",
+          "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+          "description": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 17:10:18 +0000"
+        },
+        {
+          "id": "cb8866e7b694",
+          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+          "description": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 16:16:49 +0000"
+        },
+        {
+          "id": "3f64133b48f5",
+          "title": "An unprecedented El Niño is making a bad climate situation worse",
+          "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+          "description": "The weather pattern could push nearly 50 million more people into food insecurity.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 14:59:01 +0000"
+        },
+        {
+          "id": "b021ed0d1ba4",
+          "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+          "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+          "description": "Help yourself to prizes by helping us raise money for good causes.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 04 Dec 2026 12:00:10 +0000"
         },
         {
           "id": "20411a0af703",
@@ -197,7 +296,7 @@
           "id": "3065d1d88ed9",
           "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
           "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-          "description": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+          "description": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Thu, 03 Dec 2026 22:27:30 +0000"
@@ -264,112 +363,22 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Thu, 03 Dec 2026 19:17:46 +0000"
-        },
-        {
-          "id": "33f1ac0dc03c",
-          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-          "description": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 18:39:06 +0000"
-        },
-        {
-          "id": "b510b512b5b7",
-          "title": "Ford issues massive recall after exhaust leaks kill two",
-          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-          "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 15:00:02 +0000"
-        },
-        {
-          "id": "37f21ff01779",
-          "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-          "description": "Flock is realizing that mass surveillance has a PR problem.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 14:50:20 +0000"
-        },
-        {
-          "id": "962445b8af93",
-          "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-          "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-          "description": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 14:00:19 +0000"
-        },
-        {
-          "id": "e0eabdb19b1e",
-          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-          "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-          "description": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 12:15:38 +0000"
-        },
-        {
-          "id": "55f8bdd86d64",
-          "title": "Amazon just broke its own record for the largest launch contract in history",
-          "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-          "description": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 10:31:08 +0000"
-        },
-        {
-          "id": "8a65182c6d39",
-          "title": "Here's what we know about China's recent test of a space weapon",
-          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "description": "The test unfolded several hundred miles above Earth in late October.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 03 Dec 2026 00:54:35 +0000"
-        },
-        {
-          "id": "ae2f5a9aed35",
-          "title": "Our 24 favorite Michael Caine performances",
-          "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-          "description": "The beloved actor and two-time Oscar winner died at the age of 93.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 21:59:12 +0000"
-        },
-        {
-          "id": "20391e9a7ffa",
-          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-          "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-          "description": "The EPA said all of its data also shows no evidence of lead deposition.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 21:41:40 +0000"
-        },
-        {
-          "id": "044b43f9cf81",
-          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-          "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-          "description": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 20:35:19 +0000"
-        },
-        {
-          "id": "01f5530e2c58",
-          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-          "description": "Google's voice models are finally getting the Gemini 4 treatment.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 02 Dec 2026 19:21:36 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 英伟达CEO黄仁勋遭美国参议院和政界人士严厉质疑，被指在国会作伪证，参议员沃伦呼吁对其提起诉讼，特朗普也支持国会展开调查；黄仁勋则将芯片走私归咎于供应链“泄漏”。\n2. AI投资热度持续高涨：推理初创公司Baseten以300亿美元估值融资30亿美元；Cognition在估值480亿美元仅三个月后便达到780亿美元估值；T. Rowe Price为后期初创企业募集8.8亿美元基金。\n3. 立陶宛一家前纺织工厂计划改造为欧洲最大的科技园区；谷歌推出协作游戏构建应用Pillowfort；YouTube TV基础套餐涨价7美元。\n4. 隐私与安全隐忧浮现：美国银行将社会安全号码分享给Reddit和X等广告巨头；氛围编程初创公司寻求广告增长但面临垃圾信息风险。\n5. 特斯拉与SpaceX暂不合并，但表示“无法保证未来不会”；特斯拉正为Cybercab改造服务中心，现有客户可能受到影响。\n\n今日最值得关注的是英伟达CEO黄仁勋面临的政治与信誉危机持续升级，可能对AI芯片行业监管格局产生深远影响。",
+      "summary": "今日科技动态摘要\n\n1. **英伟达CEO黄仁勋国会作证引发连锁危机**：黄仁勋的证词使英伟达的麻烦显著扩大，其信誉在参议院受到严重质疑。参议员沃伦指控其向国会撒谎并呼吁起诉，特朗普则表态支持国会对其展开调查。\n\n2. **AI算力成本成为失控式AI的最大障碍**：报道指出，支付算力费用是当前AI大规模发展的核心瓶颈。与此同时，推理初创公司Baseten以300亿美元估值完成30亿美元融资，显示资本仍在加速涌入AI基础设施领域。\n\n3. **OpenAI限制独立评估机构权限**：Apollo Research高管透露，OpenAI正在收紧对其独立评估方的访问限制，引发外界对AI安全审查透明度的关注。\n\n4. **印度为全球初创投资者明确税务规则**：在Tiger Global受挫之后，印度政府向全球创业投资者提供了更清晰的税务指引，有望改善外资在印投资的法律确定性。\n\n5. **数据中心与初创企业面临许可法案重大变化**：新许可法案将对数据中心和初创企业产生重大影响；同时，立陶宛一座前纺织厂改造项目瞄准成为欧洲最大科技园区。\n\n今日最值得关注的是黄仁勋国会证词引发的政治与法律连锁反应——从参议院信誉质疑到沃伦呼吁起诉、特朗普支持调查，英伟达面临的风险已从市场层面蔓延至政治层面。",
       "count": 40
     },
     "ai": {
       "articles": [
+        {
+          "id": "eea5fb8f87eb",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 15:30:06 GMT"
+        },
         {
           "id": "af535a33062e",
           "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -515,6 +524,15 @@
           "pub_date": "Mon, 30 Nov 2026 15:00:00 +0000"
         },
         {
+          "id": "f234870e2047",
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 16:00:00 GMT"
+        },
+        {
           "id": "a4b9fdcd41aa",
           "title": "How we measure alignment",
           "link": "https://openai.com/index/how-we-measure-alignment",
@@ -621,304 +639,15 @@
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "id": "a86a61fc62ee",
-          "title": "People must remain in control of the future",
-          "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Mon, 30 Nov 2026 00:00:00 GMT"
-        },
-        {
-          "id": "c6dbba379847",
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Mon, 30 Nov 2026 00:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. Qwen 4发布，主打端侧前沿智能；Molmo 3为开源视觉语言模型引入3D理解与定位能力；VisionPsy2推动亚10亿参数端侧视觉语言模型的发展。\n2. Hugging Face集中发布多项评估与开源生态进展：EVA-Bench扩展多语言评测，揭示英语分数之外的差异；Voice Code Bench加入开放ASR排行榜；State of Open Source报告回顾2026年秋季开源现状；并支持在Hub上完整评估智能体。\n3. 文档与工程工具持续演进：Granite Docling V2推出紧凑型视觉语言模型，实现端到端文档转换；VAKRA分享通过配置进行工程编排的经验；AutoFA探索定向AI改进；Edge AI专题讨论边缘智能新进展。\n4. 谷歌发布Gemini API对话中途指令功能，并回顾11月AI新闻，分享三大Gemini假日趋势及提示词，同时探讨智能体如何重塑软件工程。\n\n今日最值得关注的是端侧小型模型（Qwen 4、VisionPsy2）与开源多模态能力（Molmo 3、Granite Docling V2）同步推进，显示AI正加速向设备端和开放生态落地。",
+      "summary": "今日AI动态摘要\n\n1. **端侧与边缘AI模型密集发布**：Hugging Face集中推出多款面向边缘设备的模型，包括物理AI模型Ash、端侧智能模型Qwen 4、面向设备的亚10亿参数视觉语言模型VisionPsy2，以及紧凑型文档转换视觉语言模型Granite Docling V2，显示端侧AI能力持续增强。\n\n2. **开放视觉语言模型能力升级**：Molmo 3为开放视觉语言模型引入3D理解与定位能力；EVA-Bench新增多语言评测，揭示英语分数之外的性能差异；Voice Code Bench加入开放ASR排行榜，评测体系进一步丰富。\n\n3. **AI评测与工程化工具完善**：Hugging Face推出在Hub上完整评估智能体的方案，VAKRA分享了通过配置进行工程化治理的经验，AutoFA探索定向AI改进方法，开源生态状况报告（2026年秋季）同步发布。\n\n4. **Gemini API与产品动态**：Google推出Gemini API对话中途指令功能，并发布2026年11月AI新闻汇总及三条Gemini节日趋势与提示词建议。\n\n今日最值得关注的是端侧AI模型（Qwen 4、Ash、VisionPsy2等）的集中涌现，标志着AI能力正加速向边缘设备下沉。",
       "count": 30
     },
     "cctv": {
-      "articles": [
-        {
-          "id": "fbe1a937368c",
-          "title": "Where China's Manufacturing Scale Helps Less",
-          "link": "https://michaelhillaert1.substack.com/p/where-chinas-manufacturing-scale",
-          "description": "Article URL: https://michaelhillaert1.substack.com/p/where-chinas-manufacturing-scale Comments URL: https://news.ycombinator.com/item?id=50758958 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 04 Dec 2026 10:26:27 +0000"
-        },
-        {
-          "id": "8ef8209e5677",
-          "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-          "link": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
-          "description": "Article URL: https://www.bbc.com/news/articles/cmrrgn7k29wdo Comments URL: https://news.ycombinator.com/item?id=50756148 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 04 Dec 2026 03:41:11 +0000"
-        },
-        {
-          "id": "9a9a8fdc6e8e",
-          "title": "China is defying the laws of economics to manufacture ever more",
-          "link": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
-          "description": "Article URL: https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more Comments URL: https://news.ycombinator.com/item?id=50753064 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 21:59:15 +0000"
-        },
-        {
-          "id": "5c7d0fb6b2a0",
-          "title": "China proposes rules to stop people falling in love with humanoid robots",
-          "link": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
-          "description": "Article URL: https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html Comments URL: https://news.ycombinator.com/item?id=50752450 Points: 9 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 21:03:03 +0000"
-        },
-        {
-          "id": "f465e13febf2",
-          "title": "China seeks to regulate relationships between humans and robots",
-          "link": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
-          "description": "Article URL: https://www.bbc.com/news/articles/ckpdwyxg0nn7o Comments URL: https://news.ycombinator.com/item?id=50751332 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 19:41:47 +0000"
-        },
-        {
-          "id": "6ac38f55fc07",
-          "title": "Huang concedes computers with Nvidia chips smuggled into China",
-          "link": "https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/",
-          "description": "Article URL: https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/ Comments URL: https://news.ycombinator.com/item?id=50750434 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 18:38:53 +0000"
-        },
-        {
-          "id": "f8a4376552db",
-          "title": "'Bossy CEOs': China cracks down on microdrama tropes as industry booms",
-          "link": "https://www.bbc.com/news/articles/cr5y1v37jnz0o",
-          "description": "Article URL: https://www.bbc.com/news/articles/cr5y1v37jnz0o Comments URL: https://news.ycombinator.com/item?id=50749701 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 17:52:18 +0000"
-        },
-        {
-          "id": "a2de66f668a1",
-          "title": "China clamps down on vulgarity in booming microdrama sector",
-          "link": "https://www.channelnewsasia.com/east-asia/china-clamps-down-microdrama-vulgarity-6599101",
-          "description": "Article URL: https://www.channelnewsasia.com/east-asia/china-clamps-down-microdrama-vulgarity-6599101 Comments URL: https://news.ycombinator.com/item?id=50746629 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 14:55:14 +0000"
-        },
-        {
-          "id": "818f537d3b3f",
-          "title": "What we know about China's recent test of a space weapon",
-          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "description": "Article URL: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/ Comments URL: https://news.ycombinator.com/item?id=50745663 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 13:51:28 +0000"
-        },
-        {
-          "id": "934e91434466",
-          "title": "China's memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
-          "description": "Article URL: https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs Comments URL: https://news.ycombinator.com/item?id=50742928 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 09:11:12 +0000"
-        },
-        {
-          "id": "269451ca63ea",
-          "title": "Top Republican alleges larger Nvidia China scandal",
-          "link": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
-          "description": "Article URL: https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger Comments URL: https://news.ycombinator.com/item?id=50740600 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 04:04:18 +0000"
-        },
-        {
-          "id": "5e98c44e26ce",
-          "title": "China's Last Esperanto Students (2023)",
-          "link": "https://www.sixthtone.com/news/1013747",
-          "description": "Article URL: https://www.sixthtone.com/news/1013747 Comments URL: https://news.ycombinator.com/item?id=50739120 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 03 Dec 2026 00:59:17 +0000"
-        },
-        {
-          "id": "4ac1974e388e",
-          "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-          "link": "https://www.afp.com/en/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-china",
-          "description": "Article URL: https://www.afp.com/en/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-china Comments URL: https://news.ycombinator.com/item?id=50738386 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 23:48:40 +0000"
-        },
-        {
-          "id": "b1469762850f",
-          "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
-          "link": "https://www.rnz.co.nz/news/world/2972950/nvidia-ceo-jensen-huang-concedes-ai-chips-being-smuggled-to-china",
-          "description": "Article URL: https://www.rnz.co.nz/news/world/2972950/nvidia-ceo-jensen-huang-concedes-ai-chips-being-smuggled-to-china Comments URL: https://news.ycombinator.com/item?id=50738092 Points: 9 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 23:24:34 +0000"
-        },
-        {
-          "id": "0fc9fd3c65fa",
-          "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips",
-          "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-          "description": "Article URL: https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls Comments URL: https://news.ycombinator.com/item?id=50735149 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 20:05:44 +0000"
-        },
-        {
-          "id": "7240899a77f0",
-          "title": "China tested a new space-based weapon, Pentagon says",
-          "link": "https://www.bbc.com/news/articles/cqzjr0mk9g1do",
-          "description": "Article URL: https://www.bbc.com/news/articles/cqzjr0mk9g1do Comments URL: https://news.ycombinator.com/item?id=50735122 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 20:04:09 +0000"
-        },
-        {
-          "id": "d239de12932a",
-          "title": "Pentagon says China recently tested space weapon in Earth's orbit",
-          "link": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
-          "description": "Article URL: https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump Comments URL: https://news.ycombinator.com/item?id=50733961 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 18:57:28 +0000"
-        },
-        {
-          "id": "14202870912e",
-          "title": "Two years of China-Linked espionage commands in 23 countries, readable on GitHub",
-          "link": "https://apiiro.com/blog/gitdoor",
-          "description": "Article URL: https://apiiro.com/blog/gitdoor Comments URL: https://news.ycombinator.com/item?id=50730298 Points: 12 # Comments: 5",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 15:26:29 +0000"
-        },
-        {
-          "id": "4787c796e316",
-          "title": "OceanBase could set China's database funding record at $600M",
-          "link": "https://technode.com/2026/12/02/ants-oceanbase-nears-600-million-funding-round-set-to-break-chinas-database-funding-record/",
-          "description": "Article URL: https://technode.com/2026/12/02/ants-oceanbase-nears-600-million-funding-round-set-to-break-chinas-database-funding-record/ Comments URL: https://news.ycombinator.com/item?id=50729621 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 14:43:21 +0000"
-        },
-        {
-          "id": "1671e87f957f",
-          "title": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
-          "link": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-          "description": "Article URL: https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50729320 Points: 8 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 14:18:20 +0000"
-        },
-        {
-          "id": "5c0f60fbdb6a",
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China",
-          "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-          "description": "Article URL: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html Comments URL: https://news.ycombinator.com/item?id=50727593 Points: 4 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 10:58:28 +0000"
-        },
-        {
-          "id": "6f1691b68743",
-          "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china Comments URL: https://news.ycombinator.com/item?id=50727201 Points: 12 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 10:01:17 +0000"
-        },
-        {
-          "id": "ed5a94c7f0d4",
-          "title": "Meeks: Mr. Huang now agrees that some Nvidia chips had been diverted to China",
-          "link": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
-          "description": "Article URL: https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ Comments URL: https://news.ycombinator.com/item?id=50725599 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 05:55:27 +0000"
-        },
-        {
-          "id": "83bdc04c1861",
-          "title": "China's EV adoption rate tops 70% as petrol cars take brunt of drop in sales",
-          "link": "https://www.scmp.com/business/china-business/article/3375236/chinas-ev-adoption-rate-top-70-petrol-cars-take-brunt-drop-overall-sales",
-          "description": "Article URL: https://www.scmp.com/business/china-business/article/3375236/chinas-ev-adoption-rate-top-70-petrol-cars-take-brunt-drop-overall-sales Comments URL: https://news.ycombinator.com/item?id=50724969 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 02 Dec 2026 04:21:52 +0000"
-        },
-        {
-          "id": "111969230131",
-          "title": "Why more American tech startups are ditching Silicon Valley for China's Shenzhen",
-          "link": "https://www.nbcnews.com/world/asia/silicon-valley-shenzhen-american-startups-are-moving-chinas-tech-capit-rcna610832",
-          "description": "Article URL: https://www.nbcnews.com/world/asia/silicon-valley-shenzhen-american-startups-are-moving-chinas-tech-capit-rcna610832 Comments URL: https://news.ycombinator.com/item?id=50721852 Points: 4 # Comments: 4",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 22:18:46 +0000"
-        },
-        {
-          "id": "7bb2e9866253",
-          "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
-          "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html Comments URL: https://news.ycombinator.com/item?id=50721036 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 21:08:16 +0000"
-        },
-        {
-          "id": "e68d6b57822f",
-          "title": "China Reportedly Tested an Orbital Weapon",
-          "link": "https://www.gadgetreview.com/china-reportedly-tested-an-orbital-weapon-pentagon-confirms-awareness",
-          "description": "Article URL: https://www.gadgetreview.com/china-reportedly-tested-an-orbital-weapon-pentagon-confirms-awareness Comments URL: https://news.ycombinator.com/item?id=50720911 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 20:56:36 +0000"
-        },
-        {
-          "id": "e889b31faec5",
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-          "description": "Article URL: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html Comments URL: https://news.ycombinator.com/item?id=50719522 Points: 7 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 19:10:07 +0000"
-        },
-        {
-          "id": "86b3f1487f3b",
-          "title": "China tested new space weapon in orbit in October",
-          "link": "https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/",
-          "description": "Article URL: https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/ Comments URL: https://news.ycombinator.com/item?id=50719264 Points: 8 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 18:51:21 +0000"
-        },
-        {
-          "id": "3b9f2c50a101",
-          "title": "China joins Europe in scrapping Windows for Linux",
-          "link": "https://www.zdnet.com/article/china-drops-windows-for-linux/",
-          "description": "Article URL: https://www.zdnet.com/article/china-drops-windows-for-linux/ Comments URL: https://news.ycombinator.com/item?id=50717654 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 01 Dec 2026 17:09:28 +0000"
-        }
-      ],
-      "summary": "今日新闻联播动态摘要\n\n1. 芯片走私与出口管制博弈：英伟达CEO黄仁勋在美国参议院委员会听证中承认部分AI芯片被走私至中国，美国议员进一步指控存在更大规模的英伟达对华芯片走私问题，涉及走私、租赁和囤积等多种规避手段。\n2. 中国制造业与科技自主：中国制造业规模优势持续显现，同时中国存储芯片巨头长鑫存储（CXMT）在美国收紧限制背景下加码本土AI芯片设计。\n3. 人工智能与机器人监管：中国拟出台规则规范人与机器人之间的关系，防止人们对人形机器人产生情感依恋，并寻求对相关互动进行监管。\n4. 微短剧行业整治：随着微短剧行业蓬勃发展，中国加强对该领域的监管，打击低俗内容及“霸道总裁”等套路化剧情。\n5. 太空武器试验引发关注：中国近期进行太空武器试验，相关细节受到外界关注。\n\n今日最值得关注的发展是英伟达CEO黄仁勋在美参议院听证中承认AI芯片被走私至中国，以及美国议员据此指控存在更大规模走私网络，这标志着中美芯片出口管制博弈进一步升级。",
-      "count": 30
+      "articles": [],
+      "summary": "今日暂无相关新闻。",
+      "count": 0
     }
   }
 }
