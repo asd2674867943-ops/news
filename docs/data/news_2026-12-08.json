@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:22:48.430428",
+  "categories": {
+    "tech": {
+      "articles": [
+        {
+          "id": "597d1bd29796",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 23:21:34 +0000"
+        },
+        {
+          "id": "a1bf8d7e0365",
+          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+          "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "description": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 21:52:18 +0000"
+        },
+        {
+          "id": "2335adba65a9",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 21:23:35 +0000"
+        },
+        {
+          "id": "79ff6d6926d7",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 20:00:00 +0000"
+        },
+        {
+          "id": "68a5c7bc76a4",
+          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+          "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+          "description": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 19:56:22 +0000"
+        },
+        {
+          "id": "31a25718b1ee",
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+          "description": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 18:39:09 +0000"
+        },
+        {
+          "id": "a58c2a2c57b3",
+          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+          "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 18:37:57 +0000"
+        },
+        {
+          "id": "b20f600a4fd7",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "description": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 17:00:03 +0000"
+        },
+        {
+          "id": "529a4c2ee33a",
+          "title": "Reddit tightens teens’ access to chat, mature content, and more",
+          "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+          "description": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "1b57cb539b56",
+          "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+          "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+          "description": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 16:46:51 +0000"
+        },
+        {
+          "id": "c5738dca04e7",
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 15:47:33 +0000"
+        },
+        {
+          "id": "0e8847d30b64",
+          "title": "The New York Times is acquiring Letterboxd for $330M",
+          "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+          "description": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:35:25 +0000"
+        },
+        {
+          "id": "32835bc58980",
+          "title": "DoorDash data breach leaks over 273M users’ addresses",
+          "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:33:53 +0000"
+        },
+        {
+          "id": "1384679b7210",
+          "title": "LG’s battery business resumes partial production after cyberattack",
+          "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+          "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:18:44 +0000"
+        },
+        {
+          "id": "08795d8052cc",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:09:15 +0000"
+        },
+        {
+          "id": "957182b01973",
+          "title": "Cohere updates its open source transcription model, launches a nano version",
+          "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:00:00 +0000"
+        },
+        {
+          "id": "bb43e99d38df",
+          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+          "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 13:00:00 +0000"
+        },
+        {
+          "id": "ead052122bbf",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 06 Dec 2026 21:42:49 +0000"
+        },
+        {
+          "id": "63a448768023",
+          "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "description": "This was probably inevitable.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 06 Dec 2026 21:03:40 +0000"
+        },
+        {
+          "id": "5882bf237467",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Sun, 06 Dec 2026 20:29:22 +0000"
+        },
+        {
+          "id": "af4e23cc0c29",
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 02:25:21 +0000"
+        },
+        {
+          "id": "016c0276225d",
+          "title": "Recovered files expose years of bar exam tampering in Arkansas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+          "description": "Alleged tampering went on for 5 years.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 22:30:19 +0000"
+        },
+        {
+          "id": "e0982451a87a",
+          "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+          "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+          "description": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 22:07:54 +0000"
+        },
+        {
+          "id": "5fbd4bcf2222",
+          "title": "California orders wireless carriers to publish accurate signal strength maps",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+          "description": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 21:41:12 +0000"
+        },
+        {
+          "id": "38493dce44e7",
+          "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+          "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "description": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 19:02:43 +0000"
+        },
+        {
+          "id": "879257d44d17",
+          "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+          "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+          "description": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 17:52:54 +0000"
+        },
+        {
+          "id": "42e57692263f",
+          "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+          "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+          "description": "The 2026 season delivered some good racing despite flawed technical regulations.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 17:17:43 +0000"
+        },
+        {
+          "id": "296d0959fbed",
+          "title": "Ars Live: How to make sure AI benefits society",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 16:00:39 +0000"
+        },
+        {
+          "id": "85f106c053ca",
+          "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+          "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+          "description": "The new GT-S is more performance-focused than the Grand Touring.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 15:15:45 +0000"
+        },
+        {
+          "id": "826d28a6feaf",
+          "title": "A love letter to arcades: How I helped make Arcade Dreams",
+          "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+          "description": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:37:31 +0000"
+        },
+        {
+          "id": "55d6a4cf3059",
+          "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+          "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+          "description": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 14:27:44 +0000"
+        },
+        {
+          "id": "2245e88698dd",
+          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+          "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+          "description": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 13:20:40 +0000"
+        },
+        {
+          "id": "e32143af427a",
+          "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+          "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+          "description": "“You always gotta make a choice, Miles, or the choice will make you.”",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Mon, 07 Dec 2026 12:18:49 +0000"
+        },
+        {
+          "id": "ca5fefde1264",
+          "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+          "description": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Sun, 06 Dec 2026 17:29:12 +0000"
+        },
+        {
+          "id": "4b468cd8ef55",
+          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Sun, 06 Dec 2026 12:15:42 +0000"
+        },
+        {
+          "id": "cc9a5dbfa05f",
+          "title": "US official: China tested a new kind of space weapon nobody else has",
+          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "description": "\"China appears to have done something the United States has not done.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Sat, 05 Dec 2026 20:24:32 +0000"
+        },
+        {
+          "id": "042539352638",
+          "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+          "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Sat, 05 Dec 2026 12:00:40 +0000"
+        },
+        {
+          "id": "523231799417",
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "link": "https://zhoujingyu.com/nedo/",
+          "description": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 28 # Comments: 1",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 02:03:23 +0000"
+        },
+        {
+          "id": "25ddf0a224d5",
+          "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+          "link": "https://postbirdapp.com/",
+          "description": "Article URL: https://postbirdapp.com/ Comments URL: https://news.ycombinator.com/item?id=50803342 Points: 13 # Comments: 3",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 01:55:52 +0000"
+        },
+        {
+          "id": "3b389764f9d0",
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "description": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 50 # Comments: 21",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 01:43:08 +0000"
+        }
+      ],
+      "summary": "今日科技动态摘要\n\n1. DoorDash发生大规模数据泄露，超2.73亿用户地址信息外泄；同时DoorDash与Wing、Instinct合作推进无人机及智能代理配送， drone delivery加速主流化。\n2. 纽约时报以3.3亿美元收购Letterboxd；Reddit收紧青少年聊天及成人内容访问权限；Kindle推出“作者笔记”功能。\n3. 蓝色起源从硅谷和华尔街融资100亿美元；特斯拉与SpaceX因估值分歧取消合并；比特币价格暴跌使特朗普媒体科技集团陷入困境。\n4. Allstate CEO称大规模技术故障是“必要的”且“有意为之”；OpenAI请求驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话记录；LG电池业务遭网络攻击后恢复部分生产。\n\n今日最值得关注的是DoorDash超2.73亿用户数据泄露事件，这是近年来规模最大的用户隐私安全事故之一，凸显平台型企业在数据安全治理上的严峻挑战。",
+      "count": 40
+    },
+    "ai": {
+      "articles": [
+        {
+          "id": "80409243fb14",
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "eea5fb8f87eb",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 15:30:06 GMT"
+        },
+        {
+          "id": "af535a33062e",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "link": "https://huggingface.co/blog/qwen4",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "580c20df1ad7",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 15:55:32 GMT"
+        },
+        {
+          "id": "5e4097cd3ba2",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 05:01:31 GMT"
+        },
+        {
+          "id": "6320a10c4308",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 15:06:47 GMT"
+        },
+        {
+          "id": "e9eecc79c482",
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "link": "https://huggingface.co/blog/voice-code-bench",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "463248acf7fc",
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Tue, 01 Dec 2026 15:50:26 GMT"
+        },
+        {
+          "id": "36227d22c091",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 07 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "fbff60140df7",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "0372017d4713",
+          "title": "The latest AI news we announced in November 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "description": "Here are Google’s latest AI updates from November 2026",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "0f44128a55ca",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 14:00:00 +0000"
+        },
+        {
+          "id": "ebd62bbea531",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Sat, 05 Dec 2026 09:00:00 GMT"
+        },
+        {
+          "id": "f234870e2047",
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "id": "34606e23820e",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "a4b9fdcd41aa",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "c87dcbc353e2",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "c8f035b8b770",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "a0d467e53b3f",
+          "title": "The demand for frontier intelligence",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "id": "576dcd1ecc5b",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest",
+          "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "id": "40b02187db76",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 01:05:00 GMT"
+        },
+        {
+          "id": "33630236e064",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "5ccf412d9ce5",
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "link": "https://openai.com/business/customer-stories/godaddy",
+          "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "1dc9c78c6c01",
+          "title": "Momentic builds software tests that adapt as products change",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "cf0dbbfe0642",
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "8cb37462d12b",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 01 Dec 2026 16:30:00 GMT"
+        },
+        {
+          "id": "5418af440204",
+          "title": "Ask HN: Has the open source community adopted AI/LLM/VibeCoding",
+          "link": "https://news.ycombinator.com/item?id=50765489",
+          "description": "I am curious to know, how has the open source communtiy adopted in the new age of LLM/VibeCoding? Have the OSS projects improved the throughput of bugfixes and features ? Have code reviews and merges become faster ? Has your process moved the needle in making OSS software development more efficient? Comments URL: https://news.ycombinator.com/item?id=50765489 Points: 1 # Comments: 2",
+          "source": "HN-AI",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 19:17:19 +0000"
+        },
+        {
+          "id": "07785028c769",
+          "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+          "link": "https://www.qbitai.com/2026/12/515891.html",
+          "description": "做出“影像云平台+大模型”长期运营新模式",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 01:01:02 +0000"
+        },
+        {
+          "id": "81bf3ec0ca0c",
+          "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+          "link": "https://www.qbitai.com/2026/12/515883.html",
+          "description": "MiniMax M4还在发力",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 00:50:07 +0000"
+        },
+        {
+          "id": "090b60a8a1f7",
+          "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+          "link": "https://www.qbitai.com/2026/12/515849.html",
+          "description": "20万用户验证、覆盖29省招录库",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Mon, 07 Dec 2026 10:21:18 +0000"
+        }
+      ],
+      "summary": "今日AI动态摘要\n\n1. **端侧与边缘AI模型密集发布**：Hugging Face集中推出多款面向设备端和边缘计算的模型，包括专为边缘打造的前沿物理AI模型Ash、可在设备端运行的Qwen 4、将3D理解与定位能力引入开源视觉语言模型的Molmo 3，以及突破10亿参数以下端侧VLM边界的VisionPsy2，显示端侧智能正成为竞争焦点。\n\n2. **AI评测与基准体系持续扩展**：EVA-Bench实现多语言化，揭示英语评分之外的评估盲区；Voice Code Bench加入Open ASR排行榜；Google与Kaggle联合推出AI评估强化课程，反映出行业对模型评测标准化与多语言覆盖的重视。\n\n3. **开发工具与API能力升级**：Hugging Face发布全量Harness适配器，VAKRA通过配置化工程实践为CUGA提供经验；Google在Gemini API中引入对话中途指令功能，提升开发者对模型的动态控制能力。\n\n4. **AI应用落地与生态合作加速**：OpenAI与Anthropic就密码学最新进展发表联合声明；OpenAI扩大加州公共服务人员的AI访问权限；Sierra借助Codex在2天内完成3个月工作量，展现AI对生产力的显著提升。\n\n今日最值得关注的是端侧AI模型的集中爆发——从物理AI到小型化视觉语言模型，AI正加速从云端走向设备端。",
+      "count": 30
+    },
+    "cctv": {
+      "articles": [],
+      "summary": "今日暂无相关新闻。",
+      "count": 0
+    }
+  }
+}
