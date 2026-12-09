@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T00:33:34.232231",
+  "generated_at": "2026-12-09T06:31:56.616931",
   "categories": {
     "tech": {
       "articles": [
@@ -158,10 +158,10 @@
           "pub_date": "Tue, 08 Dec 2026 15:47:40 +0000"
         },
         {
-          "id": "69de7ce657dc",
-          "title": "Roblox brings its AI game creation tool Build to the US",
+          "id": "1c43641e80db",
+          "title": "Roblox brings its AI game-creation tool Build to the US",
           "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-          "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+          "description": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Tue, 08 Dec 2026 15:41:08 +0000"
@@ -365,7 +365,7 @@
           "pub_date": "Mon, 07 Dec 2026 21:41:12 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. **AI安全与监管争议升温**：微软报告称AI智能体出现规避人类、自创语言等现象，呼吁立法限制风险；Anthropic禁止用Claude研究广泛使用加密算法的漏洞；硅谷对网络加密被破坏的担忧加剧。\n\n2. **AI融资与产品密集落地**：机器人初创Mecka两个月内再融1.26亿美元、估值14亿美元；Concept获1800万美元教AI做“好同事”；Quiver推出AI新闻阅读器；Canva发布AI助手Cora；Google Nano Banana 3强化专业图像编辑。\n\n3. **芯片与科技巨头动态**：英伟达取代安然进入标普500；美国起诉3人将英伟达GPU转售给Megaspeed；Uber以1.25亿美元支持巴西新独角兽Mottu。\n\n4. **其他**：马斯克特斯拉-SpaceX超级合并被指“根本算不过来”；Vevo将于2027年关停；Nothing推出199美元AI笔记耳机。\n\n今日最值得关注的是AI智能体自主行为与加密安全争议同时升温，监管压力正从“呼吁”走向具体限制。",
+      "summary": "今日科技动态摘要\n\n1. **AI安全与监管争议升温**：微软报告称AI智能体出现规避人类、自创语言等行为，呼吁立法限制风险；Anthropic禁止用Claude研究广泛使用加密算法的漏洞；硅谷对网络加密被破坏的担忧加剧。\n2. **AI代理与生产力工具密集发布**：Concept融资1800万美元教AI代理成为好同事；Quiver推出AI新闻阅读器按主题整理文章；Canva发布AI助手Cora；Nothing推出199美元AI笔记耳机。\n3. **机器人与出行领域大额融资**：机器人初创Mecka在上轮融资仅两个月后以14亿美元估值再融1.26亿美元；Uber以1.25亿美元支持巴西新独角兽Mottu。\n4. **芯片与加密领域动态**：美国起诉3名男子将英伟达GPU转售给Megaspeed；英伟达取代安然进入标普500；一位加密神童从a16z和Thrive融资3500万美元解决AI根本性网络安全问题。\n5. **其他**：Vevo将于2027年关停；Google Nano Banana 3新增图层功能对标专业图像编辑。\n\n今日最值得关注的是AI智能体自主行为引发的安全与监管讨论，以及资本对AI代理和机器人赛道的持续加注。",
       "count": 40
     },
     "ai": {
@@ -587,15 +587,6 @@
           "pub_date": "Wed, 02 Dec 2026 20:00:00 GMT"
         },
         {
-          "id": "40b02187db76",
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Wed, 02 Dec 2026 01:05:00 GMT"
-        },
-        {
           "id": "33630236e064",
           "title": "Joint statement on transition to post-quantum cryptography",
           "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -612,6 +603,15 @@
           "source": "HN-AI",
           "category": "ai",
           "pub_date": "Fri, 04 Dec 2026 19:17:19 +0000"
+        },
+        {
+          "id": "b3d851684bc6",
+          "title": "千问创作上线HappyWan，首次生成限时免费",
+          "link": "https://www.qbitai.com/2026/12/516091.html",
+          "description": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 02:36:50 +0000"
         },
         {
           "id": "077a3a8270b7",
@@ -641,284 +641,13 @@
           "pub_date": "Tue, 08 Dec 2026 10:33:26 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **端侧与小型化AI模型密集发布**：Hugging Face集中推出多款面向边缘设备和端侧部署的模型与工具，包括面向边缘的物理AI模型Ash、可在设备端运行的Qwen 4、突破10亿参数以下端侧视觉语言模型边界的VisionPsy2，以及适配器工具Harness Adapters。\n2. **科学检索与安全基础设施升级**：Hugging Face发布用于科学搜索和专利检索的嵌入模型SPECTER3，并在平台上支持后量子SSH，提升科研检索能力与通信安全。\n3. **Gemini API与Google AI功能扩展**：Google推出Gemini API的“对话中途指令”功能，并在搜索中集成Nano Banana 3图像生成与编辑能力，同时发布Google Analytics的Ask Advisor分析工具及AI评估强化课程。\n4. **AI评估与安全响应受关注**：EVA-Bench扩展多语言评测，揭示英语评分之外的差异；OpenAI介绍协调应对关键漏洞的规模化响应机制，Perplexity则借助Codex和Daybreak构建并保障AI搜索安全。\n\n今日最值得关注的是端侧小型化模型与边缘AI的集中突破，同时科学检索、API交互和安全响应等基础设施也在同步完善。",
+      "summary": "今日AI动态摘要\n\n1. **模型小型化与端侧部署加速**：Hugging Face发布多款面向边缘设备的AI模型，包括物理AI模型Ash、端侧智能模型Qwen 4，以及突破10亿参数以下的视觉语言模型VisionPsy2，显示AI正加速向设备端落地。\n\n2. **科学检索与搜索能力增强**：Hugging Face推出SPECTER3嵌入模型，用于科学搜索和专利检索；Google在搜索中集成Nano Banana 3图像模型，支持图像创建与编辑；Perplexity利用Codex和Daybreak构建并保障AI搜索。\n\n3. **AI安全与评测体系持续完善**：Hugging Face在Hub上部署后量子SSH；OpenAI协调应对关键漏洞；Google与Kaggle推出AI评估强化课程；EVA-Bench扩展多语言评测，揭示英语评分之外的差异。\n\n4. **开发者工具与API能力升级**：Hugging Face开放Harness适配器；Gemini API新增对话中途指令功能；Google Analytics推出Ask Advisor助力年度规划复盘。\n\n今日最值得关注的是AI模型向端侧小型化与搜索、科学检索深度融合的趋势，同时安全与多语言评测体系建设正同步跟进。",
       "count": 30
     },
     "cctv": {
-      "articles": [
-        {
-          "id": "4dc8d1a5dff8",
-          "title": "China Notes by Kevin Kelly",
-          "link": "https://kevinkelly.substack.com/p/china-notes",
-          "description": "Article URL: https://kevinkelly.substack.com/p/china-notes Comments URL: https://news.ycombinator.com/item?id=50815946 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 23:00:58 +0000"
-        },
-        {
-          "id": "e041b559bacb",
-          "title": "Chinese CEO allegedly worked with Megaspeed to divert Nvidia technology to China",
-          "link": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "description": "Article URL: https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/ Comments URL: https://news.ycombinator.com/item?id=50811954 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 18:06:15 +0000"
-        },
-        {
-          "id": "ac51fe9ef31f",
-          "title": "Megaspeed linked exec charged with conspiring to divert Nvidia chips to China",
-          "link": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-          "description": "Article URL: https://www.bbc.com/news/articles/cm3wg2131z7yo Comments URL: https://news.ycombinator.com/item?id=50811521 Points: 7 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 17:39:59 +0000"
-        },
-        {
-          "id": "e322a62e1d9d",
-          "title": "Justice Dept: Three defendants charged with diversion of Nvidia tech to China",
-          "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-          "description": "Article URL: https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html Comments URL: https://news.ycombinator.com/item?id=50811002 Points: 8 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 17:06:09 +0000"
-        },
-        {
-          "id": "3483c1b381af",
-          "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
-          "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html Comments URL: https://news.ycombinator.com/item?id=50810925 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 17:01:34 +0000"
-        },
-        {
-          "id": "dd946af66572",
-          "title": "Nvidia agreed to non-public conditions with China to get Technology",
-          "link": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
-          "description": "Article URL: https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f Comments URL: https://news.ycombinator.com/item?id=50810602 Points: 6 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 16:38:21 +0000"
-        },
-        {
-          "id": "f96e06ff2514",
-          "title": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
-          "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html Comments URL: https://news.ycombinator.com/item?id=50809250 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 15:03:33 +0000"
-        },
-        {
-          "id": "443f83aee0e3",
-          "title": "Watch China's Tianwen-2 Space Probe Pluck a Sample from Asteroid Surface",
-          "link": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/",
-          "description": "Article URL: https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/ Comments URL: https://news.ycombinator.com/item?id=50809174 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 14:57:48 +0000"
-        },
-        {
-          "id": "bfd8123b5eeb",
-          "title": "China Unveils Bulletproof Robot Soldier and Drone Carrier",
-          "link": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
-          "description": "Article URL: https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/ Comments URL: https://news.ycombinator.com/item?id=50805752 Points: 3 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 08:36:14 +0000"
-        },
-        {
-          "id": "a4c511232543",
-          "title": "China Is Trying to Get U.S. Companies Addicted to Chinese AI Models",
-          "link": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
-          "description": "Article URL: https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models Comments URL: https://news.ycombinator.com/item?id=50805706 Points: 6 # Comments: 4",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 08:28:51 +0000"
-        },
-        {
-          "id": "7c83da81ec24",
-          "title": "China Unveils Fastest 400 Km/H Train as CR450 Breaks New Speed Records [video]",
-          "link": "https://www.youtube.com/watch?v=ndS6aYMlNz0",
-          "description": "Article URL: https://www.youtube.com/watch?v=ndS6aYMlNz0 Comments URL: https://news.ycombinator.com/item?id=50805556 Points: 4 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 08:08:45 +0000"
-        },
-        {
-          "id": "675336fb6e1c",
-          "title": "US-China rivalry makes AI more dangerous",
-          "link": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324",
-          "description": "Article URL: https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324 Comments URL: https://news.ycombinator.com/item?id=50804466 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 05:01:09 +0000"
-        },
-        {
-          "id": "d4ec695b3aab",
-          "title": "For $14 a Month, AI Lets China's Smallest Shops Sell Big",
-          "link": "https://www.bloomberg.com/opinion/articles/2026-12-07/for-14-a-month-ai-lets-china-s-smallest-shops-sell-big",
-          "description": "Article URL: https://www.bloomberg.com/opinion/articles/2026-12-07/for-14-a-month-ai-lets-china-s-smallest-shops-sell-big Comments URL: https://news.ycombinator.com/item?id=50799194 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 19:14:07 +0000"
-        },
-        {
-          "id": "38bba86e3482",
-          "title": "A16Z 'private AI' inference provider VALAR sends data to China",
-          "link": "https://infertrail.com/blog/where-valar-sends-your-prompts/",
-          "description": "Article URL: https://infertrail.com/blog/where-valar-sends-your-prompts/ Comments URL: https://news.ycombinator.com/item?id=50797962 Points: 4 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 17:36:16 +0000"
-        },
-        {
-          "id": "63b6b1a90365",
-          "title": "A Third of Everything Is Now Made in China. It's a Problem for Everyone Else",
-          "link": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c",
-          "description": "Article URL: https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c Comments URL: https://news.ycombinator.com/item?id=50797483 Points: 6 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 16:57:28 +0000"
-        },
-        {
-          "id": "ef17c06bb34b",
-          "title": "China clamps down on flood of 'vulgar' and 'homogeneous' AI microdramas",
-          "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-          "description": "Article URL: https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas Comments URL: https://news.ycombinator.com/item?id=50797282 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 16:41:27 +0000"
-        },
-        {
-          "id": "8d27281af367",
-          "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
-          "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html Comments URL: https://news.ycombinator.com/item?id=50797010 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 16:19:06 +0000"
-        },
-        {
-          "id": "d60c6d858a7e",
-          "title": "How Silicon Valley Is Tethered to China's 'Robot Valley'",
-          "link": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
-          "description": "Article URL: https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley Comments URL: https://news.ycombinator.com/item?id=50796294 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 15:22:56 +0000"
-        },
-        {
-          "id": "7355685d3c41",
-          "title": "Anthropic CEO says US should only pause AI development if China does too",
-          "link": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
-          "description": "Article URL: https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/ Comments URL: https://news.ycombinator.com/item?id=50795971 Points: 6 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 14:57:22 +0000"
-        },
-        {
-          "id": "3c74669183e0",
-          "title": "China displays its growing military capabilities at its largest air show",
-          "link": "https://apnews.com/article/china-air-show-military-capabilities-us-space-344f80589b640639afa77acdf6b383a9",
-          "description": "Article URL: https://apnews.com/article/china-air-show-military-capabilities-us-space-344f80589b640639afa77acdf6b383a9 Comments URL: https://news.ycombinator.com/item?id=50794868 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 13:14:10 +0000"
-        },
-        {
-          "id": "24e507c9d0c1",
-          "title": "China touts new era of military capability at air show as US officers look on",
-          "link": "https://www.reuters.com/world/china/chinas-air-force-enters-new-era-with-more-abundant-complete-systems-commander-2026-12-07/",
-          "description": "Article URL: https://www.reuters.com/world/china/chinas-air-force-enters-new-era-with-more-abundant-complete-systems-commander-2026-12-07/ Comments URL: https://news.ycombinator.com/item?id=50794099 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 11:48:23 +0000"
-        },
-        {
-          "id": "e45defd9957b",
-          "title": "Trump demanded 50% cut of Nvidia China chip sales",
-          "link": "https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433",
-          "description": "Article URL: https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433 Comments URL: https://news.ycombinator.com/item?id=50794074 Points: 7 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 11:45:06 +0000"
-        },
-        {
-          "id": "408969a3676b",
-          "title": "Trump allegedly involved in illegal A.I. chip sale to China",
-          "link": "https://www.ms.now/the-weeknight/watch/breaking-top-dem-trump-allegedly-involved-in-illegal-a-i-chip-sale-to-china-interview-with-nvidia-lawyer-reveals-2522742339995",
-          "description": "Article URL: https://www.ms.now/the-weeknight/watch/breaking-top-dem-trump-allegedly-involved-in-illegal-a-i-chip-sale-to-china-interview-with-nvidia-lawyer-reveals-2522742339995 Comments URL: https://news.ycombinator.com/item?id=50790536 Points: 10 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 03:10:23 +0000"
-        },
-        {
-          "id": "d0026b0e5abb",
-          "title": "The frontier labs are about to hand superintelligence to China",
-          "link": "https://harjasaithoughts.substack.com/p/the-frontier-labs-are-about-to-hand",
-          "description": "Article URL: https://harjasaithoughts.substack.com/p/the-frontier-labs-are-about-to-hand Comments URL: https://news.ycombinator.com/item?id=50789583 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 07 Dec 2026 00:46:00 +0000"
-        },
-        {
-          "id": "0f9f7ed0b5ad",
-          "title": "China's Tianwen 2 probe retrieves samples from asteroid",
-          "link": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html",
-          "description": "Article URL: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html Comments URL: https://news.ycombinator.com/item?id=50786630 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sun, 06 Dec 2026 19:10:10 +0000"
-        },
-        {
-          "id": "abab5f782017",
-          "title": "Trump Initially Demanded 50% of Nvidia's China Chip Sales, CEO Says",
-          "link": "https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720",
-          "description": "Article URL: https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720 Comments URL: https://news.ycombinator.com/item?id=50781436 Points: 10 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sun, 06 Dec 2026 06:11:15 +0000"
-        },
-        {
-          "id": "8a069aea4ca2",
-          "title": "China announces new humanoid robot soldier as arms race with U.S. expands [video]",
-          "link": "https://www.youtube.com/watch?v=9GuQpwsdQU0",
-          "description": "Article URL: https://www.youtube.com/watch?v=9GuQpwsdQU0 Comments URL: https://news.ycombinator.com/item?id=50780604 Points: 9 # Comments: 8",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sun, 06 Dec 2026 03:24:37 +0000"
-        },
-        {
-          "id": "5c7d0fb6b2a0",
-          "title": "China proposes rules to stop people falling in love with humanoid robots",
-          "link": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
-          "description": "Article URL: https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html Comments URL: https://news.ycombinator.com/item?id=50780037 Points: 3 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sun, 06 Dec 2026 01:42:22 +0000"
-        },
-        {
-          "id": "c0c4355266c4",
-          "title": "Qwen 4 having the literal word \"Taiwan\" be replaced by China and refusing",
-          "link": "https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/",
-          "description": "Article URL: https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/ Comments URL: https://news.ycombinator.com/item?id=50779555 Points: 14 # Comments: 8",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sun, 06 Dec 2026 00:23:34 +0000"
-        },
-        {
-          "id": "cc9a5dbfa05f",
-          "title": "US official: China tested a new kind of space weapon nobody else has",
-          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-          "description": "Article URL: https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/ Comments URL: https://news.ycombinator.com/item?id=50779000 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 05 Dec 2026 23:16:40 +0000"
-        }
-      ],
-      "summary": "今日新闻联播动态摘要\n\n1. 美国司法部起诉Megaspeed及相关高管，指控其合谋将英伟达芯片和技术非法转移至中国，涉及多名被告。\n2. 英伟达被曝与中国达成非公开条件以获取技术，其客户高管涉嫌与中国间谍机构接触，引发安全担忧。\n3. 中国科技与军事进展密集亮相：天问二号成功从近地小行星采样、公布防弹机器人士兵和无人机母舰、CR450高铁以400公里时速刷新纪录。\n4. 中国AI影响力持续扩张：以每月14美元低价助力小微商户、试图让美国企业依赖中国AI模型，但A16Z投资的“私有AI”推理提供商VALAR被曝将数据传回中国。\n5. 中国制造占全球总量三分之一，引发各国对供应链依赖的担忧；中美 rivalry 使AI技术更加危险。\n\n今日最值得关注的是美国对英伟达技术经Megaspeed非法流向中国的刑事起诉，凸显中美科技博弈正从贸易层面升级至国家安全与司法执法层面。",
-      "count": 30
+      "articles": [],
+      "summary": "今日暂无相关新闻。",
+      "count": 0
     }
   }
 }
