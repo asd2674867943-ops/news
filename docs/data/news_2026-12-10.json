@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:55:28.451919",
+  "generated_at": "2026-12-10T10:14:52.271043",
   "categories": {
     "tech": {
       "articles": [
@@ -365,11 +365,20 @@
           "pub_date": "Tue, 08 Dec 2026 19:44:47 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. **英伟达面临多重挑战**：英伟达就业务问题发布一系列新警告，同时将CEO黄仁勋的薪酬降至1美元，释放出公司应对困境的信号。\n2. **AI领域融资与估值持续升温**：AI药物发现初创公司Valkai获红杉、Index、a16z投资，估值达15亿美元；AI搜索初创公司Exa以70亿美元估值融资5亿美元，7个月内估值翻三倍；World Mechanics以3000万美元启动，致力于透视驱动机器人的AI内部机制。\n3. **AI产品与平台动态频繁**：Anthropic为Claude推出新探索页面，支持查看同事创建的artifacts；Google推出AI代理“minis”，Meta的Muse登陆Messenger；ChatGPT重回美国iPhone免费应用下载榜首。\n4. **政策与专利博弈**：参议员Hawley提出数据中心暂停法案，成为首位提出此类法案的共和党人；Oura在与Ultrahuman的智能戒指专利战中遭遇美国专利挫折。\n5. **硬件与创业生态**：Nothing的Carl Pei表示公司在AI可穿戴领域的目标不止于挑战者；前X产品主管创立信任基础设施初创公司Foil；曾将Fig卖给亚马逊的创始人融资4100万美元，将“氛围编程”引入企业。\n\n今日最值得关注的是英伟达在业务预警与CEO降薪至1美元的双重信号下，AI芯片龙头正面临市场与经营层面的严峻考验。",
+      "summary": "今日科技动态摘要\n\n1. **英伟达面临多重挑战**：英伟达发布了一系列关于其业务问题的新警告，同时将CEO黄仁勋的薪酬降至1美元，凸显公司正处于敏感时期。\n2. **AI领域资本热度持续**：AI药物发现初创公司Valkai在获得红杉、Index、a16z投资后估值达15亿美元；AI搜索初创公司Exa以70亿美元估值融资5亿美元，7个月内估值翻了三倍。\n3. **AI产品与生态加速扩展**：Claude推出新探索页面支持查找同事创建的工件；Google发布AI代理“minis”，Meta的Muse登陆Messenger；ChatGPT再次成为美国iPhone最受欢迎免费应用。\n4. **硬件与专利竞争升温**：Oura在与Ultrahuman的智能戒指专利战中遭遇美国专利挫折；Nothing的Carl Pei表示公司在AI可穿戴领域的目标不止于挑战者。\n5. **政策与创业动态**：共和党参议员Hawley提出数据中心暂停法案；前X产品主管创办信任基础设施初创公司Foil；World Mechanics以3000万美元启动，聚焦机器人AI内部机制。\n\n今日最值得关注的是英伟达在业务预警与CEO象征性降薪之间释放的复杂信号，这可能预示AI芯片巨头正面临市场预期与经营压力的双重考验。",
       "count": 40
     },
     "ai": {
       "articles": [
+        {
+          "id": "cec317040785",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Thu, 10 Dec 2026 09:18:08 GMT"
+        },
         {
           "id": "2be203770fc8",
           "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -441,15 +450,6 @@
           "source": "Hugging Face",
           "category": "ai",
           "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "id": "5e4097cd3ba2",
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "description": "",
-          "source": "Hugging Face",
-          "category": "ai",
-          "pub_date": "Thu, 03 Dec 2026 05:01:31 GMT"
         },
         {
           "id": "43b3a8bf36f1",
@@ -623,13 +623,13 @@
           "pub_date": "Thu, 03 Dec 2026 14:00:00 GMT"
         },
         {
-          "id": "c8f035b8b770",
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "link": "https://openai.com/business/customer-stories/pillsbury",
-          "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-          "source": "OpenAI Blog",
+          "id": "5418af440204",
+          "title": "Ask HN: Has the open source community adopted AI/LLM/VibeCoding",
+          "link": "https://news.ycombinator.com/item?id=50765489",
+          "description": "I am curious to know, how has the open source communtiy adopted in the new age of LLM/VibeCoding? Have the OSS projects improved the throughput of bugfixes and features ? Have code reviews and merges become faster ? Has your process moved the needle in making OSS software development more efficient? Comments URL: https://news.ycombinator.com/item?id=50765489 Points: 1 # Comments: 2",
+          "source": "HN-AI",
           "category": "ai",
-          "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT"
+          "pub_date": "Fri, 04 Dec 2026 19:17:19 +0000"
         },
         {
           "id": "5f5aa4927b3d",
@@ -641,7 +641,7 @@
           "pub_date": "Wed, 09 Dec 2026 15:49:30 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. 小语言模型与端侧AI加速落地：Hugging Face展示在联想ThinkStation PGX（NVIDIA GB10）上24小时内可构建的小语言模型应用；Qwen 4发布主打端侧智能；VisionPsy2推动sub-1B参数级端侧视觉语言模型；Ash则定位为面向边缘设备的领先物理AI模型。\n\n2. 智能体能力持续深化：CUGA展示智能体如何“唤醒”、监听、行动并回报；Hugging Face推出recall-eval，用于评估智能体记忆能否找到答案；Google在Gemini API中引入对话中途指令（mid-conversation instructions），提升智能体交互灵活性。\n\n3. 检索与基础设施工具更新：SPECTER3发布面向科学搜索与专利检索的嵌入模型；Hub上推出后量子SSH支持；Harness Adapters全面开放，降低适配成本。\n\n4. Google多线推进AI产品化：Google AI Ultra计划可在符合条件的编码智能体中试用；推出面向政策制定者的AI研究助手共建项目；Search中上线Nano Banana 3图像生成与编辑；Google Analytics新增Ask Advisor帮助复盘2026、规划2027；并与Kaggle联合推出AI评估强化课程。\n\n今日最值得关注的是端侧小模型与智能体记忆/评估工具同步成熟，AI正从“能跑”迈向“可衡量、可部署”的实用阶段。",
+      "summary": "今日AI动态摘要\n\n1. 多语言语音识别与端侧AI模型持续进步：Hugging Face发布QVAC TranscribePsy2，实现从手机到GPU的高精度多语言语音识别；Qwen 4带来端侧前沿智能；Ash则推出面向边缘设备的领先物理AI模型。\n2. 智能体能力与评估工具不断完善：CUGA展示智能体如何监听、行动并回报；Hugging Face推出recall-eval用于评估智能体记忆检索能力；同时Harness Adapters面向所有用户开放。\n3. 科学检索与安全基础设施增强：SPECTER3推出面向科学搜索和专利检索的嵌入模型；Hub上开始支持后量子SSH，提升平台安全性。\n4. Google推进AI工具落地与人才培养：Gemini API支持对话中途指令；Search集成Nano Banana 3图像生成与编辑；Google Analytics推出Ask Advisor；并与Kaggle联合推出AI评估强化课程，同时为政策制定者联合设计AI研究助手。\n\n今日最值得关注的是端侧小模型与智能体记忆评估的同步推进，标志着AI正从“能用”加速走向“可信、可部署、可衡量”。",
       "count": 30
     },
     "cctv": {
@@ -656,7 +656,7 @@
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，推动低成本计算教育。\n2. 培训覆盖非洲课堂至埃及医疗应用等多个场景，帮助当地开发本土化解决方案。\n3. 该倡议旨在提升全球南方国家自主构建AI应用的能力，缩小数字鸿沟。\n\n今日最值得关注的是中国通过开源AI教育合作，切实赋能全球南方国家培养本土技术人才与解决方案。",
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，帮助非洲课堂、埃及医疗应用等场景培养本地化技术能力。\n2. 培训聚焦低成本计算设备与可负担的算力方案，降低发展中国家应用AI的门槛。\n3. 该倡议支持各国基于开源技术自主开发符合本地需求的解决方案，推动技术本地化落地。\n\n总结：中国通过开源AI能力建设助力全球南方国家实现技术自主，今日最值得关注的是AI普惠合作从理念走向教师培训与本地应用的实质性落地。",
       "count": 1
     }
   }
