@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:55:28.451919",
+  "categories": {
+    "tech": {
+      "articles": [
+        {
+          "id": "0def77506a12",
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 10 Dec 2026 02:00:00 +0000"
+        },
+        {
+          "id": "05a38d14f2e8",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 10 Dec 2026 00:38:14 +0000"
+        },
+        {
+          "id": "90717ef7a709",
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 22:26:39 +0000"
+        },
+        {
+          "id": "0cc7af00332a",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 22:19:32 +0000"
+        },
+        {
+          "id": "97b5269f50bf",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:48:56 +0000"
+        },
+        {
+          "id": "751c52f0c229",
+          "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+          "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+          "description": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:43:58 +0000"
+        },
+        {
+          "id": "cf31c53a57b1",
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:17:22 +0000"
+        },
+        {
+          "id": "ec5bd3d586c9",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 20:53:13 +0000"
+        },
+        {
+          "id": "38619b6b4cf5",
+          "title": "You might be able to get an iPhone Duo for the holidays after all",
+          "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+          "description": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 20:21:26 +0000"
+        },
+        {
+          "id": "774eb77e17a1",
+          "title": "AI’s Jevons paradox may be losing steam",
+          "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 20:04:30 +0000"
+        },
+        {
+          "id": "9ddfaf2790a1",
+          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "description": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 19:11:23 +0000"
+        },
+        {
+          "id": "7f43661f70e9",
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "description": "Anthropic is also releasing a curated page of public artifacts.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 19:00:00 +0000"
+        },
+        {
+          "id": "468ffedf76ae",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 17:50:19 +0000"
+        },
+        {
+          "id": "581db69266a1",
+          "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 17:47:47 +0000"
+        },
+        {
+          "id": "a7447f745550",
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "24222a08a158",
+          "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+          "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+          "description": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 16:44:28 +0000"
+        },
+        {
+          "id": "614fe51eccb6",
+          "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+          "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+          "description": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 16:33:45 +0000"
+        },
+        {
+          "id": "b7b4fd533728",
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 16:30:00 +0000"
+        },
+        {
+          "id": "2af0d4f34ccc",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 15:25:26 +0000"
+        },
+        {
+          "id": "f0d88417d023",
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "description": "Google has launched its own breed of cute little AI helpers.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 14:30:00 +0000"
+        },
+        {
+          "id": "814df4629af5",
+          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "description": "\"There is a time for many words, and there is also a time for sleep.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 23:04:03 +0000"
+        },
+        {
+          "id": "99a49bd15f56",
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "description": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 22:18:23 +0000"
+        },
+        {
+          "id": "064d31e2351f",
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+          "description": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:49:28 +0000"
+        },
+        {
+          "id": "67fb6b7608f7",
+          "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+          "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+          "description": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:29:30 +0000"
+        },
+        {
+          "id": "d3ba24074128",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "description": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 21:15:28 +0000"
+        },
+        {
+          "id": "3c5cbdc43a4a",
+          "title": "Google will spin up quantum computer at MIT in 2028",
+          "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+          "description": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 20:36:12 +0000"
+        },
+        {
+          "id": "d4e28bb2d109",
+          "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+          "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+          "description": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 20:25:04 +0000"
+        },
+        {
+          "id": "9d2e23b0c55a",
+          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+          "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+          "description": "Has the sleeping giant of the US space industry finally awoken?",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 19:50:20 +0000"
+        },
+        {
+          "id": "73b3171794f2",
+          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+          "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+          "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 19:24:38 +0000"
+        },
+        {
+          "id": "5bbd20be514f",
+          "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+          "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+          "description": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 19:11:57 +0000"
+        },
+        {
+          "id": "313209e2ee92",
+          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+          "description": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 17:57:19 +0000"
+        },
+        {
+          "id": "dafdc664dd9e",
+          "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+          "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+          "description": "Review calls emissions an “indisputable danger to human health.”",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 15:13:00 +0000"
+        },
+        {
+          "id": "3b9cb9abefb9",
+          "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+          "description": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 14:58:49 +0000"
+        },
+        {
+          "id": "44a242d93a37",
+          "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+          "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+          "description": "And what do you need if you want to join in on the fun?",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 09 Dec 2026 12:00:04 +0000"
+        },
+        {
+          "id": "846adc4e0325",
+          "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+          "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+          "description": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 23:27:28 +0000"
+        },
+        {
+          "id": "feecd02fabb6",
+          "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+          "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+          "description": "Microsoft hands migration control to IT administrators.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 23:09:00 +0000"
+        },
+        {
+          "id": "dc7d5fddb2d9",
+          "title": "US government loosens block on wind power approvals",
+          "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+          "description": "The recent infrastructure law may be driving the approvals.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 20:14:43 +0000"
+        },
+        {
+          "id": "8e39eaaedcb6",
+          "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+          "description": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 20:04:38 +0000"
+        },
+        {
+          "id": "55819741a162",
+          "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+          "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+          "description": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 19:53:50 +0000"
+        },
+        {
+          "id": "627c764f70f2",
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 08 Dec 2026 19:44:47 +0000"
+        }
+      ],
+      "summary": "今日科技动态摘要\n\n1. **英伟达面临多重挑战**：英伟达就业务问题发布一系列新警告，同时将CEO黄仁勋的薪酬降至1美元，释放出公司应对困境的信号。\n2. **AI领域融资与估值持续升温**：AI药物发现初创公司Valkai获红杉、Index、a16z投资，估值达15亿美元；AI搜索初创公司Exa以70亿美元估值融资5亿美元，7个月内估值翻三倍；World Mechanics以3000万美元启动，致力于透视驱动机器人的AI内部机制。\n3. **AI产品与平台动态频繁**：Anthropic为Claude推出新探索页面，支持查看同事创建的artifacts；Google推出AI代理“minis”，Meta的Muse登陆Messenger；ChatGPT重回美国iPhone免费应用下载榜首。\n4. **政策与专利博弈**：参议员Hawley提出数据中心暂停法案，成为首位提出此类法案的共和党人；Oura在与Ultrahuman的智能戒指专利战中遭遇美国专利挫折。\n5. **硬件与创业生态**：Nothing的Carl Pei表示公司在AI可穿戴领域的目标不止于挑战者；前X产品主管创立信任基础设施初创公司Foil；曾将Fig卖给亚马逊的创始人融资4100万美元，将“氛围编程”引入企业。\n\n今日最值得关注的是英伟达在业务预警与CEO降薪至1美元的双重信号下，AI芯片龙头正面临市场与经营层面的严峻考验。",
+      "count": 40
+    },
+    "ai": {
+      "articles": [
+        {
+          "id": "2be203770fc8",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 19:14:53 GMT"
+        },
+        {
+          "id": "d0f9513ba3fa",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 17:04:49 GMT"
+        },
+        {
+          "id": "aee0243146f6",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "49cc8a0a7e43",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "link": "https://huggingface.co/blog/allenai/specter3",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 20:06:21 GMT"
+        },
+        {
+          "id": "f017ca4c53ae",
+          "title": "Post-quantum SSH on the Hub",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "80409243fb14",
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Mon, 07 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "eea5fb8f87eb",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 15:30:06 GMT"
+        },
+        {
+          "id": "af535a33062e",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "link": "https://huggingface.co/blog/qwen4",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "5e4097cd3ba2",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 05:01:31 GMT"
+        },
+        {
+          "id": "43b3a8bf36f1",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 22:30:00 +0000"
+        },
+        {
+          "id": "961c806267f3",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "141f7a72b4df",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "8cda178cf530",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "36227d22c091",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 07 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "fbff60140df7",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 18:00:00 +0000"
+        },
+        {
+          "id": "0372017d4713",
+          "title": "The latest AI news we announced in November 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "description": "Here are Google’s latest AI updates from November 2026",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "id": "0f44128a55ca",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 14:00:00 +0000"
+        },
+        {
+          "id": "2f81ce5ff576",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "id": "d3f8ff9554a3",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "id": "c45acd88b762",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 09:00:00 GMT"
+        },
+        {
+          "id": "afdbc0ead01c",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "link": "https://openai.com/index/vulnerability-response-with-ai",
+          "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "id": "5feef6ed1d88",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "d128c8c5319a",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT"
+        },
+        {
+          "id": "ebd62bbea531",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Sat, 05 Dec 2026 09:00:00 GMT"
+        },
+        {
+          "id": "f234870e2047",
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "id": "34606e23820e",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "a4b9fdcd41aa",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "c87dcbc353e2",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "c8f035b8b770",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "5f5aa4927b3d",
+          "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+          "link": "https://www.qbitai.com/2026/12/516225.html",
+          "description": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Wed, 09 Dec 2026 15:49:30 +0000"
+        }
+      ],
+      "summary": "今日AI动态摘要\n\n1. 小语言模型与端侧AI加速落地：Hugging Face展示在联想ThinkStation PGX（NVIDIA GB10）上24小时内可构建的小语言模型应用；Qwen 4发布主打端侧智能；VisionPsy2推动sub-1B参数级端侧视觉语言模型；Ash则定位为面向边缘设备的领先物理AI模型。\n\n2. 智能体能力持续深化：CUGA展示智能体如何“唤醒”、监听、行动并回报；Hugging Face推出recall-eval，用于评估智能体记忆能否找到答案；Google在Gemini API中引入对话中途指令（mid-conversation instructions），提升智能体交互灵活性。\n\n3. 检索与基础设施工具更新：SPECTER3发布面向科学搜索与专利检索的嵌入模型；Hub上推出后量子SSH支持；Harness Adapters全面开放，降低适配成本。\n\n4. Google多线推进AI产品化：Google AI Ultra计划可在符合条件的编码智能体中试用；推出面向政策制定者的AI研究助手共建项目；Search中上线Nano Banana 3图像生成与编辑；Google Analytics新增Ask Advisor帮助复盘2026、规划2027；并与Kaggle联合推出AI评估强化课程。\n\n今日最值得关注的是端侧小模型与智能体记忆/评估工具同步成熟，AI正从“能跑”迈向“可衡量、可部署”的实用阶段。",
+      "count": 30
+    },
+    "cctv": {
+      "articles": [
+        {
+          "id": "6b5cf282aada",
+          "title": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
+          "link": "https://www.globaltimes.cn/page/202612/1375961.shtml",
+          "description": "",
+          "source": "Global Times",
+          "category": "cctv",
+          "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
+        }
+      ],
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，推动低成本计算教育。\n2. 培训覆盖非洲课堂至埃及医疗应用等多个场景，帮助当地开发本土化解决方案。\n3. 该倡议旨在提升全球南方国家自主构建AI应用的能力，缩小数字鸿沟。\n\n今日最值得关注的是中国通过开源AI教育合作，切实赋能全球南方国家培养本土技术人才与解决方案。",
+      "count": 1
+    }
+  }
+}
