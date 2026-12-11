@@ -1,9 +1,18 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:58:52.396351",
+  "generated_at": "2026-12-11T11:27:26.047979",
   "categories": {
     "tech": {
       "articles": [
+        {
+          "id": "732332b8cec4",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 11 Dec 2026 07:41:20 +0000"
+        },
         {
           "id": "ae0fbfe2993d",
           "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
@@ -176,13 +185,13 @@
           "pub_date": "Thu, 10 Dec 2026 14:00:00 +0000"
         },
         {
-          "id": "942e998b919a",
-          "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-          "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-          "description": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-          "source": "TechCrunch",
+          "id": "7830578c2e2a",
+          "title": "The passport data of world leaders was exposed by flaws in border systems",
+          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+          "description": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 10 Dec 2026 13:00:08 +0000"
+          "pub_date": "Fri, 11 Dec 2026 11:00:59 +0000"
         },
         {
           "id": "b03460730dd1",
@@ -354,22 +363,22 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Wed, 09 Dec 2026 19:11:57 +0000"
-        },
-        {
-          "id": "313209e2ee92",
-          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-          "description": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 09 Dec 2026 17:57:19 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 前特种部队成员创立的公司融资2450万美元，将军事战术应用于灾害救援。\n2. 英伟达股价回吐了此前因黄仁勋讲话带来的全部涨幅；黄仁勋提出防止芯片流向受限制地区的计划。\n3. 谷歌一名工程师因“AI开发鲁莽的速度”辞职；与此同时，AI金融科技公司Rogo估值达37.5亿美元。\n4. Rocket Money因FTC指控支付2750万美元和解；FBI数据泄露暴露10万人个人信息。\n5. 谷歌更新购物协议支持从YouTube广告直接购买，Gemini in Chrome可自动应用已保存的AI技能。\n\n今日最值得关注的是AI开发速度引发的争议与监管压力持续升温，同时英伟达在芯片管控和股价波动中面临新的挑战。",
+      "summary": "今日科技动态摘要\n\n1. AI智能体公司Instinct推出独立应用，并将在WhatsApp移除前将AI代理接入Google Messages（支持RCS），加速多渠道布局。\n2. 英伟达股价回吐“黄仁勋涨幅”，同时黄仁勋提出防止芯片流向违规市场的计划；此外，谷歌一名工程师因“AI开发鲁莽速度”辞职，引发对AI治理关注。\n3. 融资与监管动态密集：前特种部队创始人募资2450万美元将军事战术用于灾害应对；Runlayer获9000万美元投资（含纳德拉、苏莱曼）；AI金融科技Rogo估值达37.5亿美元；Rocket Money因订阅省钱承诺被FTC罚款2750万美元和解。\n4. 安全与平台动态：FBI数据泄露暴露10万人个人信息；Allstate网站再次宕机；谷歌更新购物协议支持YouTube广告直接购买，Chrome中的Gemini可自动应用已保存的AI技能。\n\n今日最值得关注的是AI智能体加速向消息平台渗透，同时英伟达芯片管控与AI开发伦理争议持续升温。",
       "count": 40
     },
     "ai": {
       "articles": [
+        {
+          "id": "ea0a305a7357",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT"
+        },
         {
           "id": "11ca15fe9b93",
           "title": "The Open Data Behind Nemotron Models",
@@ -630,18 +639,9 @@
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Tue, 08 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "id": "5feef6ed1d88",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **开源模型与训练基础设施**：Hugging Face 发布了 Nemotron 模型的开源数据，并宣布使用 Google Cloud TPU 训练下一代 Olmo 模型，推动开放模型生态发展。\n2. **多语言语音与TTS能力扩展**：QVAC TranscribePsy2 实现从手机到GPU的更精准多语言语音识别，Phonon TTS 新增支持15种语言。\n3. **智能体（Agent）能力与评估工具**：推出 recall-eval 用于评估Agent记忆检索能力，CUGA 展示Agent的感知-行动-反馈闭环，同时发布适配器工具 Harness Adapters。\n4. **AI安全与标准化**：Hugging Face 提出面向欧盟AI办公室有害操纵评估的开放标准化报告方案，Hub 平台开始支持后量子SSH。\n5. **Google AI 产品更新**：SynthID Detector 获更新，Playground 扩展至更多国家和语言，Search Live 为语音对话新增视觉响应。\n\n今日最值得关注的是开放模型训练基础设施（TPU训练Olmo）与Agent评估工具（recall-eval）的同步推进，标志着开源AI正从模型层向训练层和应用评估层加速延伸。",
+      "summary": "今日AI动态摘要\n\n1. Hugging Face 平台能力全面升级：支持从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制，并为 Hub 引入后量子 SSH 支持及面向所有用户的 Harness Adapters，强化数据流转与安全基础设施。\n\n2. 开源模型生态持续扩展：Nemotron 系列公开其训练数据，Olmo 下一代模型基于 Google Cloud TPU 训练，CUGA 智能体具备感知—行动—回报能力，同时推出智能体记忆评估工具 recall-eval。\n\n3. 多模态与边缘AI进展显著：QVAC TranscribePsy2 提升多语言语音识别精度并覆盖手机到 GPU，Phonon TTS 支持15种语言，面向边缘的物理AI模型 Ash 发布，小语言模型可在 Lenovo ThinkStation PGX 上24小时快速构建应用。\n\n4. AI治理与安全工具完善：Hugging Face 推出面向欧盟 AI Office 有害操纵评估的开放标准化报告方案，Google 更新 SynthID 检测器并扩大 Playground 的覆盖国家与语言。\n\n今日最值得关注的是 Hugging Face 在数据基础设施、开源模型训练透明度与边缘多模态应用上的同步推进，显示出开源AI生态正加速向更大规模、更强能力与更规范治理方向发展。",
       "count": 30
     },
     "cctv": {
@@ -656,7 +656,7 @@
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，帮助其掌握低成本计算技术。\n2. 培训范围覆盖非洲课堂到埃及医疗应用等多个场景，注重结合当地实际需求。\n3. 该倡议旨在赋能全球南方国家自主开发本地化解决方案，推动人工智能普惠发展。\n\n最后一句话总结：中国通过开源AI培训助力全球南方国家提升自主技术能力，推动低成本人工智能解决方案落地。",
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，帮助非洲课堂至埃及医疗应用等场景培养本地化技术能力。\n2. 培训重点在于低成本计算与可负担的技术方案，降低全球南方国家应用人工智能的门槛。\n3. 该倡议支持各国根据自身需求开发本地解决方案，推动人工智能技术的本土化落地。\n4. 合作范围涵盖教育、医疗等多个民生领域，体现中国与发展中国家共享技术红利的取向。\n\n最后一句话总结：中国开源AI倡议通过培训全球南方教师、推广低成本计算，正助力发展中国家自主构建本土化人工智能解决方案。",
       "count": 1
     }
   }
