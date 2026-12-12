@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T06:57:14.897550",
+  "generated_at": "2026-12-12T11:45:37.486849",
   "categories": {
     "tech": {
       "articles": [
@@ -185,6 +185,15 @@
           "pub_date": "Thu, 10 Dec 2026 18:49:39 +0000"
         },
         {
+          "id": "75c4869c192f",
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+          "description": "95,000 pages: A transcription odyssey.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Sat, 12 Dec 2026 11:00:57 +0000"
+        },
+        {
           "id": "829b58e128b4",
           "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
           "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
@@ -354,18 +363,9 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Thu, 10 Dec 2026 18:41:42 +0000"
-        },
-        {
-          "id": "b735337b6ef9",
-          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-          "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-          "description": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Thu, 10 Dec 2026 17:25:57 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. Zoox联合创始人启动新项目，研发可变形的配送机器人，探索物流自动化新形态。\n2. SpaceX在其数据中心周围修建64英尺高墙，试图缓解外界投诉；同时，受SpaceX启发的热泵初创公司融资3.2亿美元，用于数据中心冷却。\n3. Anthropic联合创始人Tom Brown推出面向儿童的项目，让下一代接触AI热潮；AI代理公司Instinct在WhatsApp下架前推出自有应用。\n4. Nvidia相关动态密集：黄仁勋在国会再遇不顺，公司股价回吐此前的“黄仁勋涨幅”，同时其计划防止Nvidia芯片流向非授权渠道。\n5. Rocket Money因订阅省钱服务承诺被FTC指控，支付2750万美元和解；Runlayer获Iconiq、Satya Nadella和Mustafa Suleyman等投资的9000万美元融资。\n\n今日最值得关注的是Nvidia在政策与市场双重压力下的动向——黄仁勋国会受挫、股价回吐涨幅，以及芯片流向管控计划，反映出AI芯片巨头正面临日益复杂的监管与舆论环境。",
+      "summary": "今日科技动态摘要\n\n1. Zoox联合创始人启动新项目，研发可变形的配送机器人；同时，一家受SpaceX启发的热泵初创公司融资3.2亿美元，用于数据中心冷却。\n2. SpaceX在其数据中心周围修建64英尺高墙以应对投诉；Nvidia方面，黄仁勋在国会再遇不顺，公司股价回吐此前的“黄仁勋涨幅”，同时其提出防止芯片流用的计划。\n3. Anthropic联合创始人Tom Brown投身儿童AI教育；AI agent Instinct在WhatsApp下架前推出自有应用；Threads上线类似Instagram“密友”功能。\n4. 融资与监管动态：Runlayer获Iconiq、Satya Nadella和Mustafa Suleyman投资的9000万美元；前特种部队创始人融资2450万美元将军事战术用于灾害应对；Rocket Money因FTC指控支付2750万美元和解金。\n\n今日最值得关注的是Nvidia在国会与股价双重承压，以及其芯片流用防控计划能否稳住市场信心。",
       "count": 40
     },
     "ai": {
@@ -641,7 +641,7 @@
           "pub_date": "Wed, 09 Dec 2026 16:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **多智能体协作与记忆评估成焦点**：Hugging Face探讨群体智能体（swarm）何时真正有效，推出智能体记忆检索评估工具recall-eval，并介绍CUGA智能体的感知-行动-反馈机制，显示智能体从单点能力向协作与记忆可靠性方向演进。\n\n2. **开源模型生态持续扩展**：Nemotron模型背后的开放数据公开，下一代Olmo模型使用Google Cloud TPU训练，同时Hugging Face实现PB级S3到HF Buckets的流式拷贝，并推出面向所有场景的Harness适配器，开源模型训练与基础设施工具链进一步完善。\n\n3. **多语言语音与轻量部署进展**：QVAC TranscribePsy2提升多语言语音识别精度（手机到GPU），Phonon TTS支持15种语言；在Lenovo ThinkStation PGX（NVIDIA GB10）上展示24小时内用小型语言模型可构建的应用，边缘侧AI落地加速。\n\n4. **安全与标准化治理并进**：Hugging Face Hub上线后量子SSH，SynthID Detector更新，并为欧盟AI办公室的有害操纵评估提供开放标准化报告，AI安全与合规工具趋于成熟。\n\n5. **Google生态扩张**：Playground扩展至更多国家和语言，降低全球开发者使用门槛。\n\n今日最值得关注的是智能体记忆与协作能力的评估工具化——recall-eval和群体智能体讨论表明，行业正从“能跑”转向“可信、可测”的智能体工程阶段。",
+      "summary": "今日AI动态摘要\n\n1. **多智能体协作与智能体能力增强**：Hugging Face 探讨群体智能体（swarm）何时真正有用，并推出让智能体具备“唤醒”能力、可监听/行动/回报的CUGA框架，以及用于评估智能体记忆检索能力的 recall-eval 工具。\n\n2. **开源模型生态与训练基础设施进展**：Nemotron 模型背后的开放数据公开；下一代 Olmo 模型使用 Google Cloud TPU 训练；同时 Hugging Face 支持 PB 级 S3 到 HF Buckets 的流式拷贝，强化数据流转能力。\n\n3. **多语言语音与生成式音频能力扩展**：QVAC TranscribePsy2 提供更精准的多语言语音识别（从手机到GPU），Phonon TTS 扩展至15种语言，推动语音交互普惠化。\n\n4. **AI安全、评测与标准化治理**：Hugging Face 提出面向欧盟AI办公室有害操纵评估的开放标准化报告方案；Google 更新 SynthID 检测器，强化AI生成内容溯源。\n\n5. **开发工具与全球化普及**：Hugging Face 推出通用 Harness 适配器、Hub 支持后量子 SSH；Google Playground 扩展至更多国家和语言，降低AI开发与使用门槛。\n\n今日最值得关注的是智能体从“单体”走向“可协作、可记忆、可评估”的系统化阶段，同时开源数据与训练基础设施的透明化正在加速模型生态的民主化进程。",
       "count": 30
     },
     "cctv": {
@@ -654,271 +654,10 @@
           "source": "Global Times",
           "category": "cctv",
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "id": "33ce9bc5c279",
-          "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
-          "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "description": "Article URL: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/ Comments URL: https://news.ycombinator.com/item?id=50861791 Points: 2 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Sat, 12 Dec 2026 01:56:15 +0000"
-        },
-        {
-          "id": "c547552881f6",
-          "title": "Sharp decline in China's oil consumption cements last year as demand peak",
-          "link": "https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/",
-          "description": "Article URL: https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/ Comments URL: https://news.ycombinator.com/item?id=50860898 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 23:44:18 +0000"
-        },
-        {
-          "id": "5592bd9dd1f3",
-          "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
-          "link": "https://github.com/ninjahawk/china-gpu-tracker",
-          "description": "Article URL: https://github.com/ninjahawk/china-gpu-tracker Comments URL: https://news.ycombinator.com/item?id=50860304 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 22:39:10 +0000"
-        },
-        {
-          "id": "ca1a3026f6d9",
-          "title": "The China-tied crypto web, plugged into Oklahoma's grid [video]",
-          "link": "https://www.youtube.com/watch?v=54JwNS5QxcM",
-          "description": "Article URL: https://www.youtube.com/watch?v=54JwNS5QxcM Comments URL: https://news.ycombinator.com/item?id=50858238 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 19:48:32 +0000"
-        },
-        {
-          "id": "7f51a1e15223",
-          "title": "The New China Shock",
-          "link": "https://paulkrugman.substack.com/p/facing-the-new-china-shock",
-          "description": "Article URL: https://paulkrugman.substack.com/p/facing-the-new-china-shock Comments URL: https://news.ycombinator.com/item?id=50857294 Points: 4 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 18:48:19 +0000"
-        },
-        {
-          "id": "54817cffa968",
-          "title": "China's pursuit of American AI data – micro1",
-          "link": "https://www.micro1.ai/blog/american-data",
-          "description": "Article URL: https://www.micro1.ai/blog/american-data Comments URL: https://news.ycombinator.com/item?id=50857000 Points: 4 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 18:26:42 +0000"
-        },
-        {
-          "id": "10c8951820a5",
-          "title": "China Investment Corp. pauses new U.S. private-market commitments",
-          "link": "https://tradersunion.com/news/institutions/show/4672498-china-investment-corp-us-private-market-commitments/",
-          "description": "Article URL: https://tradersunion.com/news/institutions/show/4672498-china-investment-corp-us-private-market-commitments/ Comments URL: https://news.ycombinator.com/item?id=50856236 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 17:31:55 +0000"
-        },
-        {
-          "id": "ea1413e2af73",
-          "title": "Chips, China and the UK Connection: Ed Conway Investigates – Analysis [video]",
-          "link": "https://www.youtube.com/watch?v=901F7wNHKxk",
-          "description": "Article URL: https://www.youtube.com/watch?v=901F7wNHKxk Comments URL: https://news.ycombinator.com/item?id=50852041 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 12:32:54 +0000"
-        },
-        {
-          "id": "a606afe05f35",
-          "title": "Why China's Stock Market Can't Keep Up with India's",
-          "link": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks",
-          "description": "Article URL: https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks Comments URL: https://news.ycombinator.com/item?id=50849554 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 06:53:56 +0000"
-        },
-        {
-          "id": "17d96a83b30a",
-          "title": "China concerned that CIA is sharing Intel with AI firms",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
-          "description": "Article URL: https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms Comments URL: https://news.ycombinator.com/item?id=50849528 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 06:49:02 +0000"
-        },
-        {
-          "id": "1d67ef5f780a",
-          "title": "America Spent 30 Years Warning Us About China. Now It's Copying the System",
-          "link": "https://medium.com/@justicendlovubusiness/america-spent-30-years-warning-us-about-china-now-its-copying-the-system-621c89ac52c7",
-          "description": "Article URL: https://medium.com/@justicendlovubusiness/america-spent-30-years-warning-us-about-china-now-its-copying-the-system-621c89ac52c7 Comments URL: https://news.ycombinator.com/item?id=50848527 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 04:18:48 +0000"
-        },
-        {
-          "id": "f0df37abb80c",
-          "title": "Three charged in $2.5B Nvidia GPU smuggling scheme to China",
-          "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "description": "Article URL: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china Comments URL: https://news.ycombinator.com/item?id=50847223 Points: 4 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 01:09:08 +0000"
-        },
-        {
-          "id": "3045ca799b1f",
-          "title": "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video",
-          "description": "Article URL: https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video Comments URL: https://news.ycombinator.com/item?id=50847135 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Fri, 11 Dec 2026 00:58:21 +0000"
-        },
-        {
-          "id": "12314ffa4a7e",
-          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers",
-          "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-          "description": "Article URL: https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might Comments URL: https://news.ycombinator.com/item?id=50842546 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 19:01:52 +0000"
-        },
-        {
-          "id": "8282ae88dfc8",
-          "title": "Supermicro sales dir. sues for firing after flagged China deal w Nvidia chips",
-          "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-          "description": "Article URL: https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html Comments URL: https://news.ycombinator.com/item?id=50841167 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 17:27:52 +0000"
-        },
-        {
-          "id": "2b648be00031",
-          "title": "China Vows Retaliation over US Chip, AI Curbs in Defense Bill",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill",
-          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill Comments URL: https://news.ycombinator.com/item?id=50839296 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 15:15:34 +0000"
-        },
-        {
-          "id": "51cd8b45b4a8",
-          "title": "American satellites capture interior of China's mysterious Shenlong space plane",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
-          "description": "Article URL: https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos Comments URL: https://news.ycombinator.com/item?id=50839141 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 15:04:21 +0000"
-        },
-        {
-          "id": "50497705602e",
-          "title": "China unveil 0.1nm Xray machine for advanced chip production reverse engineering",
-          "link": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
-          "description": "Article URL: https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering Comments URL: https://news.ycombinator.com/item?id=50838481 Points: 4 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 14:14:24 +0000"
-        },
-        {
-          "id": "6bbfa4b38633",
-          "title": "China's different view on AI's global impact",
-          "link": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
-          "description": "Article URL: https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting Comments URL: https://news.ycombinator.com/item?id=50835292 Points: 7 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 08:32:02 +0000"
-        },
-        {
-          "id": "d6a4bea12085",
-          "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-          "link": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
-          "description": "Article URL: https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50834861 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 07:35:19 +0000"
-        },
-        {
-          "id": "747a0b16913a",
-          "title": "China unveils 0.1nm X-ray machine for advanced chip reverse engineering",
-          "link": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
-          "description": "Article URL: https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering Comments URL: https://news.ycombinator.com/item?id=50833469 Points: 8 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 04:22:18 +0000"
-        },
-        {
-          "id": "0cab1b1215fc",
-          "title": "Kevin Kelly – China Notes",
-          "link": "https://kevinkelly.substack.com/p/china-notes",
-          "description": "Article URL: https://kevinkelly.substack.com/p/china-notes Comments URL: https://news.ycombinator.com/item?id=50830494 Points: 3 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 23:04:37 +0000"
-        },
-        {
-          "id": "5c8c289fb790",
-          "title": "Why China's Electric Cars Are So Popular in Europe",
-          "link": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html Comments URL: https://news.ycombinator.com/item?id=50822535 Points: 4 # Comments: 3",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 13:49:31 +0000"
-        },
-        {
-          "id": "0d4a1f370b41",
-          "title": "How do Americans see China? A survey of US attitudes",
-          "link": "https://www.brookings.edu/articles/how-do-americans-see-china-a-survey-of-us-attitudes/",
-          "description": "Article URL: https://www.brookings.edu/articles/how-do-americans-see-china-a-survey-of-us-attitudes/ Comments URL: https://news.ycombinator.com/item?id=50820381 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 09:15:38 +0000"
-        },
-        {
-          "id": "2e8f06479056",
-          "title": "US House defense bill with new China chip restrictions",
-          "link": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
-          "description": "Article URL: https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50819835 Points: 3 # Comments: 2",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 07:55:17 +0000"
-        },
-        {
-          "id": "c03c0ac0dd55",
-          "title": "US says a Chinese executive helped smuggle Nvidia AI chips into China",
-          "link": "https://www.rockymounttelegram.com/news/national/ap-news-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260ba.html",
-          "description": "Article URL: https://www.rockymounttelegram.com/news/national/ap-news-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260ba.html Comments URL: https://news.ycombinator.com/item?id=50818965 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 06:00:50 +0000"
-        },
-        {
-          "id": "802a44424866",
-          "title": "China's HH70 fusion reactor claims record 11,339-second plasma run",
-          "link": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record",
-          "description": "Article URL: https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record Comments URL: https://news.ycombinator.com/item?id=50818709 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 09 Dec 2026 05:14:28 +0000"
-        },
-        {
-          "id": "4dc8d1a5dff8",
-          "title": "China Notes by Kevin Kelly",
-          "link": "https://kevinkelly.substack.com/p/china-notes",
-          "description": "Article URL: https://kevinkelly.substack.com/p/china-notes Comments URL: https://news.ycombinator.com/item?id=50815946 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 23:00:58 +0000"
-        },
-        {
-          "id": "e041b559bacb",
-          "title": "Chinese CEO allegedly worked with Megaspeed to divert Nvidia technology to China",
-          "link": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "description": "Article URL: https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/ Comments URL: https://news.ycombinator.com/item?id=50811954 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 08 Dec 2026 18:06:15 +0000"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中国开源AI倡议面向全球南方国家，在非洲课堂和埃及医疗应用等场景中培训教师，推动低成本计算与本地化解决方案。\n2. 中国AI与制造业融合加速，初创企业引入机器人技术，同时中国在2027年政策议程中提升就业与AI风险议题。\n3. 中国展示蜂群无人机、无人隐身战机和机器人士兵等新型军事技术，引发国际关注。\n4. 中国石油消费显著下降，确认去年已达需求峰值；同时中国投资公司暂停对美国私募市场的新承诺。\n5. 涉及英伟达GPU走私案的三名人员被起诉，涉案金额达25亿美元；另有报道称中国对CIA与AI企业共享情报表示关切。\n\n今日最值得关注的是中国开源AI倡议向全球南方输出低成本技术方案，同时国内AI与制造业深度融合并加速军事智能化布局，显示出技术自主与地缘竞争并行的态势。",
-      "count": 30
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，推动低成本计算教育。\n2. 培训范围涵盖非洲课堂到埃及医疗应用等多个场景，帮助当地构建本土化解决方案。\n3. 该倡议旨在提升全球南方国家在人工智能领域的自主开发与应用能力。\n\n总结：中国通过开源AI倡议赋能全球南方国家教育与发展，推动低成本技术落地和本土创新，今日最值得关注的是这一南南合作在人工智能普惠化方面的新进展。",
+      "count": 1
     }
   }
 }
