@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:30:49.562458",
+  "generated_at": "2026-12-13T09:29:54.525004",
   "categories": {
     "tech": {
       "articles": [
@@ -365,7 +365,7 @@
           "pub_date": "Thu, 10 Dec 2026 19:06:48 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. OpenAI被曝营收增长明显放缓，同时前OpenAI和Anthropic的安全领域人士正转向立法者，推动对前雇主进行监管。\n2. Google可能已暂停与数据标注初创公司Mercor的合作；Anthropic联合创始人Tom Brown则投身面向儿童的AI教育项目。\n3. SpaceX在其数据中心周围修建64英尺高墙以应对投诉，另有受SpaceX启发的热泵初创公司融资3.2亿美元用于数据中心冷却。\n4. Threads推出类似Instagram“亲密好友”的功能；Zoox联合创始人新项目是一款可变形配送机器人。\n\n今日最值得关注的是OpenAI营收增长放缓的信号，这可能对当前AI行业的高估值与投资热潮产生重要影响。",
+      "summary": "今日科技动态摘要\n\n1. OpenAI被曝营收增长明显放缓，同时前OpenAI和Anthropic的安全领域人士正转向立法者，推动对前雇主进行监管。\n2. SpaceX在其数据中心周围修建64英尺高墙以应对投诉，另有受SpaceX启发的热泵初创公司融资3.2亿美元用于数据中心冷却。\n3. Google可能已暂停与数据标注初创公司Mercor的合作；Anthropic联合创始人Tom Brown则投身面向儿童的AI教育项目。\n4. Threads推出类似Instagram“亲密好友”的功能；Zoox联合创始人新项目是一款可变形的配送机器人。\n\n今日最值得关注的是OpenAI营收增长放缓的信号，这可能对整个AI行业的投资节奏和商业化预期产生连锁影响。",
       "count": 40
     },
     "ai": {
@@ -641,7 +641,7 @@
           "pub_date": "Wed, 09 Dec 2026 16:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **多智能体与智能体能力升级**：Hugging Face 探讨群体智能（swarm）何时真正有效，并发布让智能体“唤醒”后能监听、行动与回报的 CUGA 框架，以及用于评估智能体记忆检索能力的 recall-eval 工具。\n\n2. **语音与多语言模型进展**：QVAC TranscribePsy2 实现从手机到 GPU 的更精准多语言语音识别，Phonon TTS 扩展至 15 种语言；Google Playground 也向更多国家和语言开放。\n\n3. **开放模型与数据生态**：Hugging Face 披露 Nemotron 模型背后的开放数据，介绍用 Google Cloud TPU 训练下一代 Olmo，并分享基于联想 ThinkStation PGX（NVIDIA GB10）在 24 小时内用小语言模型可构建的应用。\n\n4. **基础设施与安全**：Hugging Face 实现 PB 级 S3 到 Hugging Face Buckets 的流式复制，在 Hub 上支持后量子 SSH，并推出面向所有场景的 Harness Adapters；同时发布面向 EU AI Office 有害操纵评估的开放标准化报告方案。\n\n5. **内容溯源与检测**：Google 更新 SynthID Detector，继续强化 AI 生成内容的识别与溯源能力。\n\n今日最值得关注的是智能体从“能说”走向“能听、能做、能报”的工程化落地，以及开放数据与训练基础设施同步加速。",
+      "summary": "今日AI动态摘要\n\n1. **多智能体协作与智能体能力增强**：Hugging Face 探讨了群体智能（Swarms）何时真正有效，并介绍了 CUGA 智能体如何感知、行动与反馈，以及新推出的 recall-eval 用于评估智能体记忆检索能力。\n2. **开源模型生态与数据透明度持续推进**：Hugging Face 披露了 Nemotron 模型背后的开放数据，介绍了与 Google Cloud TPU 合作训练下一代 Olmo 模型，并分享了利用开放模型加速 Color 测试版开发的实践。\n3. **多语言语音与音频技术进展**：QVAC TranscribePsy2 实现从手机到 GPU 的更精准多语言语音识别，Phonon TTS 现已支持 15 种语言。\n4. **AI 安全、评测与基础设施工具更新**：Hugging Face 发布面向欧盟 AI 办公室有害操纵评估的开放标准化报告框架，Hub 上线后量子 SSH 支持，并推出通用 Harness 适配器；Google 更新 SynthID 检测器并扩展 Playground 覆盖范围。\n5. **小模型与规模化数据工程**：展示了在 Lenovo ThinkStation PGX（NVIDIA GB10）上 24 小时内用小型语言模型可构建的应用，并介绍了从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制能力。\n\n今日最值得关注的是智能体从“能对话”走向“能记忆、能评估、能协作”的系统化演进，同时开源模型的数据透明度与多语言语音能力也在快速补齐。",
       "count": 30
     },
     "cctv": {
@@ -656,7 +656,7 @@
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，帮助其掌握低成本计算技术。\n2. 培训范围涵盖非洲课堂到埃及医疗应用等多个场景，注重结合当地实际需求。\n3. 该倡议旨在赋能全球南方国家自主开发适合本地的AI解决方案。\n\n最后一句话总结：中国通过开源AI培训助力全球南方国家提升技术自主能力，推动低成本AI解决方案的本地化落地。",
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源人工智能倡议面向全球南方国家教师开展培训，推动低成本计算教育。\n2. 培训范围涵盖非洲课堂到埃及医疗应用等多个场景，帮助当地构建本土化解决方案。\n3. 该倡议旨在提升全球南方国家在人工智能领域的自主开发与应用能力。\n\n今日最值得关注的是中国通过开源AI培训赋能全球南方国家教育与医疗等领域的本地化创新。",
       "count": 1
     }
   }
