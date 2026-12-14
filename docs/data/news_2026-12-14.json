@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T04:51:35.393583",
+  "generated_at": "2026-12-14T09:54:34.753314",
   "categories": {
     "tech": {
       "articles": [
@@ -338,34 +338,34 @@
           "pub_date": "Fri, 11 Dec 2026 11:00:59 +0000"
         },
         {
-          "id": "979878e15083",
-          "title": "Show HN: A robot that physically operate an iPhone",
-          "link": "https://github.com/physiclaw/PhysiClaw",
-          "description": "Article URL: https://github.com/physiclaw/PhysiClaw Comments URL: https://news.ycombinator.com/item?id=50884028 Points: 13 # Comments: 7",
+          "id": "da3613cf6645",
+          "title": "An Update from Woolworths Group",
+          "link": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+          "description": "Article URL: https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html Comments URL: https://news.ycombinator.com/item?id=50887013 Points: 10 # Comments: 8",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Mon, 14 Dec 2026 01:54:29 +0000"
+          "pub_date": "Mon, 14 Dec 2026 08:18:11 +0000"
         },
         {
-          "id": "ed80ee340a94",
-          "title": "Young viewers are losing interest in AI-made content",
-          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-          "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 209 # Comments: 203",
+          "id": "3ea7cfbea3f6",
+          "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+          "link": "https://github.com/JustDashboard/Just-Dashboard",
+          "description": "Article URL: https://github.com/JustDashboard/Just-Dashboard Comments URL: https://news.ycombinator.com/item?id=50885345 Points: 14 # Comments: 4",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Mon, 14 Dec 2026 01:37:28 +0000"
+          "pub_date": "Mon, 14 Dec 2026 04:45:40 +0000"
         },
         {
           "id": "e9278a2b3d7d",
           "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
           "link": "https://colo.to/vtv.html",
-          "description": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 50 # Comments: 9",
+          "description": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 84 # Comments: 13",
           "source": "Hacker News",
           "category": "tech",
           "pub_date": "Mon, 14 Dec 2026 00:45:48 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 苹果计划2027年推出智能眼镜及多款iPhone，同时OpenAI据报出现营收明显放缓。\n2. AI安全与监管持续升温：Claude用户最关注AI安全，前OpenAI和Anthropic安全人士呼吁立法约束前雇主，研究显示俄罗斯方块类游戏可阻碍AI网络攻击。\n3. Rivian自动驾驶战略初见成效，但其冒险精神能否在Robotaxi时代延续仍待观察；谷歌可能暂停与数据标注初创公司Mercor的合作。\n\n今日最值得关注的是AI安全与监管议题持续发酵，同时OpenAI营收放缓与苹果2027年产品路线图也值得留意。",
+      "summary": "今日科技动态摘要\n\n1. 苹果计划2027年推出智能眼镜及多款iPhone，同时OpenAI据报出现营收增长明显放缓。\n2. AI安全与监管持续升温：Claude用户最关注AI安全，前OpenAI和Anthropic安全人士推动立法监管老东家，研究还发现俄罗斯方块类游戏可干扰AI网络攻击。\n3. Rivian自动驾驶战略初见成效，但其冒险精神能否在robotaxi时代延续存疑；谷歌可能暂停与数据标注初创公司Mercor的合作。\n\n今日最值得关注的是苹果2027年智能眼镜计划与OpenAI营收放缓信号，前者预示可穿戴AI硬件竞争升级，后者则可能动摇AI行业高增长叙事。",
       "count": 40
     },
     "ai": {
@@ -641,7 +641,7 @@
           "pub_date": "Wed, 09 Dec 2026 09:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **群体智能与多智能体协作**：Hugging Face 探讨“群体（Swarms）、个体（Solos）、留言板与制品库”场景下让智能体群体对话的适用时机，并介绍 CUGA 智能体如何感知、行动与反馈，以及评估智能体记忆检索能力的 recall-eval 工具。\n2. **大模型训练与数据基础设施**：Hugging Face 分享 Nemotron 模型背后的开放数据、与 Google Cloud TPU 合作训练下一代 Olmo 模型，以及从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制能力。\n3. **多语言语音与生成技术**：QVAC TranscribePsy2 实现从手机到 GPU 的高精度多语言语音识别，Phonon TTS 新增支持 15 种语言。\n4. **AI 安全、评测与标准化**：Hugging Face 推出面向欧盟 AI 办公室有害操纵评估的开放标准化报告，Hub 上线后量子 SSH 支持；Google 更新 SynthID 检测器，并扩展 Playground 覆盖国家与语言、为 Search Live 增加视觉响应。\n5. **小模型与开放模型落地**：展示在 Lenovo ThinkStation PGX（NVIDIA GB10）上 24 小时内用小型语言模型可构建的应用，以及利用开放模型加速 Color 的 beta 开发。\n\n今日最值得关注的是 Hugging Face 在开放数据、跨云训练与智能体评测工具上的系列推进，显示开放生态正加速向更大规模训练和更可靠的智能体系统演进。",
+      "summary": "今日AI动态摘要\n\n1. **多智能体协作与智能体能力增强**：Hugging Face探讨群体智能（swarm）何时真正有效，并展示CUGA智能体如何感知、行动与反馈；同时推出智能体记忆评估工具recall-eval，推动智能体从“能聊”走向“能记、能做、能报”。\n\n2. **开源模型生态与训练基础设施持续扩展**：Nemotron模型背后的开放数据公开，Olmo下一代模型借助Google Cloud TPU训练，Color利用开放模型加速beta开发，体现开源模型在数据、算力和应用端的协同推进。\n\n3. **语音与多语言能力快速进步**：QVAC TranscribePsy2提升多语言语音识别精度并覆盖手机到GPU场景，Phonon TTS支持15种语言，Google Search Live为语音对话增加视觉响应，语音交互体验持续升级。\n\n4. **平台能力与安全治理并进**：Hugging Face实现PB级S3到Buckets流式拷贝、Hub支持后量子SSH，并推动面向欧盟AI办公室有害操纵评估的开放标准化报告；Google SynthID Detector更新，AI内容检测与安全治理同步强化。\n\n5. **轻量模型与全球化应用加速落地**：展示在Lenovo ThinkStation PGX（NVIDIA GB10）上24小时可用小语言模型构建的应用，Google Playground扩展至更多国家和语言，AI开发门槛与使用边界进一步降低。\n\n今日最值得关注的是：开源模型、智能体记忆与多语言语音能力同步突破，AI正从单点模型能力竞争转向“可训练、可记忆、可交互、可治理”的系统化落地阶段。",
       "count": 30
     },
     "cctv": {
@@ -656,10 +656,19 @@
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
         },
         {
+          "id": "67e96c106578",
+          "title": "China scales laser refining of weapons-grade plutonium for mass production",
+          "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html Comments URL: https://news.ycombinator.com/item?id=50885640 Points: 5 # Comments: 2",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 05:21:35 +0000"
+        },
+        {
           "id": "3bcd8a1ee657",
           "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
           "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-          "description": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f Comments URL: https://news.ycombinator.com/item?id=50881873 Points: 9 # Comments: 1",
+          "description": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f Comments URL: https://news.ycombinator.com/item?id=50881873 Points: 10 # Comments: 1",
           "source": "HN-China",
           "category": "cctv",
           "pub_date": "Sun, 13 Dec 2026 21:55:15 +0000"
@@ -668,7 +677,7 @@
           "id": "b1f905037c6c",
           "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
           "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-          "description": "Article URL: https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06 Comments URL: https://news.ycombinator.com/item?id=50881451 Points: 3 # Comments: 0",
+          "description": "Article URL: https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06 Comments URL: https://news.ycombinator.com/item?id=50881451 Points: 4 # Comments: 0",
           "source": "HN-China",
           "category": "cctv",
           "pub_date": "Sun, 13 Dec 2026 21:21:08 +0000"
@@ -906,18 +915,9 @@
           "source": "HN-China",
           "category": "cctv",
           "pub_date": "Thu, 10 Dec 2026 15:04:21 +0000"
-        },
-        {
-          "id": "50497705602e",
-          "title": "China unveil 0.1nm Xray machine for advanced chip production reverse engineering",
-          "link": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
-          "description": "Article URL: https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering Comments URL: https://news.ycombinator.com/item?id=50838481 Points: 4 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Thu, 10 Dec 2026 14:14:24 +0000"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中国开源AI倡议面向全球南方国家，从非洲课堂到埃及医疗应用，培训教师以低成本计算构建本地解决方案。\n2. 中美AI对话在习特迈阿密会晤前陷入停滞；同时有报道称美方设计“一毫秒测试”以阻止英伟达AI芯片流入中国，且英伟达在中国芯片销售获批前大幅增加对白宫舞厅的捐款。\n3. 习近平指出中国平台经济存在的三个问题；中国电动汽车销量在12个月内首次超过燃油车；中石化研究院预测2026年中国石油需求将创纪录下降8%，去年已确认需求见顶。\n4. 阿里巴巴是否拥有B300芯片引发关注，有开发者在HN上称通过UUID定位到中国境内90块英伟达B300 GPU；通用汽车在华合资企业自动驾驶物流线获1万订单。\n5. 一名优秀学生投递500份申请仍难觅工作，反映就业压力；另有AI初创企业借助机器人试图打破中国在制造业的主导地位。\n\n今日最值得关注的是中国开源AI向全球南方输出与中美AI对话停滞、芯片管控博弈同步升温，科技竞争与地缘政治交织成为主线。",
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源AI倡议面向全球南方国家，从非洲课堂到埃及医疗应用，培训教师低成本计算能力以构建本地解决方案。\n2. 中国扩大激光精炼武器级钚的规模以实现量产；同时，一项“一毫秒测试”旨在阻止英伟达AI芯片流入中国。\n3. 中美AI对话在习特迈阿密会晤前陷入停滞；习近平指出中国平台经济存在的三个问题。\n4. 中国电动汽车过去12个月销量首次超过燃油车；中石化研究院预测2026年中国石油需求将创纪录下降8%，确认去年为需求峰值。\n5. 阿里是否拥有B300芯片引发关注；英伟达在中国芯片销售获批前将白宫舞厅捐款增加五倍。\n\n今日最值得关注的是中国电动汽车销量历史性超越燃油车，以及石油需求峰值确认，标志着能源消费结构转型加速。",
       "count": 30
     }
   }
