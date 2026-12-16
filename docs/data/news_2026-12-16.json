@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:54:39.052740",
+  "generated_at": "2026-12-16T09:44:03.117623",
   "categories": {
     "tech": {
       "articles": [
@@ -365,7 +365,7 @@
           "pub_date": "Mon, 14 Dec 2026 17:10:12 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. AI安全与监管受关注：OpenAI的安全审计方Goodfire以21亿美元估值融资2亿美元；Allstate承认大规模技术故障由AI驱动的网络攻击导致；新型网络攻击开始针对编码智能体。\n2. 印度市场成为焦点：Meta将Muse引入印度（此前迫使Instinct退出WhatsApp）；三位前红杉投资人募集3.35亿美元，计划对印度创始人进行20笔投资。\n3. 自动驾驶与机器人加速落地：特斯拉获准在欧盟全境销售辅助驾驶软件；通用汽车CEO继任计划受AI、自动驾驶和机器人技术影响；智能项圈公司Halter估值达53亿美元。\n4. 平台与商业模式调整：Spotify扩展有声书服务，推出30小时附加包和无限制收听目录；苹果允许开发者提供团体订阅，扩展App Store商业模式；Vanta裁员16%，CEO称公司随规模增长变得迟缓。\n5. AI模型竞争加剧：英伟达推出首个开放权重决策模型，挑战Jev；AI智能体面临“琐事工作”问题。\n\n今日最值得关注的是AI安全审计、网络攻击与自动驾驶监管同步升温，显示AI治理正从技术讨论进入实际落地与风险应对阶段。",
+      "summary": "今日科技动态摘要\n\n1. AI安全与监管升温：OpenAI的安全审计方Goodfire以21亿美元估值融资2亿美元；Allstate承认大规模技术故障由AI驱动的网络攻击所致；新型网络攻击开始针对编程智能体。\n2. 科技巨头业务调整与扩张：Meta将Muse引入印度（此前迫使Instinct退出WhatsApp）；苹果允许开发者提供群组订阅，扩展App Store商业模式；Spotify扩展有声书服务，推出30小时附加包和无限制收听目录。\n3. 资本动向与估值新高：Halter智能项圈估值达53亿美元；三位前红杉投资人募集3.35亿美元专注投资印度创始人；红杉在Stripe IPO无望之际设立专项基金。\n4. 自动驾驶与机器人推进：特斯拉获准在欧盟全境销售辅助驾驶软件；通用汽车CEO继任计划受AI、自动驾驶和机器人影响；新型可爱机器人探索物理AI进入家庭的可能。\n5. 企业裁员与AI挑战：Vanta裁员16%，CEO称公司随规模增长变得迟缓；AI智能体面临“杂务工作”问题；英伟达推出首个开放权重决策模型，挑战Jev。\n\n今日最值得关注的是AI安全审计公司Goodfire的高估值融资与Allstate承认AI网络攻击致大规模故障，凸显AI安全正从边缘议题变为核心风险。",
       "count": 40
     },
     "ai": {
@@ -641,7 +641,7 @@
           "pub_date": "Mon, 14 Dec 2026 12:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **表格模型与基础模型创新**：NVIDIA推出Kumo-Labs表格语言预测模型，将表格上下文学习引入LLM；同时Hugging Face发布构建稳健且领域适配的表格基础模型研究，推动结构化数据处理能力提升。\n2. **端侧与浏览器端生成能力扩展**：Diffusers.js实现浏览器内本地图像、视频和音乐生成；Phonon开源12MB至22MB的超小型TTS模型并支持15种语言；Ash在8GB Jetson上驱动真实机械臂（技能来自仿真训练），体现AI向轻量化、本地化部署加速。\n3. **语音识别与多语言能力增强**：QVAC TranscribePsy2提升多语言语音识别精度（覆盖手机到GPU），Phonon TTS扩展至15种语言，语音交互技术持续迭代。\n4. **大规模训练与数据基础设施**：Hugging Face实现从Amazon S3到HF Buckets的PB级流式复制，并与Google Cloud TPUs合作训练下一代Olmo模型，夯实大模型训练底座。\n5. **智能体与科研应用深化**：Google Flow推出更有帮助的创意智能体，Gemini 4助力科学家加速研究；同时Hugging Face探讨群体智能体通信（swarm talk）的适用场景，并推动EU AI Office有害操纵评估的开放标准化报告。\n\n今日最值得关注的发展是AI能力正加速向端侧和浏览器本地化部署（小型TTS、浏览器生成、Jetson机械臂控制），同时表格基础模型与多语言语音技术持续突破，推动AI应用门槛进一步降低。",
+      "summary": "今日AI动态摘要\n\n1. [表格模型与基础模型] Hugging Face 发布多项表格数据相关进展：NVIDIA Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入大语言模型；同时发布面向领域适配的稳健表格基础模型研究，推动表格数据与LLM的融合。\n\n2. [端侧与浏览器本地生成] 端侧AI能力持续增强：Ash 可在8GB Jetson设备上驱动真实机械臂（技能在仿真中学习）；Diffusers.js 实现浏览器内本地图像、视频和音乐生成；Phonon 开源三个12MB至22MB的超小型TTS模型并支持15种语言，语音识别模型 QVAC TranscribePsy2 覆盖从手机到GPU的多语言场景。\n\n3. [训练基础设施与数据工程] Hugging Face 与 Google Cloud TPUs 合作训练下一代 Olmo 模型；同时实现从 Amazon S3 到 Hugging Face Buckets 的PB级流式复制，强化大规模数据与训练基础设施建设。\n\n4. [智能体与多智能体协作] 探讨群体智能（swarms）、单体智能体与消息板协作的适用场景，研究“让群体对话”何时真正有益；Google Flow 推出更有帮助的创意智能体，Gemini 4 助力科学家加速研究。\n\n5. [AI治理与标准化评估] Hugging Face 推动面向欧盟AI办公室有害操纵评估的开放标准化报告，提升AI安全评估的透明度与可比性。\n\n今日最值得关注的是端侧与浏览器本地生成能力的快速成熟（小型TTS、浏览器内多模态生成、8GB设备驱动机器臂），标志着AI正加速从云端向本地设备下沉。",
       "count": 30
     },
     "cctv": {
@@ -654,10 +654,262 @@
           "source": "Global Times",
           "category": "cctv",
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "c1f972d6b9b9",
+          "title": "Tarim Basin Mummies from Xinjiang, China",
+          "link": "https://en.wikipedia.org/wiki/Tarim_mummies",
+          "description": "Article URL: https://en.wikipedia.org/wiki/Tarim_mummies Comments URL: https://news.ycombinator.com/item?id=50916375 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 08:05:25 +0000"
+        },
+        {
+          "id": "68459bcb31a1",
+          "title": "Minefield: The China-tied crypto web, plugged into Oklahoma's grid PT. 3 [video]",
+          "link": "https://www.youtube.com/watch?v=Asv6ktzhY48",
+          "description": "Article URL: https://www.youtube.com/watch?v=Asv6ktzhY48 Comments URL: https://news.ycombinator.com/item?id=50914424 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 03:25:29 +0000"
+        },
+        {
+          "id": "8a9da41492e9",
+          "title": "Nvidia pulls the plug on $35B in China AI chip orders",
+          "link": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html",
+          "description": "Article URL: https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html Comments URL: https://news.ycombinator.com/item?id=50911069 Points: 5 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 21:33:13 +0000"
+        },
+        {
+          "id": "0ae485e5433a",
+          "title": "The U.S. Has the Chips but China Controls the Robots",
+          "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html Comments URL: https://news.ycombinator.com/item?id=50910432 Points: 2 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 20:41:55 +0000"
+        },
+        {
+          "id": "49379c6c6ff9",
+          "title": "Google, Mandiant: Suspected China-linked group hid bootkit on NetScaler gateways",
+          "link": "https://unbiasedheadlines.com/article/google-and-mandiant-suspected-china-linked-group-hid-bootkit-on-citrix-netscaler",
+          "description": "Article URL: https://unbiasedheadlines.com/article/google-and-mandiant-suspected-china-linked-group-hid-bootkit-on-citrix-netscaler Comments URL: https://news.ycombinator.com/item?id=50905686 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 14:55:09 +0000"
+        },
+        {
+          "id": "0566e18740fc",
+          "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+          "link": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          "description": "Article URL: https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/ Comments URL: https://news.ycombinator.com/item?id=50901636 Points: 6 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 06:32:48 +0000"
+        },
+        {
+          "id": "652ae0951a41",
+          "title": "Mercor, Surge AI Face Congressional Scrutiny over Training Data Sales to China",
+          "link": "https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/",
+          "description": "Article URL: https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/ Comments URL: https://news.ycombinator.com/item?id=50901428 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 05:53:12 +0000"
+        },
+        {
+          "id": "3bcd8a1ee657",
+          "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+          "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+          "description": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f Comments URL: https://news.ycombinator.com/item?id=50900274 Points: 7 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 02:45:51 +0000"
+        },
+        {
+          "id": "c3dd68e3e0dc",
+          "title": "China launches new internet satellite group",
+          "link": "https://english.news.cn/20261214/d2400e73388d47eb9a2e1bb6ee0f0fd0/c.html",
+          "description": "Article URL: https://english.news.cn/20261214/d2400e73388d47eb9a2e1bb6ee0f0fd0/c.html Comments URL: https://news.ycombinator.com/item?id=50897571 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 21:40:34 +0000"
+        },
+        {
+          "id": "c4bc356454ae",
+          "title": "Europe, China Hit Major EV Milestones",
+          "link": "https://e360.yale.edu/digest/europe-china-evs",
+          "description": "Article URL: https://e360.yale.edu/digest/europe-china-evs Comments URL: https://news.ycombinator.com/item?id=50892234 Points: 40 # Comments: 14",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 16:21:41 +0000"
+        },
+        {
+          "id": "aae361a34afa",
+          "title": "Fries, Coffins, Cars: A Second 'China Shock' Alarms Europe",
+          "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html Comments URL: https://news.ycombinator.com/item?id=50890037 Points: 4 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 13:58:40 +0000"
+        },
+        {
+          "id": "af354e18d8c2",
+          "title": "SMIC says China trails TSMC by 5 to 6 years due to equipment export controls",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+          "description": "Article URL: https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment Comments URL: https://news.ycombinator.com/item?id=50888067 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 10:39:46 +0000"
+        },
+        {
+          "id": "67e96c106578",
+          "title": "China scales laser refining of weapons-grade plutonium for mass production",
+          "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html Comments URL: https://news.ycombinator.com/item?id=50885640 Points: 6 # Comments: 5",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 05:21:35 +0000"
+        },
+        {
+          "id": "b1f905037c6c",
+          "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+          "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+          "description": "Article URL: https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06 Comments URL: https://news.ycombinator.com/item?id=50881451 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 21:21:08 +0000"
+        },
+        {
+          "id": "8f32824710d2",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "link": "https://www.bbc.com/news/articles/crwy4kgk9q32o",
+          "description": "Article URL: https://www.bbc.com/news/articles/crwy4kgk9q32o Comments URL: https://news.ycombinator.com/item?id=50876224 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 13:36:30 +0000"
+        },
+        {
+          "id": "8f08ced823d1",
+          "title": "Xi Jinping singles out three problems in China's platform economy",
+          "link": "https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems",
+          "description": "Article URL: https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems Comments URL: https://news.ycombinator.com/item?id=50876031 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 13:12:51 +0000"
+        },
+        {
+          "id": "c6517fd8ffbd",
+          "title": "Are Alibaba's B300s in China?",
+          "link": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+          "description": "Article URL: https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china Comments URL: https://news.ycombinator.com/item?id=50875990 Points: 3 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 13:09:47 +0000"
+        },
+        {
+          "id": "aa2b7cacfdcc",
+          "title": "Nvidia Increased WH Ballroom Donation Fivefold Before China Chip Sales Approval",
+          "link": "https://www.forbes.com/sites/siladityaray/2026/12/08/nvidia-increased-white-house-ballroom-donation-fivefold-before-china-chip-sales-approval-documents-show/",
+          "description": "Article URL: https://www.forbes.com/sites/siladityaray/2026/12/08/nvidia-increased-white-house-ballroom-donation-fivefold-before-china-chip-sales-approval-documents-show/ Comments URL: https://news.ycombinator.com/item?id=50869751 Points: 14 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 21:20:48 +0000"
+        },
+        {
+          "id": "37930dfdb9a7",
+          "title": "Electric cars just outsold ICE cars in China over 12 months",
+          "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+          "description": "Article URL: https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/ Comments URL: https://news.ycombinator.com/item?id=50869727 Points: 12 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 21:18:49 +0000"
+        },
+        {
+          "id": "3bc91fd29da7",
+          "title": "GM's China venture claims 10k orders for self-driving logistics line",
+          "link": "https://heavytechasia.com/gms-china-venture-claims-10-000-orders-for-self-driving-logistics-line/",
+          "description": "Article URL: https://heavytechasia.com/gms-china-venture-claims-10-000-orders-for-self-driving-logistics-line/ Comments URL: https://news.ycombinator.com/item?id=50868822 Points: 5 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 19:42:39 +0000"
+        },
+        {
+          "id": "6412e4af6872",
+          "title": "China's pursuit of American AI data",
+          "link": "https://www.micro1.ai/blog/american-data",
+          "description": "Article URL: https://www.micro1.ai/blog/american-data Comments URL: https://news.ycombinator.com/item?id=50867792 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 18:02:47 +0000"
+        },
+        {
+          "id": "597519e0bb91",
+          "title": "Ask HN: How do you stay up-to-date on current events and discourse within China?",
+          "link": "https://news.ycombinator.com/item?id=50867587",
+          "description": "I’ve been reading AI-2040 this morning, and this passage jumped out to me: “ We can still proceed with AI development, but we must do it more cautiously, more transparently, and involving many more countries and companies. To the surprise of many in DC, China proves receptive. They had been debating the same issues—social destabilization, job loss, rogue superintelligence - on their side of the Pacific.” I realize I have spare awareness of the state, temperature and content of discourse around pretty much anything in China (blush), let alone the topics considered in this passage. Of course, I ",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 17:43:18 +0000"
+        },
+        {
+          "id": "d96d970501bf",
+          "title": "Sinopec Institute Forecasts Record 8% Plunge in China's Oil Demand for 2026",
+          "link": "https://finance.biggo.com/news/363954e5-d63a-409f-a271-4718d526abe0",
+          "description": "Article URL: https://finance.biggo.com/news/363954e5-d63a-409f-a271-4718d526abe0 Comments URL: https://news.ycombinator.com/item?id=50866543 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 15:50:30 +0000"
+        },
+        {
+          "id": "33ce9bc5c279",
+          "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+          "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "description": "Article URL: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/ Comments URL: https://news.ycombinator.com/item?id=50861791 Points: 3 # Comments: 3",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sat, 12 Dec 2026 01:56:15 +0000"
+        },
+        {
+          "id": "c547552881f6",
+          "title": "Sharp decline in China's oil consumption cements last year as demand peak",
+          "link": "https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/",
+          "description": "Article URL: https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/ Comments URL: https://news.ycombinator.com/item?id=50860898 Points: 6 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 11 Dec 2026 23:44:18 +0000"
+        },
+        {
+          "id": "5592bd9dd1f3",
+          "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
+          "link": "https://github.com/ninjahawk/china-gpu-tracker",
+          "description": "Article URL: https://github.com/ninjahawk/china-gpu-tracker Comments URL: https://news.ycombinator.com/item?id=50860304 Points: 5 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 11 Dec 2026 22:39:10 +0000"
+        },
+        {
+          "id": "ca1a3026f6d9",
+          "title": "The China-tied crypto web, plugged into Oklahoma's grid [video]",
+          "link": "https://www.youtube.com/watch?v=54JwNS5QxcM",
+          "description": "Article URL: https://www.youtube.com/watch?v=54JwNS5QxcM Comments URL: https://news.ycombinator.com/item?id=50858238 Points: 2 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 11 Dec 2026 19:48:32 +0000"
+        },
+        {
+          "id": "7f51a1e15223",
+          "title": "The New China Shock",
+          "link": "https://paulkrugman.substack.com/p/facing-the-new-china-shock",
+          "description": "Article URL: https://paulkrugman.substack.com/p/facing-the-new-china-shock Comments URL: https://news.ycombinator.com/item?id=50857294 Points: 4 # Comments: 2",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 11 Dec 2026 18:48:19 +0000"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. [重点] 中国开源人工智能倡议面向“全球南方”国家开展教师培训，推动低成本计算教育。\n2. [重点] 培训覆盖非洲课堂到埃及医疗应用等多个场景，帮助当地培养技术能力。\n3. [重点] 该倡议旨在支持发展中国家因地制宜构建本地化解决方案。\n\n今日最值得关注的是中国通过开源AI能力建设深化“全球南方”合作，以低成本计算和本地化应用助力发展中国家自主创新。",
-      "count": 1
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源AI倡议面向全球南方国家推广低成本计算方案，在非洲课堂和埃及医疗应用等场景落地，帮助当地培养技术人才、构建本土解决方案。\n2. 美国对华AI芯片出口管制持续收紧，英伟达暂停向中国交付合规AI芯片订单，并取消约350亿美元相关订单；美方还推出“一毫秒测试”等技术手段防止英伟达芯片流入中国。\n3. 中芯国际表示受设备出口管制影响，中国在芯片制造方面落后台积电5至6年；与此同时，中国在机器人领域占据主导地位，美方“有芯片、中国有机器人”的格局引发关注。\n4. 中国发射新一批互联网卫星组网，欧洲与中国在电动汽车领域双双取得重要里程碑，但欧洲对中国“第二次冲击”的担忧上升。\n5. 中美AI对话在习近平与特朗普迈阿密会晤前陷入停滞；美国国会就Mercor、Surge AI等公司向中国出售训练数据展开审查，谷歌和Mandiant披露疑似中国关联组织在NetScaler网关上隐藏bootkit。\n\n今日最值得关注的是：美国对华AI芯片管制进一步升级与中美AI对话停滞形成叠加，芯片与机器人领域的中美技术博弈正成为双边关系的核心焦点。",
+      "count": 29
     }
   }
 }
