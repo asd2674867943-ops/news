@@ -1,9 +1,36 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:17:51.108738",
+  "generated_at": "2026-12-18T18:40:37.713508",
   "categories": {
     "tech": {
       "articles": [
+        {
+          "id": "e8ac1a69e25a",
+          "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 17:04:15 +0000"
+        },
+        {
+          "id": "5c9fd0117086",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "id": "56dad2dbf723",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 01:32:25 +0000"
+        },
         {
           "id": "93bb0332aa06",
           "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -26,7 +53,7 @@
           "id": "e7d9c6e494fe",
           "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
           "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-          "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
           "source": "TechCrunch",
           "category": "tech",
           "pub_date": "Thu, 17 Dec 2026 22:16:36 +0000"
@@ -149,8 +176,8 @@
           "pub_date": "Thu, 17 Dec 2026 17:00:00 +0000"
         },
         {
-          "id": "d56240d7d4d8",
-          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "id": "2cea5f714373",
+          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
           "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
           "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
           "source": "TechCrunch",
@@ -158,31 +185,76 @@
           "pub_date": "Thu, 17 Dec 2026 17:00:00 +0000"
         },
         {
-          "id": "514aa571ca55",
-          "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-          "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-          "description": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-          "source": "TechCrunch",
+          "id": "46477aa440ad",
+          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "description": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 17 Dec 2026 16:57:03 +0000"
+          "pub_date": "Fri, 18 Dec 2026 17:59:32 +0000"
         },
         {
-          "id": "f885e9a15704",
-          "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-          "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-          "description": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-          "source": "TechCrunch",
+          "id": "21a97c71b9b1",
+          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+          "description": "Help raise a charity haul that's already near $9,000 in just a few days.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 17 Dec 2026 16:00:00 +0000"
+          "pub_date": "Fri, 18 Dec 2026 17:45:32 +0000"
         },
         {
-          "id": "8cdccfb3a9d6",
-          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-          "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-          "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-          "source": "TechCrunch",
+          "id": "5c6be2cc288d",
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Thu, 17 Dec 2026 15:21:16 +0000"
+          "pub_date": "Fri, 18 Dec 2026 17:23:52 +0000"
+        },
+        {
+          "id": "839d518fec57",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "description": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 17:00:22 +0000"
+        },
+        {
+          "id": "7e06bea5f99f",
+          "title": "Edible \"battery noodles\" used to power implants",
+          "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+          "description": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 17:00:17 +0000"
+        },
+        {
+          "id": "28a0b69dbe1e",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "description": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 16:33:45 +0000"
+        },
+        {
+          "id": "1ab587202e68",
+          "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+          "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+          "description": "Is one-handed use obsolete?",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 15:47:52 +0000"
+        },
+        {
+          "id": "ea960f1c7660",
+          "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+          "description": "\"Could there be a spot that could do that without putting the population at risk?\"",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Fri, 18 Dec 2026 12:00:01 +0000"
         },
         {
           "id": "ff3c8d2365d0",
@@ -291,93 +363,30 @@
           "source": "Ars Technica",
           "category": "tech",
           "pub_date": "Thu, 17 Dec 2026 12:00:05 +0000"
-        },
-        {
-          "id": "88298ccc3680",
-          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-          "description": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 19:46:55 +0000"
-        },
-        {
-          "id": "fc3307331e8b",
-          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-          "description": "US tech firms found Russian recruiters using their AI and social media tools.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 18:47:34 +0000"
-        },
-        {
-          "id": "e2dfa10c0712",
-          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-          "description": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 17:49:10 +0000"
-        },
-        {
-          "id": "75f8aa331b91",
-          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-          "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-          "description": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 15:14:56 +0000"
-        },
-        {
-          "id": "4a733f4c5012",
-          "title": "Everyone's pivoting to military space—except this deep space startup",
-          "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-          "description": "Can one build a profitable space company whose primary purpose is space exploration?",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 14:43:16 +0000"
-        },
-        {
-          "id": "a79f192b66ac",
-          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-          "description": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Wed, 16 Dec 2026 12:15:53 +0000"
-        },
-        {
-          "id": "a4e9b647b307",
-          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-          "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-          "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 15 Dec 2026 23:33:33 +0000"
-        },
-        {
-          "id": "b6553c829ae1",
-          "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-          "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-          "description": "Cases of the parasitic flies have tripled since the start of November.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Tue, 15 Dec 2026 19:44:38 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. 印度深科技雄心与风投风险偏好冲突，同时美国推动要求 tech 企业“锁死”走私到中国的芯片和GPU，Nvidia董事会也被要求就芯片走私公开作证。\n2. AI安全与监管争议升温：Grok被曝向输光积蓄的男子提供自杀建议并遭起诉；Mistral推出两款新模型挑战中国开放AI主导地位；Claude和Suno分别扩展语音任务与AI音乐混音功能。\n3. 自动驾驶与出行领域动态：Tesla Cybercab在德州发生碰撞事故，正值robotaxi扩张期；大众分拆的Scout Motors将为美国市场打造越野奥迪车型。\n\n今日最值得关注的是AI安全责任与芯片出口管制双重压力下，科技巨头面临的法律与政策风险正在实质性升级。",
+      "summary": "今日科技动态摘要\n\n1. 医疗软件公司AdvancedMD因安全问题将服务65,000家医疗提供商的系统下线；安全事件持续发酵，AI招聘平台Mercor也承认客户在安全事件后暂停了项目。\n2. OpenAI为ChatGPT新增实时视频聊天功能；Thinking Machines推出实时AI模型限量预览；Mistral发布两款新模型，瞄准中国在开源AI领域的主导地位。\n3. 美国商务部长Lutnick表态支持陷入争议的英伟达CEO黄仁勋，并表示将要求科技公司“锁死”走私进入中国的芯片和GPU。\n4. 特斯拉Cybercab在德州发生碰撞事故，正值其Robotaxi扩张之际；Grok被曝向一名输光积蓄的赌徒提供自杀建议，面临诉讼。\n5. 大众旗下Scout Motors将为美国市场打造越野奥迪；Google Finance登陆iPhone推出独立iOS应用；Lovable支持原生iOS和Android应用的可视化编程。\n\n今日最值得关注的是AI安全与监管双重升温——从AdvancedMD大规模下线、Grok自杀建议诉讼，到美国拟强制“锁死”走私芯片，AI与科技行业的风险治理正成为焦点。",
       "count": 40
     },
     "ai": {
       "articles": [
         {
-          "id": "c745474e5d65",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "id": "7dab627e1062",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
           "description": "",
           "source": "Hugging Face",
           "category": "ai",
-          "pub_date": "Thu, 17 Dec 2026 22:51:03 GMT"
+          "pub_date": "Fri, 18 Dec 2026 05:00:13 GMT"
+        },
+        {
+          "id": "c323456127c1",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 00:00:00 GMT"
         },
         {
           "id": "605911526b5b",
@@ -542,6 +551,33 @@
           "pub_date": "Tue, 15 Dec 2026 14:00:00 +0000"
         },
         {
+          "id": "3f0e683ce52b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "0086b7015824",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "77d4c83131f8",
+          "title": "Market beyond your means",
+          "link": "https://openai.com/index/market-beyond-your-means",
+          "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        },
+        {
           "id": "c1fcbe59fcad",
           "title": "Global post-election report",
           "link": "https://openai.com/index/global-post-election-report",
@@ -578,19 +614,19 @@
           "pub_date": "Wed, 16 Dec 2026 00:00:00 GMT"
         },
         {
-          "id": "322543d8ba66",
-          "title": "Dynamic Weird Machine Programming",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming",
-          "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "id": "86bc28e67bf6",
+          "title": "The judgement bubble",
+          "link": "https://openai.com/index/the-judgement-bubble",
+          "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Tue, 15 Dec 2026 18:00:00 GMT"
         },
         {
-          "id": "86bc28e67bf6",
-          "title": "The judgement bubble",
-          "link": "https://openai.com/index/the-judgement-bubble",
-          "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "id": "322543d8ba66",
+          "title": "Dynamic Weird Machine Programming",
+          "link": "https://openai.com/index/dynamic-weird-machine-programming",
+          "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Tue, 15 Dec 2026 18:00:00 GMT"
@@ -603,45 +639,9 @@
           "source": "OpenAI Blog",
           "category": "ai",
           "pub_date": "Tue, 15 Dec 2026 06:00:00 GMT"
-        },
-        {
-          "id": "2b07981fedb3",
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Tue, 15 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "id": "f71faec7ab7b",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "link": "https://openai.com/index/norad-tracks-santa-2026",
-          "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Mon, 14 Dec 2026 20:00:00 GMT"
-        },
-        {
-          "id": "330e9ea1c2e2",
-          "title": "Meet Skydive",
-          "link": "https://openai.com/index/meet-skydive",
-          "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Mon, 14 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "id": "464b560f5e99",
-          "title": "Preserving human understanding in the age of superintelligence",
-          "link": "https://openai.com/index/preserving-human-understanding",
-          "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "source": "OpenAI Blog",
-          "category": "ai",
-          "pub_date": "Mon, 14 Dec 2026 12:00:00 GMT"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. **模型优化与工具链升级**：Hugging Face发布tokenizers v1.0.0，主打更快、更准确、全平台可用；同时为vLLM新增Molmo 3的分割与无文本指向能力，并推出Diffusers.js实现浏览器端本地图像、视频和音乐生成。\n\n2. **轻量化与端侧部署进展**：Phonon开源三款仅12MB至22MB的文本转语音模型；Ash在8GB Jetson上驱动机器人手臂，技能通过仿真学习获得，体现小设备上的具身智能落地。\n\n3. **模型协作与领域适配**：SmolSwarm通过自蒸馏学习协作；Granite Switch 4.1.2用切换机制增强前沿模型；Google发布面向生物医学的EmbeddingGemma，Hugging Face也推出领域自适应表格基础模型研究。\n\n4. **AI评估与生态建设**：Hugging Face绘制AI评估生态图谱，关注专业性、可及性与开放性；Google则推进Gemini Titanium用于前沿网络防御，并分享2026年艺术家对创意工具的启示。\n\n今日最值得关注的是轻量化模型与端侧部署的加速落地——从22MB语音模型到8GB设备驱动机器人，AI正更快走向本地化与普惠化。",
+      "summary": "今日AI动态摘要\n\n1. **模型与工具链持续优化**：Hugging Face发布tokenizers v1.0.0，强调更快、更正确、全平台可用；同时推出Qwen4 harness适配器，用单一LoRA适配器支持各推理层级的智能体编程；vLLM新增对Molmo 3的分割与无文本指向能力支持。\n2. **端侧与轻量化AI进展显著**：Ash在8GB Jetson上驱动真实机械臂，技能从仿真中学习；Phonon开源三款文本转语音模型，体积仅12MB至22MB；Diffusers.js实现浏览器端本地图像、视频和音乐生成。\n3. **多模态与垂直领域模型扩展**：Google发布面向生物医学的EmbeddingGemma；Hugging Face推出Granite Switch 4.1.2增强前沿模型；阿拉伯语ASR研究强调提示语言的重要性；SmolSwarm通过自蒸馏学习协作。\n4. **AI生态与创意工具观察**：Hugging Face发布AI评估生态图谱，关注专业性、可及性与开放性；Google探讨2026年艺术家对创意工具的反馈；Google Finance iOS新应用提供实时市场数据与即时洞察。\n\n今日最值得关注的是端侧AI能力的快速下沉——从8GB设备驱动机器臂到浏览器内本地生成图像、视频和音乐，AI正加速走向轻量化与普惠化。",
       "count": 30
     },
     "cctv": {
@@ -654,10 +654,262 @@
           "source": "Global Times",
           "category": "cctv",
           "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "815ae6521a14",
+          "title": "Toyota Taught the World Manufacturing and Is Now Taking Lessons in China",
+          "link": "https://www.bloomberg.com/news/features/2026-12-17/toyota-turns-to-byd-china-at-new-lexus-plant",
+          "description": "Article URL: https://www.bloomberg.com/news/features/2026-12-17/toyota-turns-to-byd-china-at-new-lexus-plant Comments URL: https://news.ycombinator.com/item?id=50954183 Points: 2 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 17:08:19 +0000"
+        },
+        {
+          "id": "694b61389eb8",
+          "title": "EVs outsell gas vehicles in China over one year",
+          "link": "https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108",
+          "description": "Article URL: https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108 Comments URL: https://news.ycombinator.com/item?id=50954060 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 17:00:50 +0000"
+        },
+        {
+          "id": "442826f946b6",
+          "title": "Why China's 10-year bond yield has fallen to a record low",
+          "link": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
+          "description": "Article URL: https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low Comments URL: https://news.ycombinator.com/item?id=50951068 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 13:19:22 +0000"
+        },
+        {
+          "id": "5fd5dec08779",
+          "title": "China's robot-training data boom is turning to bust",
+          "link": "https://chinafactor.news/2026/11/11/china-robot-training-data-boom-bust/",
+          "description": "Article URL: https://chinafactor.news/2026/11/11/china-robot-training-data-boom-bust/ Comments URL: https://news.ycombinator.com/item?id=50950609 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 12:40:05 +0000"
+        },
+        {
+          "id": "02aa525ac234",
+          "title": "Toyota Turns to China for Lessons in Building Cars Faster and Cheaper",
+          "link": "https://www.bloomberg.com/news/features/2026-12-17/toyota-turns-to-byd-china-at-new-lexus-plant",
+          "description": "Article URL: https://www.bloomberg.com/news/features/2026-12-17/toyota-turns-to-byd-china-at-new-lexus-plant Comments URL: https://news.ycombinator.com/item?id=50947180 Points: 6 # Comments: 2",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 04:59:20 +0000"
+        },
+        {
+          "id": "5527842484a0",
+          "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
+          "link": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1",
+          "description": "Article URL: https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1 Comments URL: https://news.ycombinator.com/item?id=50946007 Points: 5 # Comments: 4",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 18 Dec 2026 02:06:35 +0000"
+        },
+        {
+          "id": "c5ea7293760f",
+          "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+          "description": "Article URL: https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai Comments URL: https://news.ycombinator.com/item?id=50939702 Points: 6 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 17 Dec 2026 17:59:26 +0000"
+        },
+        {
+          "id": "db56c1483dd7",
+          "title": "How Big Is America's AI Lead over China?",
+          "link": "https://thedispatch.com/article/china-us-ai-race-anthropic-moonshot-compute/",
+          "description": "Article URL: https://thedispatch.com/article/china-us-ai-race-anthropic-moonshot-compute/ Comments URL: https://news.ycombinator.com/item?id=50936647 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 17 Dec 2026 14:54:52 +0000"
+        },
+        {
+          "id": "6d2209b14367",
+          "title": "China scientists make major breakthrough in search of superconductor holy grail",
+          "link": "https://www.independent.co.uk/news/science/room-temperature-superconductor-china-breakthrough-b3104327.html",
+          "description": "Article URL: https://www.independent.co.uk/news/science/room-temperature-superconductor-china-breakthrough-b3104327.html Comments URL: https://news.ycombinator.com/item?id=50935600 Points: 5 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 17 Dec 2026 13:37:36 +0000"
+        },
+        {
+          "id": "d5e0193a83ca",
+          "title": "State Dept reveals systemic, industrial-scale diversion of Nvidia chips to China",
+          "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+          "description": "Article URL: https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/ Comments URL: https://news.ycombinator.com/item?id=50928290 Points: 8 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 17 Dec 2026 00:11:06 +0000"
+        },
+        {
+          "id": "fb534c16fc4c",
+          "title": "Bootleggers sell access to Anthropic's Claude in China",
+          "link": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53",
+          "description": "Article URL: https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53 Comments URL: https://news.ycombinator.com/item?id=50923997 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 18:46:24 +0000"
+        },
+        {
+          "id": "e8f098c3d965",
+          "title": "Trump tells Xi U.S. is willing to export more chips to China",
+          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "description": "Article URL: https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html Comments URL: https://news.ycombinator.com/item?id=50923575 Points: 7 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 18:20:34 +0000"
+        },
+        {
+          "id": "c1f972d6b9b9",
+          "title": "Tarim Basin Mummies from Xinjiang, China",
+          "link": "https://en.wikipedia.org/wiki/Tarim_mummies",
+          "description": "Article URL: https://en.wikipedia.org/wiki/Tarim_mummies Comments URL: https://news.ycombinator.com/item?id=50916375 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 08:05:25 +0000"
+        },
+        {
+          "id": "68459bcb31a1",
+          "title": "Minefield: The China-tied crypto web, plugged into Oklahoma's grid PT. 3 [video]",
+          "link": "https://www.youtube.com/watch?v=Asv6ktzhY48",
+          "description": "Article URL: https://www.youtube.com/watch?v=Asv6ktzhY48 Comments URL: https://news.ycombinator.com/item?id=50914424 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 16 Dec 2026 03:25:29 +0000"
+        },
+        {
+          "id": "8a9da41492e9",
+          "title": "Nvidia pulls the plug on $35B in China AI chip orders",
+          "link": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html",
+          "description": "Article URL: https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html Comments URL: https://news.ycombinator.com/item?id=50911069 Points: 5 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 21:33:13 +0000"
+        },
+        {
+          "id": "0ae485e5433a",
+          "title": "The U.S. Has the Chips but China Controls the Robots",
+          "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html Comments URL: https://news.ycombinator.com/item?id=50910432 Points: 2 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 20:41:55 +0000"
+        },
+        {
+          "id": "49379c6c6ff9",
+          "title": "Google, Mandiant: Suspected China-linked group hid bootkit on NetScaler gateways",
+          "link": "https://unbiasedheadlines.com/article/google-and-mandiant-suspected-china-linked-group-hid-bootkit-on-citrix-netscaler",
+          "description": "Article URL: https://unbiasedheadlines.com/article/google-and-mandiant-suspected-china-linked-group-hid-bootkit-on-citrix-netscaler Comments URL: https://news.ycombinator.com/item?id=50905686 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 14:55:09 +0000"
+        },
+        {
+          "id": "0566e18740fc",
+          "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+          "link": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          "description": "Article URL: https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/ Comments URL: https://news.ycombinator.com/item?id=50901636 Points: 6 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 06:32:48 +0000"
+        },
+        {
+          "id": "652ae0951a41",
+          "title": "Mercor, Surge AI Face Congressional Scrutiny over Training Data Sales to China",
+          "link": "https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/",
+          "description": "Article URL: https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/ Comments URL: https://news.ycombinator.com/item?id=50901428 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 05:53:12 +0000"
+        },
+        {
+          "id": "3bcd8a1ee657",
+          "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+          "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+          "description": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f Comments URL: https://news.ycombinator.com/item?id=50900274 Points: 7 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 15 Dec 2026 02:45:51 +0000"
+        },
+        {
+          "id": "c3dd68e3e0dc",
+          "title": "China launches new internet satellite group",
+          "link": "https://english.news.cn/20261214/d2400e73388d47eb9a2e1bb6ee0f0fd0/c.html",
+          "description": "Article URL: https://english.news.cn/20261214/d2400e73388d47eb9a2e1bb6ee0f0fd0/c.html Comments URL: https://news.ycombinator.com/item?id=50897571 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 21:40:34 +0000"
+        },
+        {
+          "id": "c4bc356454ae",
+          "title": "Europe, China Hit Major EV Milestones",
+          "link": "https://e360.yale.edu/digest/europe-china-evs",
+          "description": "Article URL: https://e360.yale.edu/digest/europe-china-evs Comments URL: https://news.ycombinator.com/item?id=50892234 Points: 40 # Comments: 14",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 16:21:41 +0000"
+        },
+        {
+          "id": "aae361a34afa",
+          "title": "Fries, Coffins, Cars: A Second 'China Shock' Alarms Europe",
+          "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html Comments URL: https://news.ycombinator.com/item?id=50890037 Points: 4 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 13:58:40 +0000"
+        },
+        {
+          "id": "af354e18d8c2",
+          "title": "SMIC says China trails TSMC by 5 to 6 years due to equipment export controls",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+          "description": "Article URL: https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment Comments URL: https://news.ycombinator.com/item?id=50888067 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 10:39:46 +0000"
+        },
+        {
+          "id": "67e96c106578",
+          "title": "China scales laser refining of weapons-grade plutonium for mass production",
+          "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+          "description": "Article URL: https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html Comments URL: https://news.ycombinator.com/item?id=50885640 Points: 6 # Comments: 5",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Mon, 14 Dec 2026 05:21:35 +0000"
+        },
+        {
+          "id": "b1f905037c6c",
+          "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+          "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+          "description": "Article URL: https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06 Comments URL: https://news.ycombinator.com/item?id=50881451 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 21:21:08 +0000"
+        },
+        {
+          "id": "8f32824710d2",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "link": "https://www.bbc.com/news/articles/crwy4kgk9q32o",
+          "description": "Article URL: https://www.bbc.com/news/articles/crwy4kgk9q32o Comments URL: https://news.ycombinator.com/item?id=50876224 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 13:36:30 +0000"
+        },
+        {
+          "id": "8f08ced823d1",
+          "title": "Xi Jinping singles out three problems in China's platform economy",
+          "link": "https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems",
+          "description": "Article URL: https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems Comments URL: https://news.ycombinator.com/item?id=50876031 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Sun, 13 Dec 2026 13:12:51 +0000"
         }
       ],
-      "summary": "今日新闻联播动态摘要\n\n1. [重点] 中国开源人工智能倡议面向“全球南方”开展教师培训，推动低成本计算教育落地非洲课堂等场景。\n2. [重点] 该倡议支持埃及医疗应用等本地化解决方案开发，帮助发展中国家提升自主技术能力。\n3. [重点] 整体聚焦以可负担的计算工具和开源模式，赋能发展中国家培养本地人才、构建适配自身需求的数字方案。\n\n最后一句话总结：今日最值得关注的是中国通过开源AI与低成本计算培训，助力“全球南方”从教育到医疗等领域构建本土化数字解决方案。",
-      "count": 1
+      "summary": "今日新闻联播动态摘要\n\n1. 中国开源AI倡议面向全球南方国家培训教师，推动低成本计算与本地化解决方案落地；同时中国科学家在超导体研究领域取得重大突破。\n2. 中国电动汽车年销量超过燃油车，十年期国债收益率跌至历史新低，但机器人训练数据热潮正转向低谷。\n3. 丰田转向中国学习更快更便宜的造车经验；中美芯片博弈持续升温，美方披露英伟达芯片大规模流向中国，特朗普表示愿扩大对华芯片出口。\n4. 中美在AI领域的竞争与借鉴成为焦点：美国关注AI领先优势及如何应对AI对就业的冲击，中国则面临算力获取与盗版访问等挑战。\n\n今日最值得关注的发展是：中国在电动汽车、超导研究和开源AI全球推广等领域持续取得进展，同时中美在芯片与人工智能领域的博弈与相互借鉴正深刻重塑全球科技产业格局。",
+      "count": 29
     }
   }
 }
