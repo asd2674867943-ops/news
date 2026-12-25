@@ -1,0 +1,870 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:16:52.900265",
+  "categories": {
+    "tech": {
+      "articles": [
+        {
+          "id": "9386414e5659",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 22:32:42 +0000"
+        },
+        {
+          "id": "91f2713dd9e8",
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 16:38:02 +0000"
+        },
+        {
+          "id": "e4c03ee52f3d",
+          "title": "Why tech made us feel insane this year",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 16:01:28 +0000"
+        },
+        {
+          "id": "47c24d687c0b",
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "description": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 15:40:17 +0000"
+        },
+        {
+          "id": "9060ccd88b21",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 15:00:00 +0000"
+        },
+        {
+          "id": "347697ba5732",
+          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 13:45:26 +0000"
+        },
+        {
+          "id": "d6a049a6adeb",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 22:19:38 +0000"
+        },
+        {
+          "id": "2a940b649030",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 19:27:01 +0000"
+        },
+        {
+          "id": "6d62e59f10c1",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 18:51:10 +0000"
+        },
+        {
+          "id": "67febf77c8f4",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 18:12:10 +0000"
+        },
+        {
+          "id": "7159fac2d307",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 16:43:29 +0000"
+        },
+        {
+          "id": "3009599329e1",
+          "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+          "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+          "description": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 14:24:32 +0000"
+        },
+        {
+          "id": "b5b9fbbacd99",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 21:13:30 +0000"
+        },
+        {
+          "id": "8b3743050b58",
+          "title": "AI agents are asking questions about their consciousness",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 20:43:51 +0000"
+        },
+        {
+          "id": "2ecb6906bbac",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 20:30:12 +0000"
+        },
+        {
+          "id": "fe8fc610a6c0",
+          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+          "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+          "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 17:21:13 +0000"
+        },
+        {
+          "id": "d743440ea247",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 16:41:50 +0000"
+        },
+        {
+          "id": "c170df454b71",
+          "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+          "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+          "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 16:36:21 +0000"
+        },
+        {
+          "id": "5b4dd5c85efc",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 15:45:15 +0000"
+        },
+        {
+          "id": "7f8fbd8e1dbe",
+          "title": "Are we in the middle of the next crypto war?",
+          "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 15:00:00 +0000"
+        },
+        {
+          "id": "0338f745657c",
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "description": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 18:44:38 +0000"
+        },
+        {
+          "id": "f96856a7046c",
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "description": "Watching Earth from spacecraft to understand what living planets look like.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 15:00:23 +0000"
+        },
+        {
+          "id": "e83b60e70cdb",
+          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "description": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 13:00:41 +0000"
+        },
+        {
+          "id": "b22fd3f6a900",
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "description": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Thu, 24 Dec 2026 12:00:10 +0000"
+        },
+        {
+          "id": "0464f0f601ae",
+          "title": "In Memoriam: Our top 12 Clint Eastwood films",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "description": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 23:10:59 +0000"
+        },
+        {
+          "id": "cfd09d49e60a",
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "description": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 21:00:50 +0000"
+        },
+        {
+          "id": "c91c10a8a8df",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 19:00:10 +0000"
+        },
+        {
+          "id": "9e3a4d8427df",
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "description": "Without good prompts, AI writes too many words too quickly.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 18:30:32 +0000"
+        },
+        {
+          "id": "bfa10dffd526",
+          "title": "Hundreds of papers include randomly generated data",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "description": "Only a subset of cases present the random data as genuine, though.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 17:50:51 +0000"
+        },
+        {
+          "id": "b286490f9140",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "description": "Feared China crackdown on rare earths could slow chip production globally.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 17:22:03 +0000"
+        },
+        {
+          "id": "93c28aed4d76",
+          "title": "Roku's home screen is recommending Fox apps following acquisition",
+          "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "description": "Users can opt out of recommendations.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 17:20:38 +0000"
+        },
+        {
+          "id": "fe76b8db3f5d",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "description": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 16:01:07 +0000"
+        },
+        {
+          "id": "3c513480a1c5",
+          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+          "description": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 15:34:47 +0000"
+        },
+        {
+          "id": "2ff6c318525d",
+          "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+          "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+          "description": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 15:30:14 +0000"
+        },
+        {
+          "id": "e0c6299ab69e",
+          "title": "Slate starts truck production, says deliveries will start in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+          "description": "Now it’s time to see how many of those preorders turn into real orders.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 14:41:35 +0000"
+        },
+        {
+          "id": "f54e39e33fc3",
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+          "description": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 12:00:55 +0000"
+        },
+        {
+          "id": "7ef4d00692f5",
+          "title": "Ars Technica's top video games of 2026",
+          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+          "description": "Wait, were there games released this year that weren't GTA VI ?",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Wed, 23 Dec 2026 12:00:48 +0000"
+        },
+        {
+          "id": "d23b75fcc0ac",
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 23:14:44 +0000"
+        },
+        {
+          "id": "3935f65d0cc8",
+          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+          "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+          "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 22:30:19 +0000"
+        },
+        {
+          "id": "4211a40b6990",
+          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+          "description": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+          "source": "Ars Technica",
+          "category": "tech",
+          "pub_date": "Tue, 22 Dec 2026 20:54:28 +0000"
+        }
+      ],
+      "summary": "今日科技动态摘要\n\n1. AI安全与监管成焦点：Sam Altman提议设立新的联邦机构，称AI安全“需要联邦政府的关注”；同时Anthropic内部AI智能体已在主导工作流程，引发对AI自主性与意识的新讨论。\n2. AI驱动网络安全威胁激增：Cloudflare报告12月网络攻击响应呼叫激增3000%，Palo Alto Networks收购Terra Security以应对AI安全威胁，显示AI黑客攻击正在兴起。\n3. 消费级AI硬件与服务扩展：Maven Pet推出AI宠物健康追踪设备，Friend的AI吊坠新增跑腿功能但月费高达999美元，Things待办应用接入ChatGPT和Claude。\n4. 法律与隐私监管收紧：Roblox以7500万美元和解得州儿童安全诉讼；荷兰法院以公共隐私风险为由禁止销售Meta“偷窥眼镜”。\n5. 交通与航天进展：特斯拉向私人客户交付首辆Cybercab；SpaceX首次实现星舰与助推器同时回收。\n\n今日最值得关注的是AI安全治理与AI驱动网络攻击的同步升温——前者推动联邦级监管框架的呼声，后者以3000%的响应激增数据敲响警钟，二者共同标志着AI正从技术议题加速演变为国家安全与公共政策的中心战场。",
+      "count": 40
+    },
+    "ai": {
+      "articles": [
+        {
+          "id": "1994a2e7d30d",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 18:12:39 GMT"
+        },
+        {
+          "id": "378d7d1bee8c",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 17:08:49 GMT"
+        },
+        {
+          "id": "af78586b8dbe",
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "id": "7285232e0e85",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "source": "Google AI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "id": "bcd06e8cd851",
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds",
+          "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "c055e350d36b",
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "daddcdbacd75",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 22 Dec 2026 19:00:00 GMT"
+        },
+        {
+          "id": "c2892ed48c19",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "link": "https://openai.com/index/openai-safety-cases-update",
+          "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 22 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "7989cff2c7dd",
+          "title": "Opening an OpenAI Office in Canada",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Tue, 22 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "1bf91728f257",
+          "title": "Introducing OpenAI Voyager",
+          "link": "https://openai.com/index/voyager",
+          "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "dc9123d41e26",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics",
+          "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 06:00:00 GMT"
+        },
+        {
+          "id": "5af2a6d059d6",
+          "title": "The next generation of game development",
+          "link": "https://openai.com/index/next-generation-game-development",
+          "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 05:44:00 GMT"
+        },
+        {
+          "id": "cc045cb74b81",
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "303dc556e7c4",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Mon, 21 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "f2c7e0649103",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 11:30:00 GMT"
+        },
+        {
+          "id": "3f0e683ce52b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "0086b7015824",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source": "OpenAI Blog",
+          "category": "ai",
+          "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "3af130f89b3e",
+          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+          "link": "https://www.qbitai.com/2026/12/519354.html",
+          "description": "17个Agent，自己把婚结了、娃养了",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Fri, 25 Dec 2026 01:13:15 +0000"
+        },
+        {
+          "id": "c40815294819",
+          "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+          "link": "https://www.qbitai.com/2026/12/519330.html",
+          "description": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 10:35:52 +0000"
+        },
+        {
+          "id": "45c85b61fbb2",
+          "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+          "link": "https://www.qbitai.com/2026/12/519324.html",
+          "description": "亮出中国版“AI联合科学家”",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 09:46:28 +0000"
+        },
+        {
+          "id": "77298ec169e0",
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "link": "https://www.qbitai.com/2026/12/519301.html",
+          "description": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 09:07:01 +0000"
+        },
+        {
+          "id": "f2c19362376a",
+          "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+          "link": "https://www.qbitai.com/2026/12/519293.html",
+          "description": "售价20万元一台",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 08:09:12 +0000"
+        },
+        {
+          "id": "4ccafbe11cbf",
+          "title": "Claude Code之父自曝已告别命令行",
+          "link": "https://www.qbitai.com/2026/12/519147.html",
+          "description": "95%任务在云端运行",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 07:39:15 +0000"
+        },
+        {
+          "id": "1931db642ce2",
+          "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+          "link": "https://www.qbitai.com/2026/12/519232.html",
+          "description": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 06:59:29 +0000"
+        },
+        {
+          "id": "f21b3d698870",
+          "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+          "link": "https://www.qbitai.com/2026/12/519214.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 06:45:06 +0000"
+        },
+        {
+          "id": "303a1dd2c105",
+          "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+          "link": "https://www.qbitai.com/2026/12/519165.html",
+          "description": "AI办公四强浮出水面。",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 04:46:27 +0000"
+        },
+        {
+          "id": "76e48e6681ac",
+          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+          "link": "https://www.qbitai.com/2026/12/519077.html",
+          "description": "通用AI的工业化改造",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 24 Dec 2026 04:05:53 +0000"
+        }
+      ],
+      "summary": "今日AI动态摘要\n\n1. [模型效率与部署] Hugging Face发布LFM3模型，借助DFlash2草稿器在笔记本和手机上实现最高4.5倍加速；同时展示了从提示到行动的智能体控制方案，在Isaac Sim和Jetson Orin Nano上操控Microduck，体现边缘端高效推理与具身智能的结合。\n\n2. [OpenAI产品与行业落地] OpenAI推出面向金融服务的新版ChatGPT（搭载GPT-6.3 Astra），并发布OpenAI Voyager、下一代游戏开发工具，以及GPT-6.2 Cyber网络安全专用模型；Hebbia借助GPT-6.3将正确回答所需步骤减少40%，显示模型能力正加速向垂直行业渗透。\n\n3. [科学发现与安全治理] GPT-Ada帮助物理学家在数十年难题上取得进展；OpenAI同时更新其安全案例方法，并发布关于智能体介导AI研究中人类监督的测量研究，反映能力提升与安全治理并行推进。\n\n4. [年度回顾与生态扩展] Google发布2026年度回顾，聚焦智能体时代的研究突破，并汇总70条实用技巧与提示词；OpenAI宣布在加拿大开设办公室，持续扩展全球布局。\n\n今日最值得关注的是OpenAI在金融、网络安全、游戏和科学研究等多领域同步推进专用模型与产品落地，同时以安全案例和监督测量研究回应智能体时代的治理挑战。",
+      "count": 27
+    },
+    "cctv": {
+      "articles": [
+        {
+          "id": "23ffc32b0269",
+          "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+          "link": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+          "description": "Article URL: https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e Comments URL: https://news.ycombinator.com/item?id=51045230 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Fri, 25 Dec 2026 01:53:57 +0000"
+        },
+        {
+          "id": "27c286ad4760",
+          "title": "China Invades Taiwan Tower Defense",
+          "link": "https://claude.ai/artifact/Luo3yDrptRMbuRCeseR61b",
+          "description": "Article URL: https://claude.ai/artifact/Luo3yDrptRMbuRCeseR61b Comments URL: https://news.ycombinator.com/item?id=51043549 Points: 4 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 22:24:01 +0000"
+        },
+        {
+          "id": "4711b345578d",
+          "title": "How China's Dreame went from $2B in state pledges to bailout",
+          "link": "https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/",
+          "description": "Article URL: https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51041998 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 19:54:39 +0000"
+        },
+        {
+          "id": "2eae4567bbae",
+          "title": "Show HN: A forecasting site for China/SE Asia trade questions",
+          "link": "https://signals.sealscripts.com/",
+          "description": "You can browse every question without signing in. I'd love feedback on the scoring choices and on question wording, which is the hardest part. Comments URL: https://news.ycombinator.com/item?id=51041343 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 18:57:39 +0000"
+        },
+        {
+          "id": "ee2c43b1a617",
+          "title": "China rolls out photon-counting CT scanner that cuts radiation by up to 90%",
+          "link": "https://www.scmp.com/news/china/science/article/3379148/china-rolls-out-photon-counting-ct-scanner-cuts-radiation-90",
+          "description": "Article URL: https://www.scmp.com/news/china/science/article/3379148/china-rolls-out-photon-counting-ct-scanner-cuts-radiation-90 Comments URL: https://news.ycombinator.com/item?id=51039578 Points: 7 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 16:28:00 +0000"
+        },
+        {
+          "id": "17d00e43163a",
+          "title": "US Spy Agencies Share Intel with Top AI Firms in Race with China",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china Comments URL: https://news.ycombinator.com/item?id=51037533 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 13:41:56 +0000"
+        },
+        {
+          "id": "072cb6046f8c",
+          "title": "China's space weapon test is a Sputnik moment for missile defense",
+          "link": "https://www.thespacereview.com/article/5388/1",
+          "description": "Article URL: https://www.thespacereview.com/article/5388/1 Comments URL: https://news.ycombinator.com/item?id=51037244 Points: 7 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 13:16:46 +0000"
+        },
+        {
+          "id": "64523458df5c",
+          "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
+          "link": "https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models",
+          "description": "Article URL: https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models Comments URL: https://news.ycombinator.com/item?id=51036834 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 12:40:15 +0000"
+        },
+        {
+          "id": "0a663106c77c",
+          "title": "China maps humanoid robot standards system, targeting 100 key standards by 2028",
+          "link": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html",
+          "description": "Article URL: https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html Comments URL: https://news.ycombinator.com/item?id=51034172 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 06:40:22 +0000"
+        },
+        {
+          "id": "490ab63a3113",
+          "title": "China's Robot Takeover",
+          "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+          "description": "Article URL: https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11 Comments URL: https://news.ycombinator.com/item?id=51033655 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Thu, 24 Dec 2026 05:29:57 +0000"
+        },
+        {
+          "id": "acae2c9ea8e3",
+          "title": "Geographies of Poverty in China",
+          "link": "https://madeinchinajournal.com/2026/12/16/geographies-of-poverty-in-china/",
+          "description": "Article URL: https://madeinchinajournal.com/2026/12/16/geographies-of-poverty-in-china/ Comments URL: https://news.ycombinator.com/item?id=51030690 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 23:33:47 +0000"
+        },
+        {
+          "id": "045922003a1c",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+          "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "description": "Article URL: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html Comments URL: https://news.ycombinator.com/item?id=51030685 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 23:33:25 +0000"
+        },
+        {
+          "id": "1022a49f6ffb",
+          "title": "Long-Overlooked Bird in China's Limestone Hills Is Distinct Species",
+          "link": "https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html",
+          "description": "Article URL: https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html Comments URL: https://news.ycombinator.com/item?id=51029096 Points: 2 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 21:24:17 +0000"
+        },
+        {
+          "id": "d873f8068ab8",
+          "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+          "link": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+          "description": "Article URL: https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312 Comments URL: https://news.ycombinator.com/item?id=51025689 Points: 7 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 16:58:57 +0000"
+        },
+        {
+          "id": "f64ac2a606b2",
+          "title": "China weighs broader rare earth export curbs in showdown over US chip bill",
+          "link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "description": "Article URL: https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/ Comments URL: https://news.ycombinator.com/item?id=51025163 Points: 6 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 16:22:41 +0000"
+        },
+        {
+          "id": "a0eff320ff58",
+          "title": "How China went from making the toys to creating its own",
+          "link": "https://theconversation.com/the-pop-mart-movement-how-china-went-from-making-the-worlds-toys-to-creating-its-own-298333",
+          "description": "Article URL: https://theconversation.com/the-pop-mart-movement-how-china-went-from-making-the-worlds-toys-to-creating-its-own-298333 Comments URL: https://news.ycombinator.com/item?id=51024538 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 15:40:02 +0000"
+        },
+        {
+          "id": "0705975be4a1",
+          "title": "Wow: China Announces Recent Action Against Private Servers /w 40 People Arrested",
+          "link": "https://www.wowhead.com/news/wow-china-announces-recent-action-taken-against-private-servers-with-40-people-384336",
+          "description": "Article URL: https://www.wowhead.com/news/wow-china-announces-recent-action-taken-against-private-servers-with-40-people-384336 Comments URL: https://news.ycombinator.com/item?id=51024531 Points: 2 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 15:39:34 +0000"
+        },
+        {
+          "id": "d9cf8cae89c7",
+          "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 14:59:03 +0000"
+        },
+        {
+          "id": "f330b8cc7505",
+          "title": "What is SoftBank's ABB Robotics deal worth without China?",
+          "link": "https://elenapapanikolaou.substack.com/p/what-is-left-to-buy-softbank-abb",
+          "description": "Article URL: https://elenapapanikolaou.substack.com/p/what-is-left-to-buy-softbank-abb Comments URL: https://news.ycombinator.com/item?id=51023414 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 14:21:44 +0000"
+        },
+        {
+          "id": "cb5a0d1fef20",
+          "title": "Congress Is Sleepwalking into War with China",
+          "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+          "description": "Article URL: https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war Comments URL: https://news.ycombinator.com/item?id=51023288 Points: 10 # Comments: 2",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 14:12:01 +0000"
+        },
+        {
+          "id": "bcca5e977392",
+          "title": "China's Memory-Chip Makers Will Take on the World in 2027",
+          "link": "https://spectrum.ieee.org/chinese-memory-industry",
+          "description": "Article URL: https://spectrum.ieee.org/chinese-memory-industry Comments URL: https://news.ycombinator.com/item?id=51022211 Points: 4 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 12:35:56 +0000"
+        },
+        {
+          "id": "7941c7e48b8d",
+          "title": "China Warns of 'Silicon Curtain' as US Moves on Export Controls",
+          "link": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+          "description": "Article URL: https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html Comments URL: https://news.ycombinator.com/item?id=51022073 Points: 7 # Comments: 3",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 12:23:38 +0000"
+        },
+        {
+          "id": "8969e320bd5c",
+          "title": "Intel wins major China AI chip commitments as Nvidia falters",
+          "link": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+          "description": "Article URL: https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/ Comments URL: https://news.ycombinator.com/item?id=51021648 Points: 4 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Wed, 23 Dec 2026 11:40:17 +0000"
+        },
+        {
+          "id": "171ba5843bda",
+          "title": "US Spy Agencies Share Intel with Anthropic, OpenAI in Race with China",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china Comments URL: https://news.ycombinator.com/item?id=51012611 Points: 9 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 22 Dec 2026 20:12:51 +0000"
+        },
+        {
+          "id": "fae75658a6b5",
+          "title": "A new US bill aims to limit chip access for China's AI giants",
+          "link": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+          "description": "Article URL: https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=51008099 Points: 1 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 22 Dec 2026 15:28:23 +0000"
+        },
+        {
+          "id": "f15ecdef3725",
+          "title": "China may be concealing quantum computing progress, US experts warn",
+          "link": "https://www.politico.com/news/2026/12/21/china-commission-encryption-data-harvesting-01222837",
+          "description": "Article URL: https://www.politico.com/news/2026/12/21/china-commission-encryption-data-harvesting-01222837 Comments URL: https://news.ycombinator.com/item?id=51005846 Points: 3 # Comments: 0",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 22 Dec 2026 12:45:21 +0000"
+        },
+        {
+          "id": "5cceb999f2eb",
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports",
+          "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+          "description": "Article URL: https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy Comments URL: https://news.ycombinator.com/item?id=51004669 Points: 4 # Comments: 1",
+          "source": "HN-China",
+          "category": "cctv",
+          "pub_date": "Tue, 22 Dec 2026 10:44:29 +0000"
+        }
+      ],
+      "summary": "今日新闻联播动态摘要\n\n1. [中美科技博弈升级] 中国考虑扩大稀土出口管制以回应美国AI芯片限制，同时英伟达主动停止向中国出货多款符合美国出口规则的AI芯片，美方间谍机构则与顶级AI公司共享情报以在对华竞赛中保持优势。\n2. [中国AI与机器人产业加速自主化] 预计到2029年中国部分顶尖AI模型将无需依赖英伟达芯片完成训练；中国同时规划人形机器人标准体系，目标到2028年制定100项关键标准。\n3. [科技与安全新进展] 中国推出光子计数CT扫描仪，辐射量最多降低90%；中国太空武器试验被视为导弹防御领域的“斯普特尼克时刻”。\n4. [经济与企业动态] 追觅科技从获得20亿美元政府承诺走向纾困，引发关注；同时有预测网站专门追踪中国与东南亚贸易问题。\n5. [社会与生态观察] 中国 limestone 丘陵中长期被忽视的鸟类被确认为新物种；另有关于中国贫困地理分布的研究发布。\n\n今日最值得关注的发展是中美围绕AI芯片与稀土资源的出口管制博弈持续升级，双方在科技供应链上的脱钩压力正加速中国自主替代进程。",
+      "count": 27
+    }
+  }
+}
