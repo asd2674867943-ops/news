@@ -1,9 +1,54 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T02:19:59.195905",
+  "generated_at": "2026-12-31T20:47:56.413167",
   "categories": {
     "tech": {
       "articles": [
+        {
+          "id": "a1be92a45a8e",
+          "title": "AI is coming up with math that even experts find strange",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 19:27:58 +0000"
+        },
+        {
+          "id": "2de98d6d79cf",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 18:30:00 +0000"
+        },
+        {
+          "id": "de8801723801",
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+          "description": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 18:13:23 +0000"
+        },
+        {
+          "id": "0beaa194c008",
+          "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+          "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "description": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 16:10:00 +0000"
+        },
+        {
+          "id": "1ee0147769a0",
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "source": "TechCrunch",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 16:00:00 +0000"
+        },
         {
           "id": "4fa76328653d",
           "title": "Is Kalshi stacked against the little guy?",
@@ -140,49 +185,22 @@
           "pub_date": "Tue, 29 Dec 2026 15:00:00 +0000"
         },
         {
-          "id": "293226819bc9",
-          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-          "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-          "source": "TechCrunch",
+          "id": "665d242fc4b7",
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 22:30:28 +0000"
+          "pub_date": "Thu, 31 Dec 2026 13:00:55 +0000"
         },
         {
-          "id": "2d3dd10d3b39",
-          "title": "Can a word-guessing game keep AI under control?",
-          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "source": "TechCrunch",
+          "id": "90e08cd7ce34",
+          "title": "The best cars Ars Technica drove in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "description": "Here are the vehicles that pushed our buttons this year—in a good way.",
+          "source": "Ars Technica",
           "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 21:27:00 +0000"
-        },
-        {
-          "id": "2080a1643158",
-          "title": "Megaspeed now faces criminal charges in Singapore",
-          "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-          "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 21:24:37 +0000"
-        },
-        {
-          "id": "8a881b1d4823",
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-          "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 20:33:01 +0000"
-        },
-        {
-          "id": "f0c00283b12d",
-          "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-          "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-          "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-          "source": "TechCrunch",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 19:41:10 +0000"
+          "pub_date": "Thu, 31 Dec 2026 12:00:03 +0000"
         },
         {
           "id": "0721e1ddb168",
@@ -266,110 +284,101 @@
           "pub_date": "Mon, 28 Dec 2026 21:06:04 +0000"
         },
         {
-          "id": "6650e4b0e7f9",
-          "title": "Scientists turned fish cells into lasers",
-          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-          "description": "No word on whether the fish were ill-tempered, before or after the lasers.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 19:35:02 +0000"
-        },
-        {
-          "id": "bb613aa808d7",
-          "title": "Why zombie-ant corpses linger longer",
-          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "description": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 17:05:07 +0000"
-        },
-        {
-          "id": "5775ab4c8ed0",
-          "title": "Big scientific publisher down for five days due to cybersecurity incident",
-          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-          "description": "So far, no details on what's gone wrong, or schedule for restoring access.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 15:13:05 +0000"
-        },
-        {
-          "id": "6c3d2d450d63",
-          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-          "description": "Awareness of predators seems to spread like a contagion through gaze networks.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 14:00:34 +0000"
-        },
-        {
-          "id": "a38970299c8a",
-          "title": "2026 was the year that AI changed security forever",
-          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 13:00:38 +0000"
-        },
-        {
-          "id": "3130c634fa17",
-          "title": "TV Technica: Our picks for best 2026 shows",
-          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-          "description": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-          "source": "Ars Technica",
-          "category": "tech",
-          "pub_date": "Mon, 28 Dec 2026 12:00:05 +0000"
-        },
-        {
-          "id": "e97fd8e885b6",
-          "title": "Tactical Lessons of the Gaza War: 2023-2026 [pdf]",
-          "link": "https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf",
-          "description": "Article URL: https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf Comments URL: https://news.ycombinator.com/item?id=51127563 Points: 10 # Comments: 2",
+          "id": "6412c5a674d7",
+          "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+          "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+          "description": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 3 # Comments: 0",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Thu, 31 Dec 2026 02:01:13 +0000"
+          "pub_date": "Thu, 31 Dec 2026 20:11:10 +0000"
         },
         {
-          "id": "519db7d1b15e",
-          "title": "Computer, Please",
-          "link": "https://computerplease.dev/",
-          "description": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 14 # Comments: 10",
+          "id": "ffff7c671dda",
+          "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+          "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+          "description": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 28 # Comments: 13",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Thu, 31 Dec 2026 01:19:32 +0000"
+          "pub_date": "Thu, 31 Dec 2026 19:27:22 +0000"
         },
         {
-          "id": "0c06f4ff677a",
-          "title": "How to install Anubis on SteamOS",
-          "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-          "description": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 61 # Comments: 25",
+          "id": "03f131a5f8f9",
+          "title": "Humans will walk on the Moon again before HS2 is finished",
+          "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+          "description": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 8 # Comments: 0",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Wed, 30 Dec 2026 23:00:52 +0000"
+          "pub_date": "Thu, 31 Dec 2026 19:26:24 +0000"
         },
         {
-          "id": "9a6eff904d40",
-          "title": "NIST – Cryptographic Algorithm Transitions",
-          "link": "https://csrc.nist.gov/projects/crypto-transitions",
-          "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 308 # Comments: 137",
+          "id": "d00f42842c0d",
+          "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+          "link": "https://orlp.net/blog/anchorsort/",
+          "description": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 24 # Comments: 5",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Wed, 30 Dec 2026 22:47:32 +0000"
+          "pub_date": "Thu, 31 Dec 2026 19:20:25 +0000"
         },
         {
-          "id": "64895a04687d",
-          "title": "Running Windows NT on a PlayStation 2",
-          "link": "https://rgsilva.com/blog/ps2-nt/",
-          "description": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 43 # Comments: 21",
+          "id": "c2b52b50b655",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "description": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 243 # Comments: 145",
           "source": "Hacker News",
           "category": "tech",
-          "pub_date": "Wed, 30 Dec 2026 22:37:27 +0000"
+          "pub_date": "Thu, 31 Dec 2026 19:00:34 +0000"
+        },
+        {
+          "id": "af72c32310a8",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "link": "https://river.ai/river-1-base",
+          "description": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 136 # Comments: 27",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 18:35:42 +0000"
+        },
+        {
+          "id": "9ea9d94179b9",
+          "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+          "link": "https://packages.ubuntu.com/",
+          "description": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 84 # Comments: 34",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 18:04:40 +0000"
+        },
+        {
+          "id": "9748a7a2e4e1",
+          "title": "Most frontier labs are tracking you, and you cannot stop them",
+          "link": "https://awfulaitools.com/blog",
+          "description": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 365 # Comments: 172",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 17:22:05 +0000"
+        },
+        {
+          "id": "55e1b015228f",
+          "title": "Nimony 6.0.0 – The final evolution of Nim",
+          "link": "https://nimony.org/version_6_0_0.html",
+          "description": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 102 # Comments: 27",
+          "source": "Hacker News",
+          "category": "tech",
+          "pub_date": "Thu, 31 Dec 2026 16:39:45 +0000"
         }
       ],
-      "summary": "今日科技动态摘要\n\n1. **AI行业冷暖不一**：Meta对外宣传AI的乐观叙事，但首席AI官私下描绘了不同图景；同时有分析指出2027年AI使用成本将下降，但构建成本将上升。\n2. **能源与硬件新趋势**：地热发电有望从2027年开始重塑电网；核能初创公司正在将小型模块化反应堆做得更大；小鹏CEO称人形机器人可能比汽车更赚钱。\n3. **创投与安全动态**：Nvidia自2023年以来在AI实验室和机器人等领域进行了大量初创投资；SpaceX为Future Ventures投资者带来丰厚回报；2026年发生了多起严重黑客攻击和数据泄露事件。\n4. **消费科技与实用技巧**：Oura Ring 5与RingConn Gen 3的对比评测；如何关闭Google Docs中的AI弹窗。\n5. **创业赛事盘点**：TechCrunch Disrupt创业擂台赛评选出金融科技、房地产科技、智慧城市、物流工业、企业服务及人力资源等领域的多家顶尖初创公司。\n\n今日最值得关注的是AI行业公开叙事与内部现实之间的落差，以及能源领域（地热、核能）和机器人赛道正在酝酿的结构性变革。",
+      "summary": "今日科技动态摘要\n\n1. AI正推导出连专家都感到陌生的数学成果，同时Meta对外宣扬AI的乐观叙事，但其首席AI官私下描绘了截然不同的图景。\n2. 2026年新诞生近190家独角兽，但AI领域也出现大批失败项目与初创公司，形成“AI坟场”；网络安全方面则记录了年度最严重的黑客攻击与数据泄露事件。\n3. 核聚变与地热能源初创公司宣称将以更低成本、更快速度推进，地热有望从2027年开始重塑电网；小鹏CEO则表示人形机器人可能比汽车业务更赚钱。\n\n今日最值得关注的是AI在基础数学研究上展现出令专家都感到陌生的能力，同时企业公开叙事与内部真实判断之间的落差值得警惕。",
       "count": 40
     },
     "ai": {
       "articles": [
+        {
+          "id": "66acfbf99d5c",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "link": "https://huggingface.co/blog/agentic-resource-discovery",
+          "description": "",
+          "source": "Hugging Face",
+          "category": "ai",
+          "pub_date": "Wed, 30 Dec 2026 00:00:00 GMT"
+        },
         {
           "id": "9dab7fd58cf4",
           "title": "60 of our biggest announcements in 2026",
@@ -396,286 +405,33 @@
           "source": "Google AI Blog",
           "category": "ai",
           "pub_date": "Mon, 28 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "id": "dbb81c089469",
+          "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+          "link": "https://www.qbitai.com/2026/12/520277.html",
+          "description": "",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 31 Dec 2026 03:41:23 +0000"
+        },
+        {
+          "id": "8f18a79e61dd",
+          "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+          "link": "https://www.qbitai.com/2026/12/520260.html",
+          "description": "让前沿模型真正服务于生产",
+          "source": "量子位",
+          "category": "ai",
+          "pub_date": "Thu, 31 Dec 2026 03:16:53 +0000"
         }
       ],
-      "summary": "今日AI动态摘要\n\n1. Google AI Blog发布“2026年60项重大公告”汇总，全面回顾其年度AI领域的重要发布与进展。\n2. Google AI Blog梳理2026年12月最新AI新闻，涵盖当月主要AI产品与技术更新。\n3. Google AI Blog介绍利用Search坚持2027年新年目标的6种方法，展示AI搜索在个人目标管理中的实用场景。\n\n今日最值得关注的是Google对2026年全年AI重大公告的系统性盘点，反映出其在AI领域持续且密集的布局节奏。",
-      "count": 3
+      "summary": "今日AI动态摘要\n\n1. [重点] Hugging Face发布Agentic Resource Discovery 1.0与Banyan，致力于将AI智能体与全球开放数据连接，推动智能体生态的数据互通。\n2. [重点] Google AI Blog回顾2026年重大发布（60项公告）及12月AI新闻，并分享用Search辅助落实2027年目标的6种方法，显示AI持续融入日常应用。\n3. [重点] 具身智能模型取得突破，实现200+任务零样本泛化、89倍效率提升，性能对标GPT-Ada，具身模型能力显著增强。\n4. [重点] 威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地应用。\n\n今日最值得关注的是具身智能模型在零样本泛化与效率上的大幅突破，标志着具身AI正从实验室走向实用化。",
+      "count": 6
     },
     "cctv": {
-      "articles": [
-        {
-          "id": "84ae9d10496e",
-          "title": "Pentagon warns China is gearing up for Taiwan",
-          "link": "https://www.politico.com/news/2026/12/30/pentagon-warns-china-is-gearing-up-for-taiwan-01230603",
-          "description": "Article URL: https://www.politico.com/news/2026/12/30/pentagon-warns-china-is-gearing-up-for-taiwan-01230603 Comments URL: https://news.ycombinator.com/item?id=51123496 Points: 6 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 19:57:29 +0000"
-        },
-        {
-          "id": "c13edf0f7ea3",
-          "title": "Nvidia inspector \"paid off\" in $2.5B Super Micro China chip scheme, suit claims",
-          "link": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
-          "description": "Article URL: https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51123418 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 19:53:06 +0000"
-        },
-        {
-          "id": "ad1b6090762c",
-          "title": "China revives EV subsidies of nearly $2k and cuts off gas cars",
-          "link": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
-          "description": "Article URL: https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/ Comments URL: https://news.ycombinator.com/item?id=51123302 Points: 2 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 19:46:11 +0000"
-        },
-        {
-          "id": "cb5a0d1fef20",
-          "title": "Congress Is Sleepwalking into War with China",
-          "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-          "description": "Article URL: https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war Comments URL: https://news.ycombinator.com/item?id=51121754 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 17:52:17 +0000"
-        },
-        {
-          "id": "a91b77df6ca9",
-          "title": "Anthropic national security guy accuses China of stealing weights",
-          "link": "https://twitter.com/Jack_S_Moore/status/2137947511793066002",
-          "description": "Article URL: https://twitter.com/Jack_S_Moore/status/2137947511793066002 Comments URL: https://news.ycombinator.com/item?id=51121429 Points: 9 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 17:26:49 +0000"
-        },
-        {
-          "id": "3b3ec2efcbc9",
-          "title": "Bits of straw reveal China's Dunhuang Library Cave sealed 1002-1022 CE",
-          "link": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
-          "description": "Article URL: https://phys.org/news/2026-12-bits-straw-reveal-china-library.html Comments URL: https://news.ycombinator.com/item?id=51120487 Points: 3 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 16:08:02 +0000"
-        },
-        {
-          "id": "3b1ea0a73aac",
-          "title": "China Is Reinventing Local AI with a 13W Chip That Packs 24GB of Memory",
-          "link": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
-          "description": "Article URL: https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator Comments URL: https://news.ycombinator.com/item?id=51118804 Points: 11 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 13:44:25 +0000"
-        },
-        {
-          "id": "ab622a04db8e",
-          "title": "China scoffs at America's new chip controls",
-          "link": "https://economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
-          "description": "Article URL: https://economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls Comments URL: https://news.ycombinator.com/item?id=51118790 Points: 8 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 13:42:18 +0000"
-        },
-        {
-          "id": "5ed16369d7ff",
-          "title": "Show HN: WTF happened in 1991? India vs. China",
-          "link": "https://gyani.net/india-v-china/",
-          "description": "Article URL: https://gyani.net/india-v-china/ Comments URL: https://news.ycombinator.com/item?id=51118663 Points: 1 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 13:29:32 +0000"
-        },
-        {
-          "id": "06bd5debe79c",
-          "title": "One-person companies gain ground as AI reshapes entrepreneurship in China",
-          "link": "https://en.people.cn/n3/2026/1202/c90000-20525148.html",
-          "description": "Article URL: https://en.people.cn/n3/2026/1202/c90000-20525148.html Comments URL: https://news.ycombinator.com/item?id=51117977 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 12:20:07 +0000"
-        },
-        {
-          "id": "fc462f41959f",
-          "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
-          "link": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
-          "description": "Article URL: https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas Comments URL: https://news.ycombinator.com/item?id=51117830 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 12:04:14 +0000"
-        },
-        {
-          "id": "5ec5825b6f81",
-          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html Comments URL: https://news.ycombinator.com/item?id=51115520 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 07:14:15 +0000"
-        },
-        {
-          "id": "3524e5991c6e",
-          "title": "China's Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory",
-          "link": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
-          "description": "Article URL: https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory Comments URL: https://news.ycombinator.com/item?id=51114113 Points: 5 # Comments: 4",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Wed, 30 Dec 2026 03:50:56 +0000"
-        },
-        {
-          "id": "679ed97e5cb3",
-          "title": "Tracking how many GPUs China has",
-          "link": "https://github.com/ninjahawk/china-gpu-tracker",
-          "description": "Article URL: https://github.com/ninjahawk/china-gpu-tracker Comments URL: https://news.ycombinator.com/item?id=51107190 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 17:46:33 +0000"
-        },
-        {
-          "id": "676265bfe47d",
-          "title": "Megaspeed Became a Conduit for Nvidia Chips to China",
-          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-          "description": "Article URL: https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html Comments URL: https://news.ycombinator.com/item?id=51105319 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 15:44:38 +0000"
-        },
-        {
-          "id": "f1bda5183156",
-          "title": "ITDRBench: An Agent in a China Shop",
-          "link": "https://arxiv.org/abs/2612.18871",
-          "description": "Article URL: https://arxiv.org/abs/2612.18871 Comments URL: https://news.ycombinator.com/item?id=51103892 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 14:05:56 +0000"
-        },
-        {
-          "id": "40e62f29b385",
-          "title": "Private S&P 500 data being sent to China by Israeli inference provider Valar",
-          "link": "https://twitter.com/polydaic/status/2129625632099172358",
-          "description": "Article URL: https://twitter.com/polydaic/status/2129625632099172358 Comments URL: https://news.ycombinator.com/item?id=51102572 Points: 5 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 12:20:49 +0000"
-        },
-        {
-          "id": "a6fa19bef894",
-          "title": "China catches reusable rocket (July 26) [video]",
-          "link": "https://www.youtube.com/shorts/qroCO56Cxqs",
-          "description": "Article URL: https://www.youtube.com/shorts/qroCO56Cxqs Comments URL: https://news.ycombinator.com/item?id=51102183 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 11:35:36 +0000"
-        },
-        {
-          "id": "7dc4aa82ee73",
-          "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs",
-          "link": "https://fortune.com/2026/12/28/byd-tesla-elon-musk-patents-chinese-car-ban/",
-          "description": "Article URL: https://fortune.com/2026/12/28/byd-tesla-elon-musk-patents-chinese-car-ban/ Comments URL: https://news.ycombinator.com/item?id=51102110 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 11:28:21 +0000"
-        },
-        {
-          "id": "60c7bb1a605f",
-          "title": "Reality TV in China Has a New Cast. AI Plays Everyone",
-          "link": "https://www.sixthtone.com/news/1019419",
-          "description": "Article URL: https://www.sixthtone.com/news/1019419 Comments URL: https://news.ycombinator.com/item?id=51100819 Points: 5 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 08:34:28 +0000"
-        },
-        {
-          "id": "baf2cbe968a8",
-          "title": "Can America beat China in open AI models?",
-          "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-          "description": "Article URL: https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models Comments URL: https://news.ycombinator.com/item?id=51099180 Points: 6 # Comments: 3",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Tue, 29 Dec 2026 05:08:22 +0000"
-        },
-        {
-          "id": "f3aac8c3eee2",
-          "title": "China Tightens Corporate Payment Controls Following Cyberattacks",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
-          "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks Comments URL: https://news.ycombinator.com/item?id=51094339 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 21:07:58 +0000"
-        },
-        {
-          "id": "e1a9117383c6",
-          "title": "US removes ban from China's CXMT to allow more DRAM for federal contractors",
-          "link": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-          "description": "Article URL: https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies Comments URL: https://news.ycombinator.com/item?id=51092595 Points: 10 # Comments: 3",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 19:12:00 +0000"
-        },
-        {
-          "id": "48c8d6ca6a7e",
-          "title": "China National Salt Industry Corporation",
-          "link": "https://en.wikipedia.org/wiki/China_National_Salt_Industry_Corporation",
-          "description": "Article URL: https://en.wikipedia.org/wiki/China_National_Salt_Industry_Corporation Comments URL: https://news.ycombinator.com/item?id=51091680 Points: 1 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 18:15:09 +0000"
-        },
-        {
-          "id": "cf9259244763",
-          "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-          "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-          "description": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 188 # Comments: 27",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 11:07:42 +0000"
-        },
-        {
-          "id": "0b0cd9b6ef6f",
-          "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
-          "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test",
-          "description": "Article URL: https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test Comments URL: https://news.ycombinator.com/item?id=51083378 Points: 2 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 07:41:36 +0000"
-        },
-        {
-          "id": "57aaae4251a3",
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "link": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-          "description": "Article URL: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/ Comments URL: https://news.ycombinator.com/item?id=51081884 Points: 6 # Comments: 1",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 04:31:51 +0000"
-        },
-        {
-          "id": "c3ce34881492",
-          "title": "China attempts to exert control in waters east of Taiwan",
-          "link": "https://www.cnn.com/2026/12/27/world/video/china-attempts-to-control-in-waters-east-of-taiwan-digvid",
-          "description": "Article URL: https://www.cnn.com/2026/12/27/world/video/china-attempts-to-control-in-waters-east-of-taiwan-digvid Comments URL: https://news.ycombinator.com/item?id=51080105 Points: 6 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 01:06:32 +0000"
-        },
-        {
-          "id": "1637e5c0720d",
-          "title": "China's daily token usage surpasses 1.2 quadrillion, up over 2x in 6 months",
-          "link": "https://www.globaltimes.cn/page/202612/1376957.shtml",
-          "description": "Article URL: https://www.globaltimes.cn/page/202612/1376957.shtml Comments URL: https://news.ycombinator.com/item?id=51079932 Points: 4 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 00:37:24 +0000"
-        },
-        {
-          "id": "1f73b1b25f08",
-          "title": "Can America beat China in open AI models?",
-          "link": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-          "description": "Article URL: https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models Comments URL: https://news.ycombinator.com/item?id=51079760 Points: 3 # Comments: 0",
-          "source": "HN-China",
-          "category": "cctv",
-          "pub_date": "Mon, 28 Dec 2026 00:12:41 +0000"
-        }
-      ],
-      "summary": "今日新闻联播动态摘要\n\n1. 中美科技与安全博弈加剧：美国防部警告中国正为台湾方向做军事准备，国会也被指“梦游般走向对华战争”；同时，Anthropic国家安全负责人指控中国窃取模型权重，中方则对美方新一轮芯片管制表示不屑。\n2. 芯片与AI算力成焦点：英伟达芯片经Megaspeed等渠道流入中国引发诉讼与调查；中国摩尔线程发布配备96GB显存的MTT S180游戏GPU，并推出仅13W功耗、集成24GB内存的本地AI芯片，显示自主算力布局加速。\n3. 中国产业政策调整：中国重启近2000元电动车补贴并切断燃油车支持，同时计划禁止比特币挖矿硬件的生产、销售与存储。\n4. AI重塑创业生态：一人公司在AI推动下在中国加速兴起，成为 entrepreneurship 的新形态。\n5. 文化与历史发现：敦煌藏经洞封存时间被稻草遗存锁定在公元1002—1022年，为丝路文明研究提供新证据。\n\n今日最值得关注的是：中美在芯片、AI与台海安全上的博弈同步升温，而中国正以补贴、自主芯片和监管组合拳加速科技产业重构。",
-      "count": 30
+      "articles": [],
+      "summary": "今日暂无相关新闻。",
+      "count": 0
     }
   }
 }
